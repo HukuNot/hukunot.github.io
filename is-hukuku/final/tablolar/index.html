@@ -1,0 +1,3114 @@
+
+<!doctype html>
+<html lang="tr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Öğrenci ders notları (resmi değildir)">
+      
+      
+      
+      
+        <link rel="prev" href="../pratikler/">
+      
+      
+        <link rel="next" href="../../vize/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Tablolar - İZÜ Hukuk Sınav Notları</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/tokens.css?v=ff6c98420a">
+    
+      <link rel="stylesheet" href="../../../assets/glass.css?v=e1b873bdb0">
+    
+      <link rel="stylesheet" href="../../../assets/intro.css?v=9597cba6d6">
+    
+      <link rel="stylesheet" href="../../../assets/izu.css?v=fcf8d12e90">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="robots" content="noindex, nofollow">
+  <script>
+    /* Arama dizini (~420 KB) her sayfada arka planda inip işleniyordu (telefonu yoruyordu, 2026-12-19).
+       Material'in search_index.json isteği (XMLHttpRequest), kullanıcı aramayı açana (ya da / s f tuşuna basana) kadar bekletilir. */
+    (function () {
+      var X = XMLHttpRequest.prototype, acik = X.open, gonder = X.send, bekleyen = [], birak = false;
+      X.open = function (yontem, adres) { this.__izuAra = /search_index\.json(\?|$)/.test(String(adres)); return acik.apply(this, arguments); };
+      X.send = function () {
+        if (this.__izuAra && !birak) { bekleyen.push([this, arguments]); return; }
+        return gonder.apply(this, arguments);
+      };
+      function ac() { if (birak) return; birak = true; bekleyen.splice(0).forEach(function (b) { gonder.apply(b[0], b[1]); }); }
+      document.addEventListener("change", function (e) { if (e.target && e.target.id === "__search") ac(); }, true);
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) ac(); }, true);
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) ac(); }, true);
+      document.addEventListener("keydown", function (e) { if (/^[/sf]$/.test(e.key) && !/INPUT|TEXTAREA/.test((e.target || {}).tagName || "")) ac(); }, true);
+    })();
+  </script>
+  <script>
+    /* Tema: Material'in seçimini <html data-mode> olarak yansıt (renk değişkenleri buna bağlı) */
+    (function () {
+      var kok = document.documentElement;
+      function uygula(sema) { kok.dataset.mode = sema === "slate" ? "dark" : "light"; }
+      try {
+        var p = __md_get("__palette");
+        if (p && p.color && p.color.scheme) uygula(p.color.scheme);
+        else uygula(matchMedia("(prefers-color-scheme: dark)").matches ? "slate" : "default");
+      } catch (e) {}
+      new MutationObserver(function (_, gozcu) {
+        if (!document.body) return;
+        gozcu.disconnect();
+        var izle = function () { var s = document.body.getAttribute("data-md-color-scheme"); if (s) uygula(s); };
+        izle();
+        new MutationObserver(izle).observe(document.body, { attributes: true, attributeFilter: ["data-md-color-scheme"] });
+      }).observe(kok, { childList: true });
+    })();
+    /* Tarayıcının geri tuşu sayfayı önbellekten (bfcache) getirince eski tema görünmesin;
+       başka sekmede tema değişirse bu sekme de uysun. Seçim Material'in "__palette" kaydında. */
+    (function () {
+      function esitle() {
+        try {
+          var p = __md_get("__palette");
+          if (!p || !p.color || !document.body) return;
+          if (document.body.getAttribute("data-md-color-scheme") === p.color.scheme) return;
+          var girdi = document.querySelector('input[name="__palette"][data-md-color-scheme="' + p.color.scheme + '"]');
+          if (girdi) { girdi.checked = true; girdi.dispatchEvent(new Event("change", { bubbles: true })); }
+          else document.body.setAttribute("data-md-color-scheme", p.color.scheme);
+        } catch (e) {}
+      }
+      addEventListener("pageshow", esitle);
+      addEventListener("storage", function (e) { if (!e.key || /__palette$/.test(e.key)) esitle(); });
+      document.addEventListener("visibilitychange", function () { if (!document.hidden) esitle(); });
+    })();
+    /* Okuma ayarları: sayfa çizilmeden önce */
+    (function () {
+      var kok = document.documentElement;
+      try {
+        if (localStorage.getItem("izu-toc") === "kapali") kok.classList.add("izu-toc-kapali");
+      } catch (e) {}
+      try {
+        var a = JSON.parse(localStorage.getItem("izu-okuma") || "null");
+        if (a) {
+          if (a.boy) kok.style.setProperty("--izu-olcek", a.boy / 100);
+          if (a.satir) kok.style.setProperty("--izu-satir", a.satir);
+        }
+      } catch (e) {}
+    })();
+    /* Açılış animasyonu: oturumda bir kez (sekme kapanana dek). Sitede geri gelince tekrar oynamaz;
+       sayfa yenilenirse yeniden oynar. */
+    if (false) (function () {
+      var yenile = false, gorulmus = false;
+      try {
+        var n = performance.getEntriesByType("navigation")[0];
+        yenile = !!n && n.type === "reload";
+        gorulmus = sessionStorage.getItem("izu-intro") === "1";
+        sessionStorage.setItem("izu-intro", "1");
+      } catch (e) {}
+      if (yenile || !gorulmus) {
+        var kok = document.documentElement;
+        kok.classList.add("izu-intro-on");
+        /* Güvenlik: intro.js yüklenemez ya da hata verirse sayfa boş ekranda kalmasın */
+        setTimeout(function () {
+          if (kok.classList.contains("izu-hazir")) return;
+          kok.classList.remove("izu-intro-on");
+          var ov = document.getElementById("izu-intro");
+          if (ov) ov.hidden = true;
+        }, 4000);
+      }
+    })();
+  </script>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#tablolar" class="md-skip">
+          Ana içeriğe geç
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Başlık">
+    <a href="../../.." title="İZÜ Hukuk Sınav Notları" class="md-header__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            İZÜ Hukuk Sınav Notları
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Tablolar
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Karanlık mod"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Karanlık mod" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Aydınlık mod"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Aydınlık mod" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Ara" placeholder="Ara" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Ara">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Temizle" aria-label="Temizle" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Arama başlatılıyor
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasyon" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="İZÜ Hukuk Sınav Notları" class="md-nav__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    İZÜ Hukuk Sınav Notları
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ana sayfa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Miras Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İş Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kıymetli Evrak Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İdare Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Milletlerarası Özel Hukuk
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_3" id="__nav_6_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Ceza Yargılaması Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_2" id="__nav_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_3" id="__nav_7_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İcra ve İflas Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_2" id="__nav_8_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_3" id="__nav_8_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="İçindekiler">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+  
+
+
+
+
+<div class="izu-tepe"><a class="izu-geri lg-press" href="/is-hukuku/"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M12 5 7 10l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dönem seçimi</span></a><details class="izu-pdf-menu"><summary class="izu-pdf lg lg-press" aria-label="PDF indir"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 3.5v9M6 9l4 4 4-4M4.5 16.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>PDF</span></summary><div class="izu-pdf-liste"><a href="/pdf/is-hukuku-final-notlar.pdf" target="_blank" rel="noopener">Ders notu</a><a href="/pdf/is-hukuku-final-tablolar.pdf" target="_blank" rel="noopener">Tablolar</a></div></details></div>
+
+<h1 id="tablolar">Tablolar</h1>
+<div class="izu-ust">
+<nav class="izu-sekmeler lg" aria-label="Bölümler">
+<a class="lg-press" href="/is-hukuku/final/">Notlar</a>
+<a class="lg-press" href="/is-hukuku/final/cikmislar/">Çıkmışlar <span class="izu-sayi">33</span></a>
+<a class="lg-press" href="/is-hukuku/final/pratikler/">Pratikler <span class="izu-sayi">16</span></a>
+<a class="lg-press" href="/is-hukuku/final/tablolar/" aria-current="page">Tablolar <span class="izu-sayi">16</span></a>
+</nav>
+<nav class="izu-donem" aria-label="Dönem">
+<a class="lg-press" href="/is-hukuku/final/" aria-current="page">Final</a>
+<a class="lg-press" href="/is-hukuku/vize/">Vize</a>
+</nav></div>
+
+<div class="izu-tablo-ekran"><p class="izu-bos">Tablolar yükleniyor</p></div>
+
+<script type="application/json" class="izu-veri">{"maddeler":{"ik:17":{"kanun":"İş Kanunu","kisa":"İK","madde":"17","baslik":"Süreli fesih","fikralar":["Belirsiz süreli iş sözleşmelerinin feshinden önce durumun diğer tarafa bildirilmesi gerekir.","İş sözleşmeleri;","a) İşi altı aydan az sürmüş olan işçi için, bildirimin diğer tarafa yapılmasından başlayarak iki hafta sonra,","b) İşi altı aydan birbuçuk yıla kadar sürmüş olan işçi için, bildirimin diğer tarafa yapılmasından başlayarak dört hafta sonra,","c) İşi birbuçuk yıldan üç yıla kadar sürmüş olan işçi için, bildirimin diğer tarafa yapılmasından başlayarak altı hafta sonra,","d) İşi üç yıldan fazla sürmüş işçi için, bildirim yapılmasından başlayarak sekiz hafta sonra,","feshedilmiş sayılır.","Bu süreler asgari olup sözleşmeler ile artırılabilir.","Bildirim şartına uymayan taraf, bildirim süresine ilişkin ücret tutarında tazminat ödemek zorundadır.","İşveren bildirim süresine ait ücreti peşin vermek suretiyle iş sözleşmesini feshedebilir.","İşverenin bildirim şartına uymaması veya bildirim süresine ait ücreti peşin ödeyerek sözleşmeyi feshetmesi, bu Kanunun 18, 19, 20 ve 21 inci maddesi hükümlerinin uygulanmasına engel olmaz. 18 inci maddenin birinci fıkrası uyarınca bu Kanunun 18, 19, 20 ve 21 inci maddelerinin uygulanma alanı dışında kalan işçilerin iş sözleşmesinin, fesih hakkının kötüye kullanılarak sona erdirildiği durumlarda işçiye bildirim süresinin üç katı tutarında tazminat ödenir. Fesih için bildirim şartına da uyulmaması ayrıca dördüncü fıkra uyarınca tazminat ödenmesini gerektirir.","Bu maddeye göre ödenecek tazminatlar ile bildirim sürelerine ait peşin ödenecek ücretin hesabında 32 nci maddenin birinci fıkrasında yazılan ücrete ek olarak işçiye sağlanmış para veya para ile ölçülmesi mümkün sözleşme ve Kanundan doğan menfaatler de göz önünde tutulur."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:26":{"kanun":"İş Kanunu","kisa":"İK","madde":"26","baslik":"Derhal fesih hakkını kullanma süresi","fikralar":["24 ve 25 inci maddelerde gösterilen ahlak ve iyiniyet kurallarına uymayan hallere dayanarak işçi veya işveren için tanınmış olan sözleşmeyi fesih yetkisi, iki taraftan birinin bu çeşit davranışlarda bulunduğunu diğer tarafın öğrendiği günden başlayarak altı iş günü geçtikten ve her halde fiilin gerçekleşmesinden itibaren bir yıl sonra kullanılamaz. Ancak işçinin olayda maddi çıkar sağlaması halinde bir yıllık süre uygulanmaz.","Bu haller sebebiyle işçi yahut işverenden iş sözleşmesini yukarıdaki fıkrada öngörülen süre içinde feshedenlerin diğer taraftan tazminat hakları saklıdır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:22":{"kanun":"İş Kanunu","kisa":"İK","madde":"22","baslik":"Çalışma koşullarında değişiklik ve iş sözleşmesinin feshi","fikralar":["İşveren, iş sözleşmesiyle veya iş sözleşmesinin eki niteliğindeki personel yönetmeliği ve benzeri kaynaklar ya da işyeri uygulamasıyla oluşan çalışma koşullarında esaslı bir değişikliği ancak durumu işçiye yazılı olarak bildirmek suretiyle yapabilir. Bu şekle uygun olarak yapılmayan ve işçi tarafından altı işgünü içinde yazılı olarak kabul edilmeyen değişiklikler işçiyi bağlamaz. İşçi değişiklik önerisini bu süre içinde kabul etmezse, işveren değişikliğin geçerli bir nedene dayandığını veya fesih için başka bir geçerli nedenin bulunduğunu yazılı olarak açıklamak ve bildirim süresine uymak suretiyle iş sözleşmesini feshedebilir. İşçi bu durumda 17 ila 21 inci madde hükümlerine göre dava açabilir.","Taraflar aralarında anlaşarak çalışma koşullarını her zaman değiştirebilir. Çalışma koşullarında değişiklik geçmişe etkili olarak yürürlüğe konulamaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"tbk:39":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"39","baslik":"IV. İrade bozukluğunun giderilmesi","fikralar":["Yanılma veya aldatma sebebiyle ya da korkutulma sonucunda sözleşme yapan taraf, yanılma veya aldatmayı öğrendiği ya da korkutmanın etkisinin ortadan kalktığı andan başlayarak bir yıl içinde sözleşme ile bağlı olmadığını bildirmez veya verdiği şeyi geri istemezse, sözleşmeyi onamış sayılır.","Aldatma veya korkutmadan dolayı bağlayıcılığı olmayan bir sözleşmenin onanmış sayılması, tazminat hakkını ortadan kaldırmaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:25":{"kanun":"İş Kanunu","kisa":"İK","madde":"25","baslik":"İşverenin haklı nedenle derhal fesih hakkı","fikralar":["Süresi belirli olsun veya olmasın işveren, aşağıda yazılı hallerde iş sözleşmesini sürenin bitiminden önce veya bildirim süresini beklemeksizin feshedebilir:","I- Sağlık sebepleri:","a) İşçinin kendi kastından veya derli toplu olmayan yaşayışından yahut içkiye düşkünlüğünden doğacak bir hastalığa yakalanması veya engelli hâle gelmesi durumunda, bu sebeple doğacak devamsızlığın ardı ardına üç iş günü veya bir ayda beş iş gününden fazla sürmesi.","b) İşçinin tutulduğu hastalığın tedavi edilemeyecek nitelikte olduğu ve işyerinde çalışmasında sakınca bulunduğunun Sağlık Kurulunca saptanması durumunda.","(a) alt bendinde sayılan sebepler dışında işçinin hastalık, kaza, doğum ve gebelik gibi hallerde işveren için iş sözleşmesini bildirimsiz fesih hakkı; belirtilen hallerin işçinin işyerindeki çalışma süresine göre 17 nci maddedeki bildirim sürelerini altı hafta aşmasından sonra doğar. Doğum ve gebelik hallerinde bu süre 74 üncü maddedeki sürenin bitiminde başlar. Ancak işçinin iş sözleşmesinin askıda kalması nedeniyle işine gidemediği süreler için ücret işlemez.","II- Ahlak ve iyi niyet kurallarına uymayan haller ve benzerleri:","a) İş sözleşmesi yapıldığı sırada bu sözleşmenin esaslı noktalarından biri için gerekli vasıflar veya şartlar kendisinde bulunmadığı halde bunların kendisinde bulunduğunu ileri sürerek, yahut gerçeğe uygun olmayan bilgiler veya sözler söyleyerek işçinin işvereni yanıltması.","b) İşçinin, işveren yahut bunların aile üyelerinden birinin şeref ve namusuna dokunacak sözler sarfetmesi veya davranışlarda bulunması, yahut işveren hakkında şeref ve haysiyet kırıcı asılsız ihbar ve isnadlarda bulunması.","c) İşçinin işverenin başka bir işçisine cinsel tacizde bulunması.","d) İşçinin işverene yahut onun ailesi üyelerinden birine yahut işverenin başka işçisine sataşması, işyerine sarhoş yahut uyuşturucu madde almış olarak gelmesi ya da işyerinde bu maddeleri kullanması.","e) İşçinin, işverenin güvenini kötüye kullanmak, hırsızlık yapmak, işverenin meslek sırlarını ortaya atmak gibi doğruluk ve bağlılığa uymayan davranışlarda bulunması.","f) İşçinin, işyerinde, yedi günden fazla hapisle cezalandırılan ve cezası ertelenmeyen bir suç işlemesi.","g) İşçinin işverenden izin almaksızın veya haklı bir sebebe dayanmaksızın ardı ardına iki işgünü veya bir ay içinde iki defa herhangi bir tatil gününden sonraki iş günü, yahut bir ayda üç işgünü işine devam etmemesi.","h) İşçinin yapmakla ödevli bulunduğu görevleri kendisine hatırlatıldığı halde yapmamakta ısrar etmesi.","ı) İşçinin kendi isteği veya savsaması yüzünden işin güvenliğini tehlikeye düşürmesi, işyerinin malı olan veya malı olmayıp da eli altında bulunan makineleri, tesisatı veya başka eşya ve maddeleri otuz günlük ücretinin tutarıyla ödeyemeyecek derecede hasara ve kayba uğratması.","III- Zorlayıcı sebepler:","İşçiyi işyerinde bir haftadan fazla süre ile çalışmaktan alıkoyan zorlayıcı bir sebebin ortaya çıkması.","IV- İşçinin gözaltına alınması veya tutuklanması halinde devamsızlığın 17 nci maddedeki bildirim süresini aşması.","İşçi feshin yukarıdaki bentlerde öngörülen sebeplere uygun olmadığı iddiası ile 18, 20 ve 21 inci madde hükümleri çerçevesinde yargı yoluna başvurabilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:24":{"kanun":"İş Kanunu","kisa":"İK","madde":"24","baslik":"İşçinin haklı nedenle derhal fesih hakkı","fikralar":["Süresi belirli olsun veya olmasın işçi, aşağıda yazılı hallerde iş sözleşmesini sürenin bitiminden önce veya bildirim süresini beklemeksizin feshedebilir:","I. Sağlık sebepleri:","a) İş sözleşmesinin konusu olan işin yapılması işin niteliğinden doğan bir sebeple işçinin sağlığı veya yaşayışı için tehlikeli olursa.","b) İşçinin sürekli olarak yakından ve doğrudan buluşup görüştüğü işveren yahut başka bir işçi bulaşıcı veya işçinin işi ile bağdaşmayan bir hastalığa tutulursa.","II. Ahlak ve iyiniyet kurallarına uymayan haller ve benzerleri:","a) İşveren iş sözleşmesi yapıldığı sırada bu sözleşmenin esaslı noktalarından biri hakkında yanlış vasıflar veya şartlar göstermek yahut gerçeğe uygun olmayan bilgiler vermek veya sözler söylemek suretiyle işçiyi yanıltırsa.","b) İşveren işçinin veya ailesi üyelerinden birinin şeref ve namusuna dokunacak şekilde sözler söyler, davranışlarda bulunursa veya işçiye cinsel tacizde bulunursa.","c) İşveren işçiye veya ailesi üyelerinden birine karşı sataşmada bulunur veya gözdağı verirse, yahut işçiyi veya ailesi üyelerinden birini kanuna karşı davranışa özendirir, kışkırtır, sürükler, yahut işçiye ve ailesi üyelerinden birine karşı hapsi gerektiren bir suç işlerse yahut işçi hakkında şeref ve haysiyet kırıcı asılsız ağır isnad veya ithamlarda bulunursa.","d) İşçinin diğer bir işçi veya üçüncü kişiler tarafından işyerinde cinsel tacize uğraması ve bu durumu işverene bildirmesine rağmen gerekli önlemler alınmazsa.","e) İşveren tarafından işçinin ücreti kanun hükümleri veya sözleşme şartlarına uygun olarak hesap edilmez veya ödenmezse,","f) Ücretin parça başına veya iş tutarı üzerinden ödenmesi kararlaştırılıp da işveren tarafından işçiye yapabileceği sayı ve tutardan az iş verildiği hallerde, aradaki ücret farkı zaman esasına göre ödenerek işçinin eksik aldığı ücret karşılanmazsa, yahut çalışma şartları uygulanmazsa.","III. Zorlayıcı sebepler:","İşçinin çalıştığı işyerinde bir haftadan fazla süre ile işin durmasını gerektirecek zorlayıcı sebepler ortaya çıkarsa."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:31":{"kanun":"İş Kanunu","kisa":"İK","madde":"31","baslik":"Askerlik ve kanundan doğan çalışma","fikralar":["Muvazzaf askerlik ödevi dışında manevra veya herhangi bir sebeple silah altına alınan veyahut herhangi bir kanundan doğan çalışma ödevi yüzünden işinden ayrılan işçinin iş sözleşmesi işinden ayrıldığı günden başlayarak iki ay sonra işverence feshedilmiş sayılır.","İşçinin bu haktan faydalanabilmesi için o işte en az bir yıl çalışmış olması şarttır. Bir yıldan çok çalışmaya karşılık her fazla yıl için, ayrıca iki gün eklenir. Şu kadar ki bu sürenin tamamı doksan günü geçemez.","İş sözleşmesinin feshedilmiş sayılabilmesi için beklenilmesi gereken süre içinde işçinin ücreti işlemez. Ancak özel kanunların bu husustaki hükümleri saklıdır. Bu süre içinde iş sözleşmesinin Kanundan doğan başka bir sebebe dayanılarak işveren veya işçi tarafından feshedildiği öteki tarafa bildirilmiş olsa bile, fesih için Kanunun gösterdiği süre bu sürenin bitiminden sonra işlemeye başlar. Ancak iş sözleşmesi belirli süreli olarak yapılmış ve sözleşme yukarıda yazılı süre içinde kendiliğinden sona eriyorsa bu madde hükümleri uygulanmaz.","Herhangi bir askeri ve kanuni ödev dolayısıyla işinden ayrılan işçiler bu ödevin sona ermesinden başlayarak iki ay içinde işe girmek istedikleri takdirde işveren bunları eski işleri veya benzeri işlerde boş yer varsa derhal, yoksa boşalacak ilk işe başka isteklilere tercih ederek, o andaki şartlarla işe almak zorundadır. Aranan şartlar bulunduğu halde işveren iş sözleşmesi yapma yükümlülüğünü yerine getirmezse, işe alınma isteğinde bulunan eski işçiye üç aylık ücret tutarında tazminat öder."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:18":{"kanun":"İş Kanunu","kisa":"İK","madde":"18","baslik":"Feshin geçerli sebebe dayandırılması","fikralar":["Otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır. (Ek cümle: 10/9/2014-6552/2 md.) Yer altı işlerinde çalışan işçilerde kıdem şartı aranmaz.","Altı aylık kıdem hesabında bu Kanunun 66 ncı maddesindeki süreler dikkate alınır.","Özellikle aşağıdaki hususlar fesih için geçerli bir sebep oluşturmaz:","a) Sendika üyeliği veya çalışma saatleri dışında veya işverenin rızası ile çalışma saatleri içinde sendikal faaliyetlere katılmak.","b) İşyeri sendika temsilciliği yapmak.","c) Mevzuattan veya sözleşmeden doğan haklarını takip veya yükümlülüklerini yerine getirmek için işveren aleyhine idari veya adli makamlara başvurmak veya bu hususta başlatılmış sürece katılmak.","d) Irk, renk, cinsiyet, medeni hal, aile yükümlülükleri, hamilelik, doğum, din, siyasi görüş ve benzeri nedenler.","e) 74 üncü maddede öngörülen ve kadın işçilerin çalıştırılmasının yasak olduğu sürelerde işe gelmemek.","f) Hastalık veya kaza nedeniyle 25 inci maddenin (I) numaralı bendinin (b) alt bendinde öngörülen bekleme süresinde işe geçici devamsızlık.","İşçinin altı aylık kıdemi, aynı işverenin bir veya değişik işyerlerinde geçen süreler birleştirilerek hesap edilir. İşverenin aynı işkolunda birden fazla işyerinin bulunması halinde, işyerinde çalışan işçi sayısı, bu işyerlerinde çalışan toplam işçi sayısına göre belirlenir.","İşletmenin bütününü sevk ve idare eden işveren vekili ve yardımcıları ile işyerinin bütününü sevk ve idare eden ve işçiyi işe alma ve işten çıkarma yetkisi bulunan işveren vekilleri hakkında bu madde, 19 ve 21 inci maddeler ile 25 inci maddenin son fıkrası uygulanmaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:20":{"kanun":"İş Kanunu","kisa":"İK","madde":"20","baslik":"Fesih bildirimine itiraz ve usulü","fikralar":["(Değişik birinci fıkra: 12/10/2017-7036/11 md.) İş sözleşmesi feshedilen işçi, fesih bildiriminde sebep gösterilmediği veya gösterilen sebebin geçerli bir sebep olmadığı iddiası ile fesih bildiriminin tebliği tarihinden itibaren bir ay içinde işe iade talebiyle, İş Mahkemeleri Kanunu hükümleri uyarınca arabulucuya başvurmak zorundadır. Arabuluculuk faaliyeti sonunda anlaşmaya varılamaması hâlinde, son tutanağın düzenlendiği tarihten itibaren, iki hafta içinde iş mahkemesinde dava açılabilir. Taraflar anlaşırlarsa uyuşmazlık aynı sürede iş mahkemesi yerine özel hakeme de götürülebilir. Arabulucuya başvurmaksızın doğrudan dava açılması sebebiyle davanın usulden reddi hâlinde ret kararı taraflara resen tebliğ edilir. Kesinleşen ret kararının da resen tebliğinden itibaren iki hafta içinde arabulucuya başvurulabilir.","Feshin geçerli bir sebebe dayandığını ispat yükümlülüğü işverene aittir. İşçi, feshin başka bir sebebe dayandığını iddia ettiği takdirde, bu iddiasını ispatla yükümlüdür.","(Değişik üçüncü fıkra: 12/10/2017-7036/11 md.) Dava ivedilikle sonuçlandırılır. Mahkemece verilen karar hakkında istinaf yoluna başvurulması hâlinde, bölge adliye mahkemesi ivedilikle ve kesin olarak karar verir.","(İptal dördüncü fıkra: Anayasa Mahkemesinin 19/10/2005 tarihli ve E.:2003/66, K.:2005/72 sayılı Kararı ile.)"],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:29":{"kanun":"İş Kanunu","kisa":"İK","madde":"29","baslik":"Toplu işçi çıkarma","fikralar":["İşveren; ekonomik, teknolojik, yapısal ve benzeri işletme, işyeri veya işin gerekleri sonucu toplu işçi çıkarmak istediğinde, bunu en az otuz gün önceden bir yazı ile, işyeri sendika temsilcilerine, ilgili bölge müdürlüğüne ve Türkiye İş Kurumuna bildirir.","İşyerinde çalışan işçi sayısı:","a) 20 ile 100 işçi arasında ise, en az 10 işçinin,","b) 101 ile 300 işçi arasında ise, en az yüzde on oranında işçinin,","c) 301 ve daha fazla ise, en az 30 işçinin,","İşine 17 nci madde uyarınca ve bir aylık süre içinde aynı tarihte veya farklı tarihlerde son verilmesi toplu işçi çıkarma sayılır.","Birinci fıkra uyarınca yapılacak bildirimde işçi çıkarmanın sebepleri, bundan etkilenecek işçi sayısı ve grupları ile işe son verme işlemlerinin hangi zaman diliminde gerçekleşeceğine ilişkin bilgilerin bulunması zorunludur.","Bildirimden sonra işyeri sendika temsilcileri ile işveren arasında yapılacak görüşmelerde, toplu işçi çıkarmanın önlenmesi ya da çıkarılacak işçi sayısının azaltılması yahut çıkarmanın işçiler açısından olumsuz etkilerinin en aza indirilmesi konuları ele alınır. Görüşmelerin sonunda, toplantının yapıldığını gösteren bir belge düzenlenir.","Fesih bildirimleri, işverenin toplu işçi çıkarma isteğini bölge müdürlüğüne bildirmesinden otuz gün sonra hüküm doğurur.","İşyerinin bütünüyle kapatılarak kesin ve devamlı suretle faaliyete son verilmesi halinde, işveren sadece durumu en az otuz gün önceden ilgili bölge müdürlüğüne ve Türkiye İş Kurumuna bildirmek ve işyerinde ilan etmekle yükümlüdür. İşveren toplu işçi çıkarmanın kesinleşmesinden itibaren altı ay içinde aynı nitelikteki iş için yeniden işçi almak istediği takdirde nitelikleri uygun olanları tercihen işe çağırır.","Mevsim ve kampanya işlerinde çalışan işçilerin işten çıkarılmaları hakkında, işten çıkarma bu işlerin niteliğine bağlı olarak yapılıyorsa, toplu işçi çıkarmaya ilişkin hükümler uygulanmaz.","İşveren toplu işçi çıkarılmasına ilişkin hükümleri 18, 19, 20 ve 21 inci madde hükümlerinin uygulanmasını engellemek amacıyla kullanamaz; aksi halde işçi bu maddelere göre dava açabilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"tbk:440":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"440","baslik":"1. İşçinin ölümü","fikralar":["Sözleşme, işçinin ölümüyle kendiliğinden sona erer. İşveren, işçinin sağ kalan eşine ve ergin olmayan çocuklarına, yoksa bakmakla yükümlü olduğu kişilere, ölüm gününden başlayarak bir aylık; hizmet ilişkisi beş yıldan uzun bir süre devam etmişse, iki aylık ücret tutarında bir ödeme yapmakla yükümlüdür."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:3":{"kanun":"İş Kanunu","kisa":"İK","madde":"3","baslik":"(Ek fıkra: 23/7/2010-6009/48 md.; Mülga dördüncü fıkra: 20/6/2012-6331/37 md.)","fikralar":["Bu Kanunun kapsamına giren nitelikte bir işyerini kuran, her ne suretle olursa olsun devralan, çalışma konusunu kısmen veya tamamen değiştiren veya herhangi bir sebeple faaliyetine son veren ve işyerini kapatan işveren, işyerinin unvan ve adresini, çalıştırılan işçi sayısını, çalışma konusunu, işin başlama veya bitme gününü, kendi adını ve soyadını yahut unvanını, adresini, varsa işveren vekili veya vekillerinin adı, soyadı ve adreslerini bir ay içinde bölge müdürlüğüne bildirmek zorundadır.","(Değişik ikinci fıkra: 15/5/2008-5763/1 md.) Bu Kanunun 2 nci maddesinin altıncı fıkrasına göre iş alan alt işveren; kendi işyerinin tescili için asıl işverenden aldığı yazılı alt işverenlik sözleşmesi ve gerekli belgelerle birlikte, birinci fıkra hükmüne göre bildirim yapmakla yükümlüdür. Bölge müdürlüğünce tescili yapılan bu işyerine ait belgeler gerektiğinde iş müfettişlerince incelenir. İnceleme sonucunda muvazaalı işlemin tespiti halinde, bu tespite ilişkin gerekçeli müfettiş raporu işverenlere tebliğ edilir. Bu rapora karşı tebliğ tarihinden itibaren otuz iş günü içinde işverenlerce yetkili iş mahkemesine itiraz edilebilir. (Değişik beşinci cümle: 16/9/2014-6552/1 md.) İtiraz üzerine görülecek olan dava basit yargılama usulüne göre dört ay içinde sonuçlandırılır. Mahkemece verilen kararın temyizi hâlinde Yargıtay altı ay içinde kesin olarak karar verir. Kamu idarelerince bu raporlara karşı yetkili iş mahkemelerine itiraz edilmesi ve mahkeme kararlarına karşı diğer kanun yollarına başvurulması zorunludur. Rapora otuz iş günü içinde itiraz edilmemiş veya mahkeme muvazaalı işlemin tespitini onamış ise tescil işlemi iptal edilir ve alt işverenin işçileri başlangıçtan itibaren asıl işverenin işçileri sayılır.","(Ek fıkra:11/6/2003-4884/10 md.) Ancak, şirketlerin tescil kayıtları ise ticaret sicili memurluklarının gönderdiği belgeler üzerinden yapılır ve bu belgeler ilgili ticaret sicili memurluğunca bir ay içinde Çalışma ve Sosyal Güvenlik Bakanlığı ilgili bölge müdürlüklerine gönderilir.","(Ek fıkra: 15/5/2008-5763/1 md.) Asıl işveren-alt işveren ilişkisinin kurulması, bildirimi ve işyerinin tescili ile yapılacak sözleşmede bulunması gerekli diğer hususlara ilişkin usul ve esaslar, Çalışma ve Sosyal Güvenlik Bakanlığı tarafından çıkarılacak yönetmelikle belirlenir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"tbk:420":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"420","baslik":"V. Ceza koşulu ve ibra","fikralar":["Hizmet sözleşmelerine sadece işçi aleyhine konulan ceza koşulu geçersizdir.","İşçinin işverenden alacağına ilişkin ibra sözleşmesinin yazılı olması, ibra tarihi itibarıyla sözleşmenin sona ermesinden başlayarak en az bir aylık sürenin geçmiş bulunması, ibra konusu alacağın türünün ve miktarının açıkça belirtilmesi, ödemenin hak tutarına nazaran noksansız ve banka aracılığıyla yapılması şarttır. Bu unsurları taşımayan ibra sözleşmeleri veya ibraname kesin olarak hükümsüzdür.","Hakkın gerçek tutarda ödendiğini ihtiva etmeyen ibra sözleşmeleri veya ibra beyanını muhtevi diğer ödeme belgeleri, içerdikleri miktarla sınırlı olarak makbuz hükmündedir. Bu hâlde dahi, ödemelerin banka aracılığıyla yapılmış olması zorunludur.","İkinci ve üçüncü fıkra hükümleri, destekten yoksun kalanlar ile işçinin diğer yakınlarının isteyebilecekleri dâhil, hizmet sözleşmesinden doğan bütün tazminat alacaklarına da uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:63":{"kanun":"İş Kanunu","kisa":"İK","madde":"63","baslik":"Çalışma süresi","fikralar":["Genel bakımdan çalışma süresi haftada en çok kırkbeş saattir. Aksi kararlaştırılmamışsa bu süre, işyerlerinde haftanın çalışılan günlerine eşit ölçüde bölünerek uygulanır. (Ek cümle: 10/9/2014-6552/7 md.; Değişik cümle: 4/4/2015-6645/36 md.) Yer altı maden işlerinde çalışan işçilerin çalışma süresi; günde en çok yedi buçuk, haftada en çok otuz yedi buçuk saattir.","Tarafların anlaşması ile haftalık normal çalışma süresi, işyerlerinde haftanın çalışılan günlerine, günde onbir saati aşmamak koşulu ile farklı şekilde dağıtılabilir. Bu halde, iki aylık süre içinde işçinin haftalık ortalama çalışma süresi, normal haftalık çalışma süresini aşamaz. Denkleştirme süresi toplu iş sözleşmeleri ile dört aya kadar artırılabilir. (Ek cümle: 6/5/2016-6715/3 md.) Turizm sektöründe dört aylık süre içinde işçinin haftalık ortalama çalışma süresi, normal haftalık çalışma süresini aşamaz; denkleştirme süresi toplu iş sözleşmeleri ile altı aya kadar artırılabilir.","Çalışma sürelerinin yukarıdaki esaslar çerçevesinde uygulama şekilleri, Çalışma ve Sosyal Güvenlik Bakanlığı tarafından hazırlanacak bir yönetmelikle düzenlenir.","(Mülga dördüncü fıkra: 20/6/2012-6331/37 md.)"],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:69":{"kanun":"İş Kanunu","kisa":"İK","madde":"69","baslik":"Gece süresi ve gece çalışmaları","fikralar":["Çalışma hayatında \"gece\" en geç saat 20.00'de başlayarak en erken saat 06.00'ya kadar geçen ve her halde en fazla onbir saat süren dönemdir.","Bazı işlerin niteliğine ve gereğine göre yahut yurdun bazı bölgelerinin özellikleri bakımından, çalışma hayatına ilişkin \"gece\" başlangıcının daha geriye alınması veya yaz ve kış saatlerinin ayarlanması, yahut gün döneminin başlama ve bitme saatlerinin belirtilmesi suretiyle birinci fıkradaki hükmün uygulama şekillerini tespit etmek yahut bazı gece çalışmalarına herhangi bir oranda fazla ücret ödenmesi usulünü koymak veyahut gece işletilmelerinde ekonomik bir zorunluluk bulunmayan işyerlerinde işçilerin gece çalışmalarını yasak etmek üzere yönetmelikler çıkartılabilir.","İşçilerin gece çalışmaları yedibuçuk saati geçemez. (Ek cümle: 4/4/2015-6645/37 md.) Ancak, turizm, özel güvenlik, sağlık hizmeti ve 30/5/2013 tarihli ve 6491 sayılı Türk Petrol Kanunu uyarınca petrol araştırma, arama ve sondaj faaliyetleri kapsamında yürütülen işlerde işçinin yazılı onayının alınması şartıyla yedi buçuk saatin üzerinde gece çalışması yaptırılabilir.","(Mülga dördüncü fıkra: 20/6/2012-6331/37 md.)","(Mülga beşinci fıkra: 20/6/2012-6331/37 md.)","(Mülga altıncı fıkra: 20/6/2012-6331/37 md.)","Gece ve gündüz işletilen ve nöbetleşe işçi postaları kullanılan işlerde, bir çalışma haftası gece çalıştırılan işçilerin, ondan sonra gelen ikinci çalışma haftası gündüz çalıştırılmaları suretiyle postalar sıraya konur. Gece ve gündüz postalarında iki haftalık nöbetleşme esası da uygulanabilir.","Postası değiştirilecek işçi kesintisiz en az onbir saat dinlendirilmeden diğer postada çalıştırılamaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:46":{"kanun":"İş Kanunu","kisa":"İK","madde":"46","baslik":"Hafta tatili ücreti","fikralar":["Bu Kanun kapsamına giren işyerlerinde, işçilere tatil gününden önce 63 üncü maddeye göre belirlenen iş günlerinde çalışmış olmaları koşulu ile yedi günlük bir zaman dilimi içinde kesintisiz en az yirmidört saat dinlenme (hafta tatili) verilir. (Ek cümleler:10/7/2025-7553/9 md.) Ancak Kültür ve Turizm Bakanlığı tarafından turizm işletmesi belgesi verilen konaklama tesislerinde çalışan işçilerin bu fıkra kapsamında hak kazandığı hafta tatili, işçinin yazılı talebi veya onayı ile hak kazandığı günü takip eden dört gün içinde kullandırılabilir. Bu halde işçinin hak kazandığı hafta tatilinde yaptığı çalışmaların günlük normal çalışma süresi kadarlık kısmı fazla çalışmanın hesabında dikkate alınmaz. İşçi verdiği onayı otuz gün önceden işverene yazılı olarak bildirimde bulunmak kaydıyla geri alabilir.","Çalışılmayan hafta tatili günü için işveren tarafından bir iş karşılığı olmaksızın o günün ücreti tam olarak ödenir.","Şu kadar ki;","a) Çalışmadığı halde kanunen çalışma süresinden sayılan zamanlar ile günlük ücret ödenen veya ödenmeyen kanundan veya sözleşmeden doğan tatil günleri,","b) (Değişik: 4/4/2015-6645/35 md.) Ek 2 nci maddede sayılan izin süreleri,","c) Bir haftalık süre içinde kalmak üzere işveren tarafından verilen diğer izinlerle hekim raporuyla verilen hastalık ve dinlenme izinleri,","Çalışılmış günler gibi hesaba katılır.","Zorlayıcı ve ekonomik bir sebep olmadan işyerindeki çalışmanın haftanın bir veya birkaç gününde işveren tarafından tatil edilmesi halinde haftanın çalışılmayan günleri ücretli hafta tatiline hak kazanmak için çalışılmış sayılır.","Bir işyerinde işin bir haftadan fazla bir süre ile tatil edilmesini gerektiren zorlayıcı sebepler ortaya çıktığı zaman, 24 ve 25 inci maddelerin (III) numaralı bentlerinde gösterilen zorlayıcı sebeplerden ötürü çalışılmayan günler için işçilere ödenen yarım ücret hafta tatili günü için de ödenir.","Yüzde usulünün uygulandığı işyerlerinde hafta tatili ücreti işverence işçiye ödenir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:47":{"kanun":"İş Kanunu","kisa":"İK","madde":"47","baslik":"Genel tatil ücreti","fikralar":["Bu Kanun kapsamına giren işyerlerinde çalışan işçilere, kanunlarda ulusal bayram ve genel tatil günü olarak kabul edilen günlerde çalışmazlarsa, bir iş karşılığı olmaksızın o günün ücretleri tam olarak, tatil yapmayarak çalışırlarsa ayrıca çalışılan her gün için bir günlük ücreti ödenir.","Yüzde usulünün uygulandığı işyerlerinde işçilerin ulusal bayram ve genel tatil ücretleri işverence işçiye ödenir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:74":{"kanun":"İş Kanunu","kisa":"İK","madde":"74","baslik":"Analık halinde çalışma ve süt izni","fikralar":["Kadın işçilerin doğumdan önce sekiz ve doğumdan sonra onaltı hafta olmak üzere toplam yirmidört haftalık süre için çalıştırılmamaları esastır. Çoğul gebelik halinde doğumdan önce çalıştırılmayacak sekiz haftalık süreye iki hafta süre eklenir. Ancak, sağlık durumu uygun olduğu takdirde, doktorun onayı ile kadın işçi isterse doğumdan önceki iki haftaya kadar işyerinde çalışabilir. Bu durumda, kadın işçinin çalıştığı süreler doğum sonrası sürelere eklenir. (Ek cümle: 13/2/2011-6111/76 md.) Kadın işçinin erken doğum yapması halinde ise doğumdan önce kullanamadığı çalıştırılmayacak süreler, doğum sonrası sürelere eklenmek suretiyle kullandırılır. (Ek cümleler: 29/1/2016-6663/22 md.) Doğumda veya doğum sonrasında annenin ölümü hâlinde, doğum sonrası kullanılamayan süreler babaya kullandırılır. Üç yaşını doldurmamış çocuğu evlat edinen eşlerden birine veya evlat edinene çocuğun aileye fiilen teslim edildiği tarihten itibaren sekiz hafta analık hâli izni kullandırılır. (Ek cümle:22/4/2026-7578/15 md.) Bir veya daha fazla çocuğa eşiyle birlikte veya münferit olarak koruyucu aile olan işçiye, çocuğun teslim edildiği tarihten sonra isteği üzerine on gün ücretsiz izin verilir.","(Ek fıkra: 29/1/2016-6663/22 md.) Birinci fıkra uyarınca kullanılan doğum sonrası analık hâli izninin bitiminden itibaren çocuğunun bakımı ve yetiştirilmesi amacıyla ve çocuğun hayatta olması kaydıyla kadın işçi ile üç yaşını doldurmamış çocuğu evlat edinen kadın veya erkek işçilere istekleri hâlinde birinci doğumda altmış gün, ikinci doğumda yüz yirmi gün, sonraki doğumlarda ise yüz seksen gün süreyle haftalık çalışma süresinin yarısı kadar ücretsiz izin verilir. Çoğul doğum hâlinde bu sürelere otuzar gün eklenir. Çocuğun engelli doğması hâlinde bu süre üç yüz altmış gün olarak uygulanır. Bu fıkra hükümlerinden yararlanılan süre içerisinde süt iznine ilişkin hükümler uygulanmaz.","Yukarıda öngörülen süreler işçinin sağlık durumuna ve işin özelliğine göre doğumdan önce ve sonra gerekirse artırılabilir. Bu süreler hekim raporu ile belirtilir.","Hamilelik süresince kadın işçiye periyodik kontroller için ücretli izin verilir.","Hekim raporu ile gerekli görüldüğü takdirde, hamile kadın işçi sağlığına uygun daha hafif işlerde çalıştırılır. Bu halde işçinin ücretinde bir indirim yapılmaz.","İsteği halinde kadın işçiye, yirmidört haftalık sürenin tamamlanmasından veya çoğul gebelik halinde yirmialtı haftalık süreden sonra altı aya kadar ücretsiz izin verilir. (Ek cümle: 29/1/2016-6663/22 md.) Bu izin, üç yaşını doldurmamış çocuğu evlat edinme hâlinde eşlerden birine veya evlat edinene verilir. Bu süre, yıllık ücretli izin hakkının hesabında dikkate alınmaz.","Kadın işçilere bir yaşından küçük çocuklarını emzirmeleri için günde toplam birbuçuk saat süt izni verilir. Bu sürenin hangi saatler arasında ve kaça bölünerek kulllanılacağını işçi kendisi belirler. Bu süre günlük çalışma süresinden sayılır.","(Ek fıkra: 29/1/2016-6663/22 md.) Bu madde hükümleri iş sözleşmesi ile çalışan ve bu Kanunun kapsamında olan veya olmayan her türlü işçi için uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ik:2":{"kanun":"İş Kanunu","kisa":"İK","madde":"2","baslik":"Tanımlar","fikralar":["Bir iş sözleşmesine dayanarak çalışan gerçek kişiye işçi, işçi çalıştıran gerçek veya tüzel kişiye yahut tüzel kişiliği olmayan kurum ve kuruluşlara işveren, işçi ile işveren arasında kurulan ilişkiye iş ilişkisi denir. İşveren tarafından mal veya hizmet üretmek amacıyla maddî olan ve olmayan unsurlar ile işçinin birlikte örgütlendiği birime işyeri denir.","İşverenin işyerinde ürettiği mal veya hizmet ile nitelik yönünden bağlılığı bulunan ve aynı yönetim altında örgütlenen yerler (işyerine bağlı yerler) ile dinlenme, çocuk emzirme, yemek, uyku, yıkanma, muayene ve bakım, beden ve meslekî eğitim ve avlu gibi diğer eklentiler ve araçlar da işyerinden sayılır.","İşyeri, işyerine bağlı yerler, eklentiler ve araçlar ile oluşturulan iş organizasyonu kapsamında bir bütündür."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"}},"rozetler":{},"sorular":null,"tablo_liste":[{"id":"t-bildirim","ad":"Bildirim (ihbar) süreleri","grup":"Sona erme","html":"<table>\n<thead>\n<tr>\n<th>İşçinin kıdemi<\/th>\n<th>Bildirim süresi<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>6 aydan az<\/td>\n<td>2 hafta<\/td>\n<\/tr>\n<tr>\n<td>6 ay – 1,5 yıl<\/td>\n<td>4 hafta<\/td>\n<\/tr>\n<tr>\n<td>1,5 yıl – 3 yıl<\/td>\n<td>6 hafta<\/td>\n<\/tr>\n<tr>\n<td>3 yıldan fazla<\/td>\n<td>8 hafta<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Kural<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Artırma<\/td>\n<td>Sözleşmeyle artırılabilir, azaltılamaz; Yargıtay'a göre en fazla 4 katına kadar<\/td>\n<\/tr>\n<tr>\n<td>Farklı süre<\/td>\n<td>İşçiye ve işverene farklı süre konamaz; konursa iki tarafa da uzun olan uygulanır<\/td>\n<\/tr>\n<tr>\n<td>Eksik süre verilmesi<\/td>\n<td>Eksik kısım değil, sürenin tamamı kadar ihbar tazminatı<\/td>\n<\/tr>\n<tr>\n<td>Yeni iş arama izni<\/td>\n<td>Günde en az 2 saat, ücret kesilmez; izinde çalıştırılırsa %100 zamlı<\/td>\n<\/tr>\n<tr>\n<td>Kötüniyet tazminatı<\/td>\n<td>Bildirim süresinin 3 katı (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:17\" data-f=\"6\">İşK m. 17/6<\/a>)<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Dayanak: <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:17\">İşK m. 17<\/a>.<\/p>"},{"id":"t-fesih-sureleri","ad":"Fesih hakkının süreleri","grup":"Sona erme","html":"<table>\n<thead>\n<tr>\n<th>Durum<\/th>\n<th>Süre<\/th>\n<th>Ne zaman başlar<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Ahlak ve iyi niyete aykırılıkla haklı fesih (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:26\">İşK m. 26<\/a>)<\/td>\n<td>6 iş günü<\/td>\n<td>Davranışın öğrenildiği gün<\/td>\n<\/tr>\n<tr>\n<td>Üst sınır<\/td>\n<td>1 yıl<\/td>\n<td>Fiilin gerçekleştiği gün<\/td>\n<\/tr>\n<tr>\n<td>İşçi maddi çıkar sağlamışsa<\/td>\n<td>1 yıllık süre uygulanmaz<\/td>\n<td>6 iş günü işlemeye devam eder<\/td>\n<\/tr>\n<tr>\n<td>Disiplin kurulu öngörülmüşse<\/td>\n<td>6 iş günü<\/td>\n<td>Kurulun karar tarihi<\/td>\n<\/tr>\n<tr>\n<td>Ücretin ödenmemesi<\/td>\n<td>Ödenmeme sürdükçe süre işlemez<\/td>\n<td>Süregelen durum<\/td>\n<\/tr>\n<tr>\n<td>Mobbing gibi süregelen eylem<\/td>\n<td>6 iş günü<\/td>\n<td>Son eylem<\/td>\n<\/tr>\n<tr>\n<td>Sağlık ve zorlayıcı sebepler<\/td>\n<td>Kanuni süre yok<\/td>\n<td>Makul süre içinde<\/td>\n<\/tr>\n<tr>\n<td>Esaslı değişikliğe cevap (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:22\">İşK m. 22<\/a>)<\/td>\n<td>6 iş günü<\/td>\n<td>Yazılı bildirim<\/td>\n<\/tr>\n<tr>\n<td>Baskıyla verilen istifa ya da ikalenin iptali (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5\" data-a=\"tbk:39\">TBK m. 39<\/a>)<\/td>\n<td>1 yıl<\/td>\n<td>Korkutmanın etkisinin kalkması<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Süreler hak düşürücüdür; hâkim kendiliğinden gözetir.<\/p>"},{"id":"t-hakli-sebep","ad":"Haklı fesihte sayı ve süre şartları","grup":"Sona erme","html":"<table>\n<thead>\n<tr>\n<th>Sebep<\/th>\n<th>Ölçü<\/th>\n<th>Dayanak<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Devamsızlık<\/td>\n<td>Ardı ardına 2 iş günü; bir ayda 2 kez tatil ertesi iş günü; bir ayda 3 iş günü<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:25\">İşK m. 25<\/a>/II-g<\/td>\n<\/tr>\n<tr>\n<td>İşyeri eşyasına zarar<\/td>\n<td>30 günlük ücreti aşan zarar<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:25\">İşK m. 25<\/a>/II<\/td>\n<\/tr>\n<tr>\n<td>Hapis cezası gerektiren suç<\/td>\n<td>İşyerinde 7 günden fazla hapisle cezalandırılan, ertelenmeyen suç<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:25\">İşK m. 25<\/a>/II-f<\/td>\n<\/tr>\n<tr>\n<td>Kusurlu hastalık (içki, düzensiz yaşayış)<\/td>\n<td>Ardı ardına 3 iş günü ya da ayda 5 iş gününden fazla devamsızlık<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:25\" data-f=\"1\">İşK m. 25/I<\/a><\/td>\n<\/tr>\n<tr>\n<td>Diğer hastalık, kaza, doğum, gebelik<\/td>\n<td>Bildirim süresi + 6 hafta aşılınca (3 yıldan fazla kıdemde 14 hafta)<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:25\" data-f=\"1\">İşK m. 25/I<\/a><\/td>\n<\/tr>\n<tr>\n<td>Zorlayıcı sebep (işçi ya da işveren)<\/td>\n<td>İşin 1 haftadan fazla durması<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:24\">İşK m. 24<\/a>/III, <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:25\">m. 25<\/a>/III<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-aski","ad":"Askı hâlleri","grup":"Sona erme","html":"<table>\n<thead>\n<tr>\n<th>Hâl<\/th>\n<th>Sözleşmeye etkisi<\/th>\n<th>Süre ve sonuç<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Muvazzaf askerlik<\/td>\n<td>Askı değil, işçinin feshi<\/td>\n<td>1 yıllık kıdem varsa kıdem tazminatı<\/td>\n<\/tr>\n<tr>\n<td>Celp, manevra, kanuni ödev<\/td>\n<td>Askı, ücret işlemez<\/td>\n<td>2 ay + 1 yıldan fazla her yıl için 2 gün, en çok 90 gün (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:31\">İşK m. 31<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Askerlik ve ödev sonrası dönüş<\/td>\n<td>İşveren yeniden almak zorunda<\/td>\n<td>Ödevin bitiminden 2 ay içinde başvuru; almazsa 3 aylık ücret tazminatı<\/td>\n<\/tr>\n<tr>\n<td>Hastalık ve rapor<\/td>\n<td>Askı; işçiden savunma istenemez<\/td>\n<td>Bildirim süresi raporun bitiminde işler<\/td>\n<\/tr>\n<tr>\n<td>Doğum<\/td>\n<td>Çalıştırma yasağı<\/td>\n<td>Doğumdan önce 8, sonra 16 hafta<\/td>\n<\/tr>\n<tr>\n<td>Ücretsiz izin<\/td>\n<td>İşçinin yazılı rızası gerekir<\/td>\n<td>Rıza yoksa esaslı değişiklik, ücret borcu sürer<\/td>\n<\/tr>\n<tr>\n<td>Kısa çalışma<\/td>\n<td>İŞKUR onayıyla<\/td>\n<td>En çok 3 ay; işsizlik sigortasından ödenek<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-is-guvencesi","ad":"İş güvencesinin şartları","grup":"Sona erme","html":"<table>\n<thead>\n<tr>\n<th>Şart<\/th>\n<th>Ayrıntı<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Tabi olunan kanun<\/td>\n<td>İş Kanunu ya da Basın İş Kanunu (TBK ve Deniz İş işçileri dışarıda)<\/td>\n<\/tr>\n<tr>\n<td>İşçi sayısı<\/td>\n<td>En az 30; aynı iş kolundaki bütün işyerleri toplanır (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:18\" data-f=\"4\">İşK m. 18/4<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Kıdem<\/td>\n<td>En az 6 ay; fesih bildiriminin yapıldığı tarihte dolmuş olmalı (yer altı işlerinde aranmaz)<\/td>\n<\/tr>\n<tr>\n<td>Sözleşme<\/td>\n<td>Belirsiz süreli<\/td>\n<\/tr>\n<tr>\n<td>İşveren vekili<\/td>\n<td>İşletmenin bütününü yöneten (ve yardımcıları) ile işyerinin bütününü yöneten <strong>ve<\/strong> işe alma-çıkarma yetkisi olan vekil kapsam dışı (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:18\" data-f=\"5\">İşK m. 18/5<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>İşçi lehine değişiklik<\/td>\n<td>30 işçi ve 6 ay şartları sözleşmeyle düşürülebilir, ağırlaştırılamaz<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-ise-iade","ad":"İşe iade süreci","grup":"Sona erme","html":"<table>\n<thead>\n<tr>\n<th>Aşama<\/th>\n<th>Süre<\/th>\n<th>Sonuç<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Arabulucuya başvuru<\/td>\n<td>Fesih bildiriminin tebliğinden 1 ay<\/td>\n<td>Dava şartı; bildirim süresinin dolması beklenmez<\/td>\n<\/tr>\n<tr>\n<td>İşe iade davası<\/td>\n<td>Son tutanaktan 2 hafta<\/td>\n<td>Hak düşürücü; dava ivedilikle görülür<\/td>\n<\/tr>\n<tr>\n<td>İşe başlamak için başvuru<\/td>\n<td>Kesinleşen kararın tebliğinden 10 iş günü<\/td>\n<td>Başvurmazsa fesih geçerli feshin sonuçlarını doğurur<\/td>\n<\/tr>\n<tr>\n<td>İşverenin daveti<\/td>\n<td>Başvurudan 1 ay<\/td>\n<td>Davet eski ya da eşdeğer işe ve samimi olmalı<\/td>\n<\/tr>\n<tr>\n<td>İşe başlatmama tazminatı<\/td>\n<td>En az 4, en çok 8 aylık ücret<\/td>\n<td>Uygulamada 5 yıla kadar kıdemde 4, 5–15 yılda 6, 15 yıldan fazlasında 8 ay<\/td>\n<\/tr>\n<tr>\n<td>Boşta geçen süre<\/td>\n<td>En çok 4 aylık ücret ve diğer haklar<\/td>\n<td>4 ay kıdeme de eklenir<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Dayanak: <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:20\">İşK m. 20<\/a>–21.<\/p>"},{"id":"t-toplu-cikarma","ad":"Toplu işçi çıkarma","grup":"Sona erme","html":"<table>\n<thead>\n<tr>\n<th>İşyerindeki işçi sayısı<\/th>\n<th>Bir ayda çıkarılan en az işçi<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>20 – 100<\/td>\n<td>10 işçi<\/td>\n<\/tr>\n<tr>\n<td>101 – 300<\/td>\n<td>İşçilerin %10'u<\/td>\n<\/tr>\n<tr>\n<td>301 ve üzeri<\/td>\n<td>30 işçi<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<table>\n<thead>\n<tr>\n<th>Yükümlülük<\/th>\n<th>Süre<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Bildirim (sendika temsilcileri, bölge müdürlüğü, İŞKUR)<\/td>\n<td>En az 30 gün önceden, yazılı<\/td>\n<\/tr>\n<tr>\n<td>Fesihlerin hüküm doğurması<\/td>\n<td>Bölge müdürlüğüne bildirimden 30 gün sonra<\/td>\n<\/tr>\n<tr>\n<td>Çıkarılanları tercihen işe çağırma<\/td>\n<td>Çıkarmanın kesinleşmesinden 6 ay içinde<\/td>\n<\/tr>\n<tr>\n<td>Bildirime uymama<\/td>\n<td>İdari para cezası; fesih bu yüzden geçersiz olmaz<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Dayanak: <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:29\">İşK m. 29<\/a>. Sayıya yalnız işletmesel sebeple yapılan fesihler girer.<\/p>"},{"id":"t-tazminatlar","ad":"Tazminatlar karşılaştırması","grup":"Tazminat ve alacaklar","html":"<table>\n<thead>\n<tr>\n<th>Tazminat<\/th>\n<th>Ne zaman<\/th>\n<th>Tutar<\/th>\n<th>Ücret<\/th>\n<th>Not<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Kıdem<\/td>\n<td>En az 1 yıl kıdem + kanundaki sona erme hâli<\/td>\n<td>Her tam yıl için 30 gün (her ay 2,5 gün)<\/td>\n<td>Son, giydirilmiş brüt<\/td>\n<td>Tavan var; fesih tarihinden mevduata uygulanan en yüksek faiz; yalnız damga vergisi<\/td>\n<\/tr>\n<tr>\n<td>İhbar<\/td>\n<td>Bildirim süresine uymayan taraf öder<\/td>\n<td>Bildirim süresi kadar<\/td>\n<td>Giydirilmiş<\/td>\n<td>Tavan yok; yasal faiz; gelir ve damga vergisi<\/td>\n<\/tr>\n<tr>\n<td>Kötüniyet<\/td>\n<td>Fesih hakkının kötüye kullanılması (iş güvencesi dışı)<\/td>\n<td>Bildirim süresinin 3 katı<\/td>\n<td><\/td>\n<td>Yalnız işveren öder<\/td>\n<\/tr>\n<tr>\n<td>İşe başlatmama<\/td>\n<td>Geçersiz fesih + işe başlatmama<\/td>\n<td>4–8 aylık ücret<\/td>\n<td>Çıplak<\/td>\n<td>Sendikal tazminatla birlikte istenemez<\/td>\n<\/tr>\n<tr>\n<td>Boşta geçen süre<\/td>\n<td>Geçersiz fesih<\/td>\n<td>En çok 4 aylık ücret ve diğer haklar<\/td>\n<td>Çıplak<\/td>\n<td>İşe başlatılsa da ödenir<\/td>\n<\/tr>\n<tr>\n<td>Sendikal<\/td>\n<td>Sendikal nedenle fesih ya da ayrımcılık<\/td>\n<td>En az 1 yıllık ücret<\/td>\n<td><\/td>\n<td>İşe başlama başvurusuna bağlı değil<\/td>\n<\/tr>\n<tr>\n<td>Askerlik sonrası işe almama<\/td>\n<td>2 ay içinde başvuran işçiyi almama<\/td>\n<td>3 aylık ücret<\/td>\n<td><\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:31\">İşK m. 31<\/a><\/td>\n<\/tr>\n<tr>\n<td>Ölüm (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5\" data-a=\"tbk:440\">TBK m. 440<\/a>)<\/td>\n<td>İşçinin ölümü<\/td>\n<td>1 aylık; iş ilişkisi 5 yıldan uzunsa 2 aylık<\/td>\n<td><\/td>\n<td>Eşe, çocuklara, bakmakla yükümlü olunanlara; kıdemle birlikte istenir<\/td>\n<\/tr>\n<tr>\n<td>Yıllık izin ücreti<\/td>\n<td>Sözleşme herhangi bir sebeple sona erince<\/td>\n<td>Kullanılmayan gün sayısı kadar<\/td>\n<td>Son, çıplak<\/td>\n<td>Tavan yok<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-kidem","ad":"Kıdem tazminatı","grup":"Tazminat ve alacaklar","html":"<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Kural<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Genel şart<\/td>\n<td>Aynı işverene bağlı en az 1 yıl çalışma (30 işçi, 6 ay şartı aranmaz)<\/td>\n<\/tr>\n<tr>\n<td>Hak kazandıran sona erme<\/td>\n<td>İşverenin feshi (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:25\">m. 25<\/a>/II hariç), işçinin haklı feshi, muvazzaf askerlik, emeklilik ya da yaş dışı şartları SGK yazısıyla belgeleyerek ayrılma, kadının evlenmeden 1 yıl içinde ayrılması, ölüm<\/td>\n<\/tr>\n<tr>\n<td>Kıdem tazminatı doğmayan<\/td>\n<td>Haklı sebepsiz istifa, ikale (kanunda yok), <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:25\">m. 25<\/a>/II'ye dayalı fesih<\/td>\n<\/tr>\n<tr>\n<td>Süre<\/td>\n<td>Fiilen işe başlama tarihinden; önceki dönemde tazminat ödenmemişse 5 yıllık zamanaşımı girmemek şartıyla birleştirilir; işe başlatılmayan işçiye 4 ay eklenir<\/td>\n<\/tr>\n<tr>\n<td>Tutar<\/td>\n<td>Her tam yıl için 30 günlük giydirilmiş brüt ücret; fazla çalışma ücreti ve tek seferlik ödemeler girmez<\/td>\n<\/tr>\n<tr>\n<td>Tavan<\/td>\n<td>En yüksek devlet memurunun bir hizmet yılı için emeklilik ikramiyesi (altı ayda bir değişir)<\/td>\n<\/tr>\n<tr>\n<td>Faiz ve vergi<\/td>\n<td>Fesih tarihinden mevduata uygulanan en yüksek faiz; yalnız damga vergisi (binde 7,59)<\/td>\n<\/tr>\n<tr>\n<td>Devir<\/td>\n<td>Devralan bütün süreden, devreden kendi dönemiyle sınırlı sorumlu; 2 yıllık sınır kıdeme uygulanmaz<\/td>\n<\/tr>\n<tr>\n<td>Zamanaşımı<\/td>\n<td>5 yıl (İşK ek <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:3\">m. 3<\/a>)<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-zamanasimi","ad":"Zamanaşımı ve ibra","grup":"Tazminat ve alacaklar","html":"<table>\n<thead>\n<tr>\n<th>Alacak<\/th>\n<th>Süre<\/th>\n<th>Başlangıç<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Kıdem, ihbar, kötüniyet tazminatı<\/td>\n<td>5 yıl<\/td>\n<td>Sözleşmenin sona ermesi<\/td>\n<\/tr>\n<tr>\n<td>Ücret, fazla çalışma<\/td>\n<td>5 yıl<\/td>\n<td>Her ayın ücretinin ödeneceği tarih<\/td>\n<\/tr>\n<tr>\n<td>Yıllık izin ücreti<\/td>\n<td>5 yıl<\/td>\n<td>Sözleşmenin sona ermesi (geçmiş bütün yıllar istenir)<\/td>\n<\/tr>\n<tr>\n<td>İbra sözleşmesi<\/td>\n<td>Sona ermeden en az 1 ay sonra<\/td>\n<td>Yazılı; alacağın türü ve miktarı açık; ödeme banka aracılığıyla (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5\" data-a=\"tbk:420\">TBK m. 420<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Aşırı yararlanma (Yargıtay)<\/td>\n<td>%50'yi aşan oransızlık<\/td>\n<td>%25–50 arası olaya göre<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Zamanaşımı dolan alacak eksik borca dönüşür; işveren def'i ileri sürerse dava reddedilir.<\/p>"},{"id":"t-calisma","ad":"Çalışma süreleri","grup":"Çalışma ve dinlenme","html":"<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Süre<\/th>\n<th>Not<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Haftalık çalışma<\/td>\n<td>En çok 45 saat (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:63\">İşK m. 63<\/a>)<\/td>\n<td>Altı gün çalışılan işyerinde günlük 7,5 saat<\/td>\n<\/tr>\n<tr>\n<td>Yer altı maden işleri<\/td>\n<td>Haftalık 37,5 saat<\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>Günlük üst sınır<\/td>\n<td>11 saat<\/td>\n<td>Hangi hesapla olursa olsun<\/td>\n<\/tr>\n<tr>\n<td>Denkleştirme dönemi<\/td>\n<td>2 ay<\/td>\n<td>TİS ile 4 ay; turizmde 4 ay, turizmde TİS ile 6 ay<\/td>\n<\/tr>\n<tr>\n<td>Haftalık fiilî üst sınır<\/td>\n<td>66 saat<\/td>\n<td>6 gün × 11 saat<\/td>\n<\/tr>\n<tr>\n<td>Gece dönemi<\/td>\n<td>En geç 20:00'de başlar, en erken 06:00'da biter<\/td>\n<td>En fazla 11 saat süren dönem<\/td>\n<\/tr>\n<tr>\n<td>Gece çalışması<\/td>\n<td>En çok 7,5 saat (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:69\">İşK m. 69<\/a>)<\/td>\n<td>Posta değişimi en geç 2 haftada bir; değişimde en az 11 saat dinlenme<\/td>\n<\/tr>\n<tr>\n<td>Hazırlama, tamamlama, temizleme<\/td>\n<td>Günde en çok 2 saat ek<\/td>\n<td>11 saat içinde, %50 zamlı; önce en az yarım saat dinlenme<\/td>\n<\/tr>\n<tr>\n<td>Telafi çalışması<\/td>\n<td>Çalışılmayan süre 4 ay içinde<\/td>\n<td>Günde en çok 3 saat, tatil günlerinde yok, onay aranmaz, zam yok<\/td>\n<\/tr>\n<tr>\n<td>Kısa çalışma<\/td>\n<td>En çok 3 ay<\/td>\n<td>Haftalık sürede en az üçte bir azalma ya da en az 4 hafta durma<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-fazla-calisma","ad":"Fazla çalışma ve fazla sürelerle çalışma","grup":"Çalışma ve dinlenme","html":"<table>\n<thead>\n<tr>\n<th><\/th>\n<th>Fazla çalışma<\/th>\n<th>Fazla sürelerle çalışma<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Tanım<\/td>\n<td>Haftalık 45 saati aşan çalışma<\/td>\n<td>Sözleşmedeki 45 saatin altındaki süreyi aşıp 45'e kadar yapılan çalışma<\/td>\n<\/tr>\n<tr>\n<td>Zam<\/td>\n<td>%50 (yer altı maden işlerinde %100)<\/td>\n<td>%25<\/td>\n<\/tr>\n<tr>\n<td>Ücret yerine serbest zaman<\/td>\n<td>Her saat için 1 saat 30 dakika<\/td>\n<td>Her saat için 1 saat 15 dakika<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Kural<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Yıllık sınır<\/td>\n<td>270 saat; günlük 11 saat yine aşılamaz<\/td>\n<\/tr>\n<tr>\n<td>Onay<\/td>\n<td>Yazılı; bir kez alınır, işçi 30 gün önceden yazıyla geri alabilir<\/td>\n<\/tr>\n<tr>\n<td>Zorunlu nedenler (arıza, tehlike, acele iş)<\/td>\n<td>Onay aranmaz<\/td>\n<\/tr>\n<tr>\n<td>Serbest zaman<\/td>\n<td>6 ay içinde, çalışma süresi içinde, ücret kesilmeden<\/td>\n<\/tr>\n<tr>\n<td>\"Ücrete dahil\" kaydı<\/td>\n<td>Yılda 270, ayda 22,5 saate kadar ve ücret asgari ücret + 22,5 saatlik zamlı ücreti karşılıyorsa geçerli<\/td>\n<\/tr>\n<tr>\n<td>İspat<\/td>\n<td>İşçi; tanıkla ispatta Yargıtay %30'a varan hakkaniyet indirimi yapar<\/td>\n<\/tr>\n<tr>\n<td>Zamanaşımı<\/td>\n<td>5 yıl<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-dinlenme","ad":"Dinlenme ve tatiller","grup":"Çalışma ve dinlenme","html":"<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Süre<\/th>\n<th>Çalıştırılırsa<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Ara dinlenme, 4 saate kadar iş<\/td>\n<td>15 dakika<\/td>\n<td>Çalışma süresinden sayılmaz<\/td>\n<\/tr>\n<tr>\n<td>Ara dinlenme, 4 – 7,5 saat (dahil)<\/td>\n<td>Yarım saat<\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>Ara dinlenme, 7,5 saatten fazla<\/td>\n<td>1 saat<\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>Hafta tatili (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:46\">İşK m. 46<\/a>)<\/td>\n<td>6 iş günü çalışana 7 günde kesintisiz en az 24 saat<\/td>\n<td>İşçinin onayı gerekir; ayrıca %50 zamlı (1,5 günlük) ücret<\/td>\n<\/tr>\n<tr>\n<td>Ulusal bayram ve genel tatil (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:47\">İşK m. 47<\/a>)<\/td>\n<td>Çalışılmazsa ücret tam ödenir<\/td>\n<td>Ayrıca 1 günlük ücret (%100)<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-yillik-izin","ad":"Yıllık izin","grup":"Çalışma ve dinlenme","html":"<table>\n<thead>\n<tr>\n<th>Kıdem<\/th>\n<th>İzin<\/th>\n<th>Yer altı işleri<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>1 – 5 yıl (5 dahil)<\/td>\n<td>14 gün<\/td>\n<td>18 gün<\/td>\n<\/tr>\n<tr>\n<td>5 yıldan fazla, 15 yıldan az<\/td>\n<td>20 gün<\/td>\n<td>24 gün<\/td>\n<\/tr>\n<tr>\n<td>15 yıl ve fazla<\/td>\n<td>26 gün<\/td>\n<td>30 gün<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Kural<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Hakkın doğumu<\/td>\n<td>Deneme süresi dahil en az 1 yıl çalışma; önce verilen izin yıllık izinden mahsup edilemez<\/td>\n<\/tr>\n<tr>\n<td>20 güne geçiş<\/td>\n<td>Altıncı yılın sonunda doğan izinle<\/td>\n<\/tr>\n<tr>\n<td>Yaş<\/td>\n<td>18 ve daha küçük, 50 ve daha büyük işçiye en az 20 gün (yalnız alt sınır)<\/td>\n<\/tr>\n<tr>\n<td>Bölme<\/td>\n<td>İşveren tek başına bölemez; anlaşmayla, bir bölümü en az 10 gün olmak üzere; yarım gün izin yok<\/td>\n<\/tr>\n<tr>\n<td>Sayım<\/td>\n<td>İzne rastlayan hafta tatili ve genel tatil sayılmaz<\/td>\n<\/tr>\n<tr>\n<td>Yol izni<\/td>\n<td>Belgelenip istenirse toplam 4 güne kadar, ücretsiz<\/td>\n<\/tr>\n<tr>\n<td>Vazgeçme<\/td>\n<td>Yasak; sözleşme sürerken ücrete çevrilemez<\/td>\n<\/tr>\n<tr>\n<td>Sona ermede<\/td>\n<td>Kullanılmayan izin son çıplak ücretten ödenir; kısmi yıl için orantılı ödeme yok<\/td>\n<\/tr>\n<tr>\n<td>İspat ve zamanaşımı<\/td>\n<td>İzni işveren ispat eder; 5 yıl, fesihten itibaren<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-dogum-mazeret","ad":"Doğum ve mazeret izinleri","grup":"Çalışma ve dinlenme","html":"<table>\n<thead>\n<tr>\n<th>İzin<\/th>\n<th>Süre<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Doğumdan önce<\/td>\n<td>8 hafta (çoğul gebelikte 10 hafta); doktor onayıyla doğumdan önceki 2 haftaya kadar çalışılabilir<\/td>\n<\/tr>\n<tr>\n<td>Doğumdan sonra<\/td>\n<td>16 hafta; kullanılmayan süre doğum sonrasına eklenir, anne ölürse babaya kullandırılır<\/td>\n<\/tr>\n<tr>\n<td>İsteğe bağlı ücretsiz izin<\/td>\n<td>Doğum izninden sonra 6 aya kadar<\/td>\n<\/tr>\n<tr>\n<td>Evlenme, evlat edinme<\/td>\n<td>3 gün, ücretli<\/td>\n<\/tr>\n<tr>\n<td>Ana, baba, eş, kardeş, çocuğun ölümü<\/td>\n<td>3 gün, ücretli<\/td>\n<\/tr>\n<tr>\n<td>Eşin doğum yapması<\/td>\n<td>10 gün, ücretli<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Dayanak: <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:74\">İşK m. 74<\/a>, ek <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4857&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ik:2\">m. 2<\/a>. Bunların dışındaki yakın cenazesi izin değil, mazeretli devamsızlıktır.<\/p>"},{"id":"t-sendika","ad":"Sendika süreleri ve sayıları","grup":"Toplu iş hukuku","html":"<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Kural<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Sendika üyeliği<\/td>\n<td>15 yaşını doldurmuş, sendikanın iş kolunda çalışan işçi; başvuru e-Devlet'ten<\/td>\n<\/tr>\n<tr>\n<td>Tek üyelik<\/td>\n<td>Aynı iş kolunda tek sendika; farklı işverenlerde kısmi süreli çalışan hariç<\/td>\n<\/tr>\n<tr>\n<td>Genel kurul<\/td>\n<td>İlk genel kurul kuruluştan 6 ay içinde; olağan genel kurul en geç 4 yılda bir<\/td>\n<\/tr>\n<tr>\n<td>Sendikal tazminat<\/td>\n<td>En az 1 yıllık ücret; boşta geçen süre en çok 4 ay<\/td>\n<\/tr>\n<tr>\n<td>Sendika yöneticisinin işe dönmesi<\/td>\n<td>Görev bitince 1 ay içinde başvuru; işveren 1 ay içinde eski ya da benzer işe alır<\/td>\n<\/tr>\n<tr>\n<td>İşyeri sendika temsilcisi<\/td>\n<td>Haksız feshe karşı fesih tebliğinden 1 ay içinde dava; kesinleşen karardan sonra 6 iş günü içinde başvuru, işveren 6 iş günü içinde başlatır<\/td>\n<\/tr>\n<tr>\n<td>Hocanın notu<\/td>\n<td>15 gün, 6 iş günü, 60 gün gibi süreler finalde sorulmayacak, HMGS'de görülürse tanınmalı<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"}]}</script>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Başa dön
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Öğrenci notlarıdır; İZÜ ile resmi bir bağı yoktur.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Kopyaland\u0131", "clipboard.copy": "Kopyala", "search.result.more.one": "Bu sayfada 1 tane daha", "search.result.more.other": "Bu sayfada # tane daha", "search.result.none": "E\u015fle\u015fen dok\u00fcman bulunamad\u0131", "search.result.one": "1 dok\u00fcman bulundu", "search.result.other": "# dok\u00fcman bulundu", "search.result.placeholder": "Aramaya ba\u015flamak i\u00e7in yaz\u0131n", "search.result.term.missing": "Eksik", "select.version": "Versiyon se\u00e7"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../assets/intro.js?v=f70d4ef155"></script>
+      
+        <script src="../../../assets/cam.js?v=1adaf0ee1d"></script>
+      
+        <script src="../../../assets/izu.js?v=77259bd311"></script>
+      
+    
+  </body>
+</html>

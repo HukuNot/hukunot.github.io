@@ -1,0 +1,3152 @@
+
+<!doctype html>
+<html lang="tr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Öğrenci ders notları (resmi değildir)">
+      
+      
+      
+      
+        <link rel="prev" href="../pratikler/">
+      
+      
+        <link rel="next" href="../../vize/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Tablolar - İZÜ Hukuk Sınav Notları</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/tokens.css?v=015e09ade0">
+    
+      <link rel="stylesheet" href="../../../assets/glass.css?v=e1b873bdb0">
+    
+      <link rel="stylesheet" href="../../../assets/intro.css?v=9597cba6d6">
+    
+      <link rel="stylesheet" href="../../../assets/izu.css?v=167b9555c8">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="robots" content="noindex, nofollow">
+  <script>
+    /* Arama dizini (~420 KB) her sayfada arka planda inip işleniyordu (telefonu yoruyordu, 2026-12-19).
+       Material'in search_index.json isteği (XMLHttpRequest), kullanıcı aramayı açana (ya da / s f tuşuna basana) kadar bekletilir. */
+    (function () {
+      var X = XMLHttpRequest.prototype, acik = X.open, gonder = X.send, bekleyen = [], birak = false;
+      X.open = function (yontem, adres) { this.__izuAra = /search_index\.json(\?|$)/.test(String(adres)); return acik.apply(this, arguments); };
+      X.send = function () {
+        if (this.__izuAra && !birak) { bekleyen.push([this, arguments]); return; }
+        return gonder.apply(this, arguments);
+      };
+      function ac() { if (birak) return; birak = true; bekleyen.splice(0).forEach(function (b) { gonder.apply(b[0], b[1]); }); }
+      document.addEventListener("change", function (e) { if (e.target && e.target.id === "__search") ac(); }, true);
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) ac(); }, true);
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) ac(); }, true);
+      document.addEventListener("keydown", function (e) { if (/^[/sf]$/.test(e.key) && !/INPUT|TEXTAREA/.test((e.target || {}).tagName || "")) ac(); }, true);
+    })();
+  </script>
+  <script>
+    /* Tema: Material'in seçimini <html data-mode> olarak yansıt (renk değişkenleri buna bağlı) */
+    (function () {
+      var kok = document.documentElement;
+      function uygula(sema) { kok.dataset.mode = sema === "slate" ? "dark" : "light"; }
+      try {
+        var p = __md_get("__palette");
+        if (p && p.color && p.color.scheme) uygula(p.color.scheme);
+        else uygula(matchMedia("(prefers-color-scheme: dark)").matches ? "slate" : "default");
+      } catch (e) {}
+      new MutationObserver(function (_, gozcu) {
+        if (!document.body) return;
+        gozcu.disconnect();
+        var izle = function () { var s = document.body.getAttribute("data-md-color-scheme"); if (s) uygula(s); };
+        izle();
+        new MutationObserver(izle).observe(document.body, { attributes: true, attributeFilter: ["data-md-color-scheme"] });
+      }).observe(kok, { childList: true });
+    })();
+    /* Tarayıcının geri tuşu sayfayı önbellekten (bfcache) getirince eski tema görünmesin;
+       başka sekmede tema değişirse bu sekme de uysun. Seçim Material'in "__palette" kaydında. */
+    (function () {
+      function esitle() {
+        try {
+          var p = __md_get("__palette");
+          if (!p || !p.color || !document.body) return;
+          if (document.body.getAttribute("data-md-color-scheme") === p.color.scheme) return;
+          var girdi = document.querySelector('input[name="__palette"][data-md-color-scheme="' + p.color.scheme + '"]');
+          if (girdi) { girdi.checked = true; girdi.dispatchEvent(new Event("change", { bubbles: true })); }
+          else document.body.setAttribute("data-md-color-scheme", p.color.scheme);
+        } catch (e) {}
+      }
+      addEventListener("pageshow", esitle);
+      addEventListener("storage", function (e) { if (!e.key || /__palette$/.test(e.key)) esitle(); });
+      document.addEventListener("visibilitychange", function () { if (!document.hidden) esitle(); });
+    })();
+    /* Okuma ayarları: sayfa çizilmeden önce */
+    (function () {
+      var kok = document.documentElement;
+      try {
+        if (localStorage.getItem("izu-toc") === "kapali") kok.classList.add("izu-toc-kapali");
+      } catch (e) {}
+      /* Okuma modu (göz düğmesi): okuma paleti ve yazı düzeni */
+      function goz() {
+        try {
+          if (localStorage.getItem("izu-goz") === "1") kok.setAttribute("data-okuma", "");
+          else kok.removeAttribute("data-okuma");
+        } catch (e) {}
+      }
+      goz();
+      addEventListener("pageshow", goz);
+      addEventListener("storage", function (e) { if (!e.key || e.key === "izu-goz") goz(); });
+      try {
+        var a = JSON.parse(localStorage.getItem("izu-okuma") || "null");
+        if (a) {
+          if (a.boy) kok.style.setProperty("--izu-olcek", a.boy / 100);
+          if (a.satir) kok.style.setProperty("--izu-satir", a.satir);
+        }
+      } catch (e) {}
+    })();
+    /* Açılış animasyonu: oturumda bir kez (sekme kapanana dek). Sitede geri gelince tekrar oynamaz;
+       sayfa yenilenirse yeniden oynar. */
+    if (false) (function () {
+      var yenile = false, gorulmus = false;
+      try {
+        var n = performance.getEntriesByType("navigation")[0];
+        yenile = !!n && n.type === "reload";
+        gorulmus = sessionStorage.getItem("izu-intro") === "1";
+        sessionStorage.setItem("izu-intro", "1");
+      } catch (e) {}
+      if (yenile || !gorulmus) {
+        var kok = document.documentElement;
+        kok.classList.add("izu-intro-on");
+        /* Güvenlik: intro.js yüklenemez ya da hata verirse sayfa boş ekranda kalmasın */
+        setTimeout(function () {
+          if (kok.classList.contains("izu-hazir")) return;
+          kok.classList.remove("izu-intro-on");
+          var ov = document.getElementById("izu-intro");
+          if (ov) ov.hidden = true;
+        }, 4000);
+      }
+    })();
+  </script>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#tablolar" class="md-skip">
+          Ana içeriğe geç
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Başlık">
+    <a href="../../.." title="İZÜ Hukuk Sınav Notları" class="md-header__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            İZÜ Hukuk Sınav Notları
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Tablolar
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Karanlık mod"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Karanlık mod" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Aydınlık mod"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Aydınlık mod" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Ara" placeholder="Ara" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Ara">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Temizle" aria-label="Temizle" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Arama başlatılıyor
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasyon" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="İZÜ Hukuk Sınav Notları" class="md-nav__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    İZÜ Hukuk Sınav Notları
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ana sayfa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Miras Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İş Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kıymetli Evrak Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İdare Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Milletlerarası Özel Hukuk
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_3" id="__nav_6_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Ceza Yargılaması Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_2" id="__nav_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_3" id="__nav_7_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İcra ve İflas Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_2" id="__nav_8_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_3" id="__nav_8_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="İçindekiler">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+  
+
+
+
+
+<div class="izu-tepe"><a class="izu-geri lg-press" href="/kiymetli-evrak-hukuku/"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M12 5 7 10l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dönem seçimi</span></a><details class="izu-pdf-menu"><summary class="izu-pdf lg lg-press" aria-label="PDF indir"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 3.5v9M6 9l4 4 4-4M4.5 16.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>PDF</span></summary><div class="izu-pdf-liste"><a href="/pdf/kiymetli-evrak-hukuku-final-notlar.pdf" target="_blank" rel="noopener">Ders notu</a><a href="/pdf/kiymetli-evrak-hukuku-final-tablolar.pdf" target="_blank" rel="noopener">Tablolar</a></div></details></div>
+
+<h1 id="tablolar">Tablolar</h1>
+<div class="izu-ust">
+<nav class="izu-sekmeler lg" aria-label="Bölümler">
+<a class="lg-press" href="/kiymetli-evrak-hukuku/final/">Notlar</a>
+<a class="lg-press" href="/kiymetli-evrak-hukuku/final/cikmislar/">Çıkmışlar <span class="izu-sayi">15</span></a>
+<a class="lg-press" href="/kiymetli-evrak-hukuku/final/pratikler/">Pratikler <span class="izu-sayi">13</span></a>
+<a class="lg-press" href="/kiymetli-evrak-hukuku/final/tablolar/" aria-current="page">Tablolar <span class="izu-sayi">13</span></a>
+</nav>
+<nav class="izu-donem" aria-label="Dönem">
+<a class="lg-press" href="/kiymetli-evrak-hukuku/final/" aria-current="page">Final</a>
+<a class="lg-press" href="/kiymetli-evrak-hukuku/vize/" data-bos="1">Vize</a>
+</nav></div>
+
+<div class="izu-tablo-ekran"><p class="izu-bos">Tablolar yükleniyor</p></div>
+
+<script type="application/json" class="izu-veri">{"maddeler":{"ttk:704":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"704","baslik":"2. Görüldüğünde ödenecek poliçe","fikralar":["(1) Görüldüğünde ödenmek üzere düzenlenen poliçe ibrazında ödenir. Böyle bir poliçenin düzenlenme gününden itibaren bir yıl içinde ödenmesi için ibrazı gerekir. Düzenleyen bu süreyi kısaltabileceği gibi, daha uzun bir süre de belirleyebilir. İbraz süreleri cirantalar tarafından kısaltılabilir.","(2) Düzenleyen, görüldüğünde ödenecek bir poliçenin belirli bir günden önce ödenmek üzere ibraz edilmeyeceği hakkında şart koyabilir. Bu takdirde ibraz süresi o tarihten başlar."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:693":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"693","baslik":"III - Görüldükten belirli bir süre sonra ödenmesi gereken poliçelerde","fikralar":["(1) Görüldükten belirli bir süre sonra ödenmesi şart kılınan poliçelerin, düzenlenme gününden itibaren bir yıl içinde kabule arz edilmesi gerekir.","(2) Düzenleyen bu süreyi kısaltabileceği gibi, daha uzun bir süre de şart koşabilir.","(3) Cirantalar kabule arz sürelerini kısaltabilirler."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:777":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"777","baslik":"B) Unsurların bulunmaması","fikralar":["(1) İkinci ilâ dördüncü fıkralarda yazılı hâller saklı kalmak üzere, 776 ncı maddede gösterilen unsurlardan birini içermeyen bir senet bono sayılmaz.","(2) Vadesi gösterilmemiş olan bono, görüldüğünde ödenmesi şart olan bir bono sayılır.","(3) Açıklık bulunmadığı takdirde senedin düzenlendiği yer, ödeme yeri ve aynı zamanda düzenleyenin yerleşim yeri sayılır.","(4) Düzenlendiği yer gösterilmeyen bir bono, düzenleyenin adının yanında yazılı olan yerde düzenlenmiş sayılır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:691":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"691","baslik":"I - Kural","fikralar":["(1) Poliçe vadeye kadar hamil veya poliçeyi elinde bulunduran herkes tarafından muhatabın yerleşim yerinde onun kabulüne arzolunabilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:694":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"694","baslik":"IV - Bir daha kabule arz","fikralar":["(1) Muhatap, poliçenin, kendisine arz edildiği günü izleyen günde bir daha ibrazını isteyebilir. İlgililer, bu istemin yerine getirilmediğini, ancak bu istem protestoya yazılmışsa ileri sürebilirler.","(2) Hamil, kabule arz edilen poliçeyi muhataba bırakmak zorunda değildir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:714":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"714","baslik":"1. Süreler ve şartları","fikralar":["(1) Kabul etmemenin veya ödememenin, kabul etmeme veya ödememe protestosu denilen resmî bir belge ile belirlenmesi zorunludur.","(2) Kabul etmeme protestosunun, kabule arz için belirli olan süre içinde çekilmesi gerekir. 694 üncü maddenin birinci fıkrasında gösterilen hâlde poliçenin ilk arzı vadenin son gününde olmuşsa, protesto o günün ertesi günü de çekilebilir.","(3) Belirli bir günde veya düzenlenme gününden ya da görüldükten belirli bir süre sonra ödenmesi şartını içeren bir poliçeden dolayı çekilecek ödememe protestosunun, ödeme gününü izleyen iki iş günü içinde çekilmesi zorunludur. Görüldüğünde ödenmesi şart olan bir poliçeden dolayı çekilecek ödememe protestosu, ikinci fıkrada kabul etmeme protestosu için gösterilen süreler içinde çekilir.","(4) Kabul etmeme protestosu çekilmiş olması hâlinde ödeme için poliçeyi ibraz etmeye gerek olmadığı gibi, ödememe protestosu çekmeye de ihtiyaç yoktur.","(5) Poliçeyi kabul etmiş olsun olmasın muhatap, ödemelerini tatil etmiş veya aleyhindeki herhangi bir icra takibi semeresiz kalmış ise, hamil başvurma haklarını ancak poliçenin ödenmesi için muhataba ibrazından ve protestonun çekilmesinden sonra kullanabilir.","(6) Poliçeyi kabul etmiş olsun olmasın, muhatap veya kabul için arz edilmesi menedilen bir poliçenin düzenleyeni iflas etmişse, iflas ilamının ibrazı, başvurma hakkının kullanılması için yeterlidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:723":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"723","baslik":"III - İhbar zorunluluğu","fikralar":["(1) Hamil, protesto gününü veya poliçede “gidersiz” kaydı mevcut ise, ibraz gününü izleyen dört iş günü içinde, kabul etmeme veya ödememe hâllerini, kendi cirantasına ve düzenleyene ihbar etmek zorundadır.","(2) Her ciranta aldığı ihbarı, bunları aldığı günü izleyen iki iş günü içinde önceki ihbarları yapan kişilerin adlarını ve adreslerini de göstermek suretiyle, kendi cirantasına ihbar eder. Düzenleyene varıncaya kadar bu sıra dâhilinde hareket edilir. Süreler önceki ihbarın alındığı tarihten itibaren işlemeye başlar.","(3) Poliçede imzası bulunan bir kişiye ikinci fıkra gereğince ihbarda bulunulduğu takdirde, kendisine aval veren kişiye de aynı süre içinde bu ihbarın yapılması gerekir.","(4) Bir ciranta adresini hiç yazmamış veya okunması mümkün olmayacak surette yazmış ise, ihbarın ondan önceki cirantaya yapılması yeterlidir.","(5) İhbarı yapacak olan kişi bunu noter aracılığıyla veya sadece poliçenin iadesi yoluyla yapabilir.","(6) İhbarı yapmakla yükümlü olan kişi bunu belirli süre içinde yaptığını ispat etmek zorundadır.","(7) Birinci ve ikinci fıkralarda gösterilen süreler içinde ihbarname göndermeyen kişi başvurma hakkını kaybetmezse de ihmalinden doğan zarardan sorumlu olur. Ancak, bu zarara ilişkin tazminat borcu poliçe bedeliyle sınırlıdır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:731":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"731","baslik":"2. Mücbir sebepler","fikralar":["(1) Kanunen belirli olan süreler içinde poliçenin ibrazı veya protesto düzenlenmesi, bir devletin mevzuatı veya herhangi bir mücbir sebep gibi aşılması imkânsız bir engel nedeniyle gerçekleştirilememişse, bu işlemler için belirli olan süreler uzatılır.","(2) Hamil, mücbir sebepleri gecikmeksizin kendinden önce gelen kişiye ihbar etmekle ve bu ihbarı, altına tarih, yer ve imzasını da koyarak poliçeye veya alonja kaydetmekle yükümlüdür. Bunun dışında 723 üncü madde hükümleri uygulanır.","(3) Mücbir sebeplerin ortadan kalkmasından sonra hamilin, poliçeyi gecikmesizin kabul veya ödeme amacıyla ibraz ve gereğinde protesto çekmesi şarttır.","(4) Mücbir sebepler vadenin gelmesinden itibaren otuz günden çok sürerse, poliçenin ibrazına ve protesto çekmeye gerek olmaksızın başvurma hakkı kullanılabilir.","(5) Görüldüğünde veya görüldükten belirli bir süre sonra ödenmesi şart olan poliçeler hakkında otuz günlük süre, hamilin kendi cirantasına mücbir sebebi ihbar ettiği tarihten itibaren işler. Bu ihbar, ibraz süresinin bitmesinden önce de yapılabilir. Görüldükten belirli bir süre sonra ödenmesi şart olan poliçelerde otuz günlük süre, poliçede belirtilen süre kadar uzar.","(6) Hamilin veya poliçeyi ibraza veya protesto çekmeye memur ettiği kişinin yalnız kendilerine ait olaylar mücbir sebeplerden sayılmaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:730":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"730","baslik":"1. Genel olarak","fikralar":["(1) Hamil;","a) Görüldüğünde veya görüldükten belirli bir süre sonra ödenmesi şart olan poliçeyi ibraz,","b) Kabul etmeme veya ödememe protestosunu düzenleme,","c) “Gidersiz iade olunacaktır” kaydının bulunması hâlinde, poliçeyi ödeme amacıyla ibraz,","için belirli süreleri geçirirse, kabul eden kişi hariç olmak üzere, cirantalara, düzenleyene ve diğer borçlulara karşı sahip olduğu hakları kaybeder.","(2) Hamil, kabul amacıyla ibraz edilmesi için düzenleyenin verdiği süreye uymazsa, kabul etmeme ve ödememe sebebiyle başvuru haklarını kaybeder; meğerki, düzenleyicinin yalnız kabule ait sorumluluğu istisna etmek istediği kayıttan anlaşılsın.","(3) Ciroda ibraz için bir süre şart kılınmışsa ancak ciranta bu süreyi ileri sürebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:796":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"796","baslik":"1. Genel olarak","fikralar":["(1) Bir çek, düzenlendiği yerde ödenecekse on gün; düzenlendiği yerden başka bir yerde ödenecekse bir ay içinde muhataba ibraz edilmelidir.","(2) Ödeneceği ülkeden başka bir ülkede düzenlenen çek, düzenlenme yeri ile ödeme yeri aynı kıtada ise bir ay ve ayrı kıtalarda ise üç ay içinde muhataba ibraz edilmelidir. Bu bakımdan, bir Avrupa ülkesinde düzenlenip de Akdenize sahili bulunan bir ülkede ödenecek olan ve aynı şekilde Akdenize sahili olan bir ülkede düzenlenip bir Avrupa ülkesinde ödenmesi gereken çekler aynı kıtada düzenlenmiş ve ödenmesi şart kılınmış sayılır.","(3) Birinci ve ikinci fıkralarda yazılı süreler, çekte yazılı olan düzenlenme tarihinin ertesi günü başlar."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:816":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"816","baslik":"I - Tatil günleri","fikralar":["(1) Bir çekin ibrazı ve protestosu, ancak bir iş gününde yapılabilir.","(2) Çeke ilişkin işlemler ve özellikle ibraz ve protesto veya buna eş değer belirleme işlemlerinin yapılması için kanunla belirli sürenin son günü, pazara veya diğer bir tatil gününe rastladığı takdirde, bu süre onu izleyen ilk iş gününü kapsayacak kadar uzar. Aradaki tatil günleri süre hesabına dâhildir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:811":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"811","baslik":"IV - Mücbir sebepler","fikralar":["(1) Kanunen belirli olan süreler içinde çekin ibrazı veya protesto edilmesi veya buna denk bir belirlemenin yapılması, bir devletin mevzuatı veya herhangi bir mücbir sebep gibi aşılması imkânsız bir engel nedeniyle gerçekleştirilememişse, bu işlemler için belirli olan süreler uzar.","(2) Hamil, mücbir sebebi gecikmeksizin kendi cirantasına ihbar etmeye ve bu ihbarı çeke veya alonja kaydedip, bunun altına, yerini ve tarihini yazarak imzalamakla zorunludur. 723 üncü madde hükümleri burada da uygulanır.","(3) Mücbir sebebin ortadan kalkmasından sonra hamil, çeki gecikmeksizin ödeme amacıyla ibraz etmek ve gereğinde protesto veya buna eş değerde bir belirlemeyi yaptırmak zorundadır.","(4) Mücbir sebep, ibraz süresinin bitiminden önce olmak şartıyla, hamilin bu sebebi kendinden önce gelen borçluya ihbar ettiği günden itibaren onbeş günden fazla devam ederse, çekin ibrazına ve protesto çekilmesine veya buna eş değerde bir belirlemeye gerek kalmaksızın başvurma hakkı kullanılabilir.","(5) Hamilin veya çeki ibraz etmekle, protesto çekmekle ya da aynı nitelikte bir belirlemeyi yaptırmakla görevlendirdiği kişinin, sadece kendileriyle ilgili olgular mücbir sebep sayılmaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:3":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"3","baslik":"III - Ticari işler","fikralar":["(1) Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:799":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"799","baslik":"1. Genel olarak","fikralar":["(1) Çekten cayma ancak ibraz süresi geçtikten sonra hüküm ifade eder.","(2) Çekten cayılmamışsa, muhatap, ibraz süresinin geçmesinden sonra da çeki ödeyebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:749":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"749","baslik":"I - Süreler","fikralar":["(1) Poliçeyi kabul edene karşı ileri sürülecek poliçeden doğan istemler, vadenin geldiği tarihten itibaren üç yıl geçmekle zamanaşımına uğrar.","(2) Hamilin, cirantalarla düzenleyene karşı ileri süreceği istemler, süresinde çekilen protesto tarihinden veya senette “gidersiz iade olunacaktır” kaydı varsa vadenin dolduğu tarihten itibaren bir yıl geçmekle zamanaşımına uğrar.","(3) Bir cirantanın başka cirantalarla düzenleyen aleyhine ileri süreceği istemler, cirantanın poliçeyi ödediği veya poliçenin dava yolu ile kendisine karşı ileri sürüldüğü tarihten itibaren altı ay geçmekle zamanaşımına uğrar."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:814":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"814","baslik":"C) Zamanaşımı","fikralar":["(1) Hamilin, cirantalarla düzenleyene ve diğer çek borçlularına karşı sahip olduğu başvurma hakları, ibraz süresinin bitiminden itibaren üç yıl geçmekle zamanaşımına uğrar.","(2) Çek borçlularından birinin diğerine karşı sahip olduğu başvurma hakları, bu çek borçlusunun çeki ödediği veya çekin dava yolu ile kendisine karşı ileri sürüldüğü tarihten itibaren üç yıl geçmekle zamanaşımına uğrar."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tbk:146":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"146","baslik":"I. On yıllık zamanaşımı","fikralar":["Kanunda aksine bir hüküm bulunmadıkça, her alacak on yıllık zamanaşımına tabidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:732":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"732","baslik":"B) Sebepsiz zenginleşme","fikralar":["(1) Zamanaşımı sebebiyle veya poliçeden doğan hakların korunması için gerekli olan işlemlerin yapılmasının ihmal edilmiş olması dolayısıyla, düzenleyenin veya kabul edenin poliçeden doğan yükümlülükleri düşmüş bile olsa, bunlar poliçenin hamiline karşı, onun zararına zenginleşmiş olabilecekleri kadar borçlu kalırlar.","(2) Sebepsiz zenginleşmeden doğan istem, muhataba, yerleşim yerli bir poliçeyi ödeyecek olan kimseye ve düzenleyen, poliçeyi başka bir kişi veya ticari işletme hesabına düzenlemiş olduğu takdirde o kişiye veya ticari işletmeye karşı da ileri sürülebilir.","(3) Poliçeden doğan borcu düşmüş olan cirantaya karşı böyle bir istem ileri sürülemez.","(4) Zamanaşımı süresi, poliçenin zamanaşımına uğradığı tarihi takip eden tarihten itibaren bir yıldır; ispat yükü, sebepsiz zenginleşmediğini iddia edene aittir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:750":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"750","baslik":"1. Sebepleri","fikralar":["(1) Zamanaşımı; dava açılması, takip talebinde bulunulması, davanın ihbar edilmesi veya alacağın iflas masasına bildirilmesiyle kesilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cekk:5":{"kanun":"Çek Kanunu","kisa":"ÇekK","madde":"5","baslik":"Ceza sorumluluğu, çek düzenleme ve çek hesabı açma yasağı","fikralar":["(1) (Değişik: 15/7/2016-6728/63 md.) Üzerinde yazılı bulunan düzenleme tarihine göre kanuni ibraz süresi içinde ibrazında, çekle ilgili olarak “karşılıksızdır” işlemi yapılmasına sebebiyet veren kişi hakkında, hamilin şikâyeti üzerine, her bir çekle ilgili olarak, binbeşyüz güne kadar adli para cezasına hükmolunur. Ancak, hükmedilecek adli para cezası; çek bedelinin karşılıksız kalan miktarı, (…) az olamaz. Mahkeme ayrıca, çek düzenleme ve çek hesabı açma yasağına; bu yasağın bulunması hâlinde, çek düzenleme ve çek hesabı açma yasağının devamına hükmeder. Yargılama sırasında da resen mahkeme tarafından koruma tedbiri olarak çek düzenleme ve çek hesabı açma yasağına karar verilir. Çek düzenleme ve çek hesabı açma yasağı, çek hesabı sahibi gerçek veya tüzel kişi, bu tüzel kişi adına çek keşide edenler ve karşılıksız çekin bir sermaye şirketi adına düzenlenmesi durumunda ayrıca yönetim organı ile ticaret siciline tescil edilen şirket yetkilileri hakkında uygulanır. Koruma tedbiri olarak verilen çek düzenleme ve çek hesabı açma yasağı kararlarına karşı yapılan itirazlar bakımından 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununun 353 üncü maddesinin birinci fıkrası hükmü uygulanır. Bu suçtan dolayı açılan davalar icra mahkemesinde görülür ve İcra ve İflas Kanununun 347, 349, 350, 351, 352 ve 353 üncü maddelerinde düzenlenen yargılama usulüne ilişkin hükümler uygulanır. Bu davalar çekin tahsil için bankaya ibraz edildiği veya çek hesabının açıldığı banka şubesinin bulunduğu yer ya da hesap sahibinin yahut şikâyetçinin yerleşim yeri mahkemesinde görülür.","(2) (Mülga: 31/1/2012-6273/3 md.; Yeniden düzenleme: 15/7/2016-6728/63 md.) Birinci fıkra hükmüne göre çek karşılığını ilgili banka hesabında bulundurmakla yükümlü olan kişi, çek hesabı sahibidir. Çek hesabı sahibinin tüzel kişi olması hâlinde, bu tüzel kişinin mali işlerini yürütmekle görevlendirilen yönetim organının üyesi, böyle bir belirleme yapılmamışsa yönetim organını oluşturan gerçek kişi veya kişiler, çek karşılığını ilgili banka hesabında bulundurmakla yükümlüdür. Birinci fıkra uyarınca hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilenler, yasaklılıkları süresince sermaye şirketlerinin yönetim organlarında görev alamazlar. Ancak, hakkında yasaklama kararı verilenlerin mevcut organ üyelikleri görev sürelerinin sonuna kadar devam eder.","(3) Çek hesabı sahibi gerçek kişi, kendisi adına çek düzenlemek üzere bir başkasını temsilci veya vekil olarak tayin edemez. Gerçek kişinin temsilcisi veya vekili olarak çek düzenlenmesi hâlinde, bu çekten dolayı hukukî ve cezai sorumluluk çek hesabı sahibine aittir.","(4) (Mülga: 31/1/2012-6273/3 md.)","(5) Çek düzenleme ve çek hesabı açma yasağı kararı ile ilgili olarak, herhangi bir adres değişikliği bildiriminde bulunulmadığı sürece ilgilinin çek hesabı açtırırken bildirdiği adrese 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanununun 35 inci maddesine göre derhal tebligat çıkarılır. Adresin bankaya yanlış bildirilmesi veya fiilen terkedilmiş olması hâlinde de, tebligat yapılmış sayılır.","(6) Hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilmiş olan kişi, elindeki bütün çek yapraklarını ait olduğu bankalara iade etmekle yükümlüdür. Bu kişi adına yeni bir çek hesabı açılamaz.","(7) Hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilmiş olan kişi, kararın kendisine tebliğ edildiği tarihten itibaren on gün içinde, düzenlemiş bulunduğu ve henüz karşılığı tahsil edilmemiş olan çekleri, düzenleme tarihlerini, miktarlarını ve varsa lehtarlarını da göstermek suretiyle, muhatap bankaya liste hâlinde vermekle yükümlüdür.","(8) (Değişik: 15/7/2016-6728/63 md.) Çek düzenleme ve çek hesabı açma yasağı kararına ilişkin bilgiler, güvenli elektronik imza ile imzalandıktan sonra, Adalet Bakanlığı Ulusal Yargı Ağı Bilişim Sistemi (UYAP) aracılığıyla MERSİS ile Risk Merkezine elektronik ortamda bildirilir. Hakkında çek hesabı açma yasağı kararı verilen kişiler, Risk Merkezi tarafından bankalara bildirilir. Bu bildirimler ile bankalara yapılacak duyurulara ilişkin esas ve usuller, Adalet Bakanlığının uygun görüşü alınarak Risk Merkezi tarafından belirlenir.","(9) (Mülga: 31/1/2012-6273/3 md.; Yeniden düzenleme: 15/7/2016-6728/63 md.) Karşılıksız kalan bir çekle ilgili olarak yapılan yargılama neticesinde mahkeme tarafından beraat, ceza verilmesine yer olmadığı, davanın düşmesi veya davanın reddine karar verilmesi hâlinde, aynı kararda, çek düzenleme ve çek hesabı açma yasağının kaldırılmasına karar verilir. Çek düzenleme ve çek hesabı açma yasağının kaldırılmasına ilişkin kararların kesinleşmesi üzerine, bu kararlar, MERSİS ile Risk Merkezine sekizinci fıkradaki usullere göre bildirilir ve ilan olunur.","(10) (Değişik: 15/7/2016-6728/63 md.) Birinci fıkrada tanımlanan suç nedeniyle, ön ödeme, uzlaşma ve hükmün açıklanmasının geri bırakılmasına ilişkin hükümler uygulanmaz.","(11) (Mülga: 31/1/2012-6273/3 md.; Ek: 15/7/2016-6728/63 md.) Birinci fıkra uyarınca verilen adli para cezalarının ödenmemesi durumunda, bu ceza, 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106 ncı maddesinin üçüncü fıkrasında yer alan kamuya yararlı bir işte çalıştırma kararı verilmeksizin doğrudan hapis cezasına çevrilir.","(1) (Değişik:18/7/2021-7333/17 md.) 5 inci maddede tanımlanan ve 30/4/2021 tarihine kadar işlenen suçtan dolayı mahkûm olanların cezalarının infazı durdurulur. Hükümlü 30/6/2022 tarihine kadar çek bedelinin bu fıkrada değişiklik yapan Kanunun yayımı tarihi itibarıyla ödenmeyen kısmının onda birini alacaklıya ödemek zorundadır. Kalan kısmını 30/6/2022 tarihinden itibaren ikişer ay arayla on beş eşit taksitle ödemesi durumunda mahkemece, ceza mahkûmiyetinin bütün sonuçlarıyla ortadan kaldırılmasına karar verilir. 30/6/2022 tarihine kadar çek bedelinin ödenmeyen kısmının onda birinin ödenmemesi halinde alacaklının şikâyeti üzerine mahkemece hükmün infazının devamına karar verilir. Hükümlü taksitlerden birini süresi içinde ilk defa ödemediği takdirde ödemediği bu taksit, sürenin sonuna bir taksit olarak eklenir. Kalan taksitlerden birini daha ödemediği takdirde alacaklının şikâyeti üzerine mahkemece hükmün infazının devamına karar verilir. Bu fıkra hükümleri, 30/4/2021 tarihine kadar işlenmiş ve yargılaması devam eden suçlar bakımından, çek bedelinin ödenmeyen kısmının onda birinin 30/6/2022 tarihine kadar ve bu fıkrada belirtilen taksitlerin süreleri içinde alacaklıya ödenmesi koşuluyla, infaz aşamasında uygulanabilir.","(2) Hükmün infazının durdurulması hâlinde ceza zamanaşımı işlemez.","(3) Bu madde uyarınca infazı durdurulan kişi hakkında mahkemece Ceza Muhakemesi Kanununun 109 uncu maddesinin üçüncü fıkrasının (a) bendinde yer alan adlî kontrol tedbirine karar verilebilir.","(4) Bu madde uyarınca verilecek kararlarda, hükmü veren icra ceza mahkemesi yetkilidir. Mahkemece bu madde uyarınca verilecek tüm kararlar alacaklıya tebliğ edilir.","(5) Bu madde uyarınca verilecek kararlara karşı itiraz kanun yoluna gidilebilir. İtirazın incelenmesinde İcra ve İflas Kanununun 353 üncü maddesinin birinci fıkrasında belirlenen itiraz usulü uygulanır.","(6) Bu madde hükümleri her bir suç için ancak bir kez uygulanabilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-21"},"iik:347":{"kanun":"İcra ve İflas Kanunu","kisa":"İİK","madde":"347","baslik":"Şikayet süresi","fikralar":["(Değişik: 31/5/2005-5358/19 md.)","Bu Bapta yer alan fiillerden dolayı şikâyet hakkı, fiilin öğrenildiği tarihten itibaren üç ay ve her halde fiilin işlendiği tarihten itibaren bir yıl geçmekle düşer."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2004&MevzuatTur=1&MevzuatTertip=3","indirilme":"2026-12-24"},"cekk:4":{"kanun":"Çek Kanunu","kisa":"ÇekK","madde":"4","baslik":"Bankaların bildirim yükümlülüğü","fikralar":["(1) Hamiline çek hesabı sahiplerinin açık kimlikleri, adresleri, vergi kimlik numaraları, bu hesaplardan ödeme yapılan kişilere ait bu bilgiler ile bu kişilere yapılan ödemelerin tutarları ve üzerinde vergi kimlik numarası bulunmayan çeklere ilişkin bilgiler, ilgili bankalar tarafından, dönemler itibarıyla, Gelir İdaresi Başkanlığına elektronik ortamda bildirilir. Bildirim dönemleri ve süreleri Türkiye Bankalar Birliği ve Türkiye Katılım Bankaları Birliğinin görüşleri alınarak Gelir İdaresi Başkanlığı tarafından belirlenir.","(2) Tacir tüzel kişi veya onun faaliyetleri ile ilişkilendirilmek kaydıyla, tüzel kişinin gerçek kişi ortakları, ortakların ilgili bulunduğu veya tüzel kişinin veya ortaklarının etkisi altında bulundurduğu gerçek kişiler ile tüzel kişinin yönetim organında görev alan veya temsilcisi sıfatını taşıyan gerçek kişiler adına açılmış olan çek hesapları, tacir tüzel kişiye ait kabul edilir. Söz konusu ilişkinin varlığına yönelik emarelerin bulunması hâlinde, hesabın bulunduğu banka şubesi durumu Gelir İdaresi Başkanlığına bildirir.","(3) Bankalar, hamiline çek defteri yaprağını kullanmadan hamiline çek düzenlendiğini tespit etmeleri hâlinde, mevcut delilleriyle birlikte durumu, tespit tarihinden itibaren en geç bir hafta içinde Cumhuriyet başsavcılığına ve Gelir İdaresi Başkanlığına bildirmekle yükümlüdür.","(1) Bu maddenin yürürlüğe girmesinden önce verilen çek düzenleme ve çek hesabı açma yasağına ilişkin kayıtlar, bu Kanun gereğince silinmesini gerektiren şartlar oluşuncaya kadar Türkiye Cumhuriyet Merkez Bankasında tutulmaya devam olunur."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-21"},"cekk:3":{"kanun":"Çek Kanunu","kisa":"ÇekK","madde":"3","baslik":"İbraz, ödeme, çekin karşılıksız olduğunun tespiti ve gecikme cezası","fikralar":["(1) Karşılığı bulunan çek, hesabın bulunduğu muhatap bankanın herhangi bir şubesine ibraz edildiğinde hamilin varsa vergi kimlik numarası saptandıktan sonra ödenir. Ancak çek, hesabın bulunduğu şubeden başka bir şubeye ibraz edildiğinde, o şubece karşılığı sorulmak suretiyle ödenir.","(2) “Karşılıksızdır” işlemi, muhatap bankanın hamile kanunen ödemekle yükümlü olduğu miktarın dışında, çek bedelinin karşılanamayan kısmıyla sınırlı olarak yapılır.","(3) Muhatap banka, ibraz eden düzenleyici dışındaki hamile, süresinde ibraz edilen her çek yaprağı için;","a) Karşılığının hiç bulunmaması hâlinde,","1) Çek bedeli bin Türk Lirası veya üzerinde ise bin Türk Lirası,","2) Çek bedeli bin Türk Lirasının altında ise çek bedelini,","b) Karşılığının kısmen bulunması hâlinde,","1) Çek bedeli bin Türk Lirası veya altında ise, çek bedelini aşmamak koşuluyla, kısmî karşılığı bin Türk Lirasına tamamlayacak bir miktarı,","2) Çek bedeli bin Türk Lirasının üzerinde ise, çek bedelini aşmamak koşuluyla, kısmî karşılığa ilave olarak bin Türk Lirasını,","ödemekle yükümlüdür. Bu husus, hesap sahibi ile muhatap banka arasında çek defterinin teslimi sırasında yapılmış olan dönülemeyecek bir gayri nakdî kredi sözleşmesi hükmündedir. Bu fıkradaki miktar, Türkiye İstatistik Kurumu tarafından yayımlanan fiyat endekslerindeki yıllık değişmeler göz önünde tutularak Türkiye Cumhuriyet Merkez Bankası tarafından her yıl Ocak ayında belirlenir ve Resmî Gazete’de yayımlanır.","(4) Hamilin talepte bulunması hâlinde, karşılıksızdır işlemi; çekin arka yüzüne tahsil için bankaya ibraz edildiği tarih, hesap durumu, bankanın yükümlülüğü çerçevesinde ödediği miktar ve ibraz eden gerçek kişinin adı ve soyadı yazılmak, bu kişinin tüzel kişi adına bedeli tahsil etmesi hâlinde bu husus belirtilmek ve bu kişi ile birlikte banka yetkilisi tarafından imzalanmak suretiyle yapılır. Banka tarafından ödenen miktar düşüldükten sonra karşılıksız kalan tutar açıkça belirtilir. Hamilin imzalamaktan kaçınması hâlinde, karşılıksızdır işlemi yapılmaz.","(5) Muhatap bankanın üçüncü fıkraya göre ödemekle yükümlü olduğu tutar dahil, kısmî ödemenin hamil tarafından kabul edilmemesi hâlinde, ikinci fıkra hükmüne göre karşılıksızdır işlemi yapılır; ibraz tarihi ile ödememe nedeni çekin üzerine yazılır ve çek, üzerine imzası alınarak hamiline geri verilir; ön ve arka yüzünün fotokopisi banka tarafından saklanır. Çek hesabında hiç karşılığın bulunmaması ve hamilin sadece muhatap bankanın üçüncü fıkraya göre ödemekle yükümlü olduğu tutarın ödenmesini talep etmesi hâlinde de bu fıkra hükmüne göre işlem yapılır.","(6) Muhatap bankanın üçüncü fıkraya göre ödemekle yükümlü olduğu tutar dahil kısmî ödeme hâlinde, çekin ön ve arka yüzünün onaylı fotokopisi ücretsiz olarak hamile verilir. Çek hamili, bu fotokopiyle müracaat borçlularına veya kambiyo senetleri hakkındaki takip usullerine başvurabileceği gibi, icra mahkemesine şikâyette bulunurken dilekçesine bu fotokopiyi ekleyebilir ve bunu icra daireleri ile mahkemelerde ispat aracı olarak kullanabilir. Mahkeme veya icra dairesinin istemi hâlinde çekin aslı bu mercilere gönderilir.","(7) Banka;","a) Çekin karşılığının hesapta bulunmasına rağmen hamiline ödenmesinin geciktirilmesi,","b) Kanunen ödemekle yükümlü olduğu miktarın hamile ödenmesinin geciktirilmesi,","hâllerinde, çek hamiline, her geçen gün için binde üç gecikme cezası öder. Bu hâllerde 4/12/1984 tarihli ve 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun hükümleri uygulanmaz.","(8) Üzerinde yazılı bulunan düzenleme tarihinden önce ibraz edilen çekin karşılığının Türk Ticaret Kanununun 707 nci maddesi uyarınca kısmen veya tamamen ödenmemiş olması hâlinde, bu çekle ilgili olarak hukukî takip yapılamaz. İleri düzenleme tarihli çekle ilgili olarak hukukî takip yapılabilmesi için, çekin üzerindeki düzenleme tarihine göre kanunî ibraz süresi içinde bankaya ibraz edilmesi ve karşılıksızdır işlemine tabi tutulması şarttır.","(9) (Ek: 31/1/2012-6273/2 md.) Çekin, üzerinde yazılı baskı tarihinden itibaren beş yıl içinde ibraz edilmemesi hâlinde, muhatap bankanın üçüncü fıkraya göre ödemekle yükümlü olduğu tutara ilişkin sorumluluğu sona erer.","(10) (Ek: 15/7/2016-6728/62 md.) Lehine karekodlu çek düzenlenen lehdar, teslim aldığı çeki Türk Ticaret Kanununun 780 inci maddesinin üçüncü fıkrasında belirtilen sisteme kaydeder. Karekodlu çekin sisteme kaydedildiği tarihten sonra çek düzenleyen tüzel kişinin temsilcilerinde meydana gelen değişiklikler, çek hesabı sahibi tüzel kişinin sorumluluğunu ortadan kaldırmaz.","(1) Bankalar, Türkiye Cumhuriyet Merkez Bankasınca bu maddenin yayımı tarihinden itibaren bir ay içinde 2 nci maddeye göre yayımlanacak tebliğde belirlenen esaslara uygun olarak yeni çek defterleri bastırırlar.","(2) Bankalar, 31/12/2012 tarihine kadar müşterilerine yeni çek defterlerini verir ve ellerindeki eski çek defterlerini imha ederler.","(3) Bu Kanunun bu maddenin yayımı tarihinden önce yürürlükte bulunan hükümleri ile mülga 3167 sayılı Kanun hükümleri gereğince düzenlenmiş olan eski çeklerin hukukî geçerliliği devam eder.","(4) Bankaların müşterilerine verdikleri eski çek defterleriyle ilgili olarak, muhatap bankanın 3 üncü maddenin üçüncü fıkrasına göre ödemekle yükümlü olduğu tutara ilişkin sorumluluğu 30/6/2018 tarihinde sona erer.","(5) 31/12/2028 tarihine kadar, üzerinde yazılı düzenleme tarihinden önce çekin ödenmek için muhatap bankaya ibrazı geçersizdir.","(6) Bu maddenin yayımı tarihinden önce verilen çek düzenleme ve çek hesabı açma yasağı kararlarına ilişkin kayıtlar, 6 ncı maddede düzenlenen yasağın kaldırılmasına ilişkin şartlar oluşuncaya kadar Türkiye Cumhuriyet Merkez Bankasında tutulmaya devam olunur.","(7) Bu Kanun hükümlerine göre suç karşılığı uygulanan yaptırımı, idarî yaptırıma dönüştürülen fiiller nedeniyle,","a) Soruşturma evresinde bulunan dosyalar hakkında Cumhuriyet başsavcılığınca,","b) Kovuşturma evresinde bulunan dosyalar hakkında mahkemece,","idarî yaptırım kararı verilir. Yargıtay Cumhuriyet Başsavcılığında bulunan dosyalar hakkında Yargıtay Cumhuriyet Başsavcılığınca, Yargıtayın ilgili dairesinde bulunan dosyalar hakkında ise ilgili dairece, bu Kanuna göre işlem yapılmak üzere dava dosyası hükmü veren mahkemeye gönderilir ve bu mahkeme tarafından duruşma yapılmaksızın karar verilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-21"},"ttk:776":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"776","baslik":"A) Unsurlar","fikralar":["(1) Bono veya emre yazılı senet;","a) Senet metninde “bono” veya “emre yazılı senet” kelimesini ve senet Türkçe’den başka bir dille yazılmışsa, o dilde bono veya emre yazılı senet karşılığı olarak kullanılan kelimeyi,","b) Kayıtsız ve şartsız belirli bir bedeli ödemek vaadini,","c) Vadeyi,","d) Ödeme yerini,","e) Kime veya kimin emrine ödenecek ise onun adını,","f) Düzenlenme tarihini ve yerini,","g) Düzenleyenin imzasını,","içerir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:780":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"780","baslik":"I - Unsurlar","fikralar":["(1) Çek;","a) Senet metninde “çek” kelimesini ve eğer senet Türkçe’den başka bir dille yazılmış ise o dilde “çek” karşılığı olarak kullanılan kelimeyi,","b) Kayıtsız ve şartsız belirli bir bedelin ödenmesi için havaleyi,","c) Ödeyecek kişinin, “muhatabın” ticaret unvanını,","d) Ödeme yerini,","e) Düzenlenme tarihini ve yerini,","f) Düzenleyenin imzasını,","g) (Ek: 15/7/2016-6728/70 md.) Banka tarafından verilen seri numarasını,","h) (Ek: 15/7/2016-6728/70 md.) Karekodu,","içerir.","(2) (Ek fıkra : 15/7/2016-6728/70 md.) Çek alacaklıları, ellerinde bulunan çek ile çek hesabı sahibine ve bu çeki düzenleyenlere ilişkin verilere karekod aracılığıyla erişim sağlayabilir. Karekod ile;","a) Çek hesabı sahibinin adı, soyadı veya ticaret unvanı,","b) Çek hesabı sahibinin tacir olması hâlinde, ticaret siciline tescil edilen yetkililerinin adı, soyadı veya ticaret unvanı,","c) Çek hesabı sahibinin, çek hesabı bulunan toplam banka sayısı,","d) Çek hesabı sahibine ait bankalara ibraz edilmemiş çek adedi ve tutarı,","e) Düzenlenerek bankalara teslim edilen çeklerin adedi ve tutarı,","f) Son beş yıl içerisinde ibrazında ödenen çeklerin adedi ve tutarı,","g) İbraz edilen ilk çekin ibraz tarihi,","h) İbraz edilen son çekin ibraz tarihi,","ı) İbrazında ödenen son çekin ibraz tarihi,","i) Son beş yılda “karşılıksızdır” işlemi gören ve halen ödenmemiş çeklerin adedi ve tutarları,","j) Son beş yılda “karşılıksızdır” işlemi gören ve sonradan ödenen çeklerin adedi ve tutarı,","k) Son beş yılda “karşılıksızdır” işlemi gören son çekin ibraz tarihi,","l) Çek hesabı sahibi hakkında çek hesabı açma yasağı bulunup bulunmadığı, varsa yasaklama kararının tarihi,","m) Her bir çek yaprağı ile ilgili olarak tedbir kaydı olup olmadığı,","n) Çek hesabı sahibi tacirse, iflasına karar verilip verilmediği, iflasına karar verilmişse kararın tarihi,","çek hesabı sahibi ya da cirantanın rızası aranmaksızın üçüncü kişilerin erişimine sunulur.","(3) (Ek fıkra : 15/7/2016-6728/70 md.) İkinci fıkrada belirtilen verilere ulaşılmasını sağlayacak karekod okutma ve bilgi paylaşım sistemi 5411 sayılı Kanunun ek 1 inci madde hükmü uyarınca kurulan Türkiye Bankalar Birliği Risk Merkezi tarafından oluşturulur. Risk Merkezi sistemdeki verileri, 5411 sayılı Kanunun ek 1 inci maddesinin on birinci fıkrası uyarınca bilgi alışverişini gerçekleştirdiği şirket ile paylaşmaya yetkilidir. Bu yetki kullanıldığı takdirde sistem bilgilerin paylaşıldığı şirket nezdinde kurulabilir.","(4) (Ek fıkra : 15/7/2016-6728/70 md.) Çekte yer alacak MERSİS numarası ile karekodun tanım ve içerikleri ile bu maddenin uygulanmasına ilişkin usul ve esaslar Gümrük ve Ticaret Bakanlığı ile Hazine Müsteşarlığının müştereken çıkaracağı tebliğle belirlenir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:785":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"785","baslik":"III - Kimin lehine çekilebileceği","fikralar":["(1) Çek;","a) “Emre yazılı” kaydıyla veya bu kayıt olmadan belirli bir kişiye,","b) “Emre yazılı değildir” kaydıyla veya buna benzer bir kayıtla belirli bir kişiye,","c) Veya hamile,","ödenmek üzere çekilebilir.","(2) Belirli bir kişi lehine “veya hamiline” kelimelerinin veya buna benzer başka bir ibarenin eklenmesiyle düzenlenen çek, hamiline yazılı çek sayılır.","(3) Kimin lehine düzenlendiği gösterilmemiş olan bir çek, hamiline yazılı çek hükmündedir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:781":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"781","baslik":"II - Unsurların bulunmaması","fikralar":["(1) 780 inci maddede gösterilen unsurlardan birini içermeyen bir senet, ikinci, üçüncü ve dördüncü fıkralarda yazılı hâller dışında çek sayılmaz.","(2) Çekte açıklık yoksa, muhatabın ticaret unvanı yanında gösterilen yer ödeme yeri sayılır. Muhatabın ticaret unvanı yanında birden fazla yer gösterildiği takdirde, çek, ilk gösterilen yerde ödenir. Böyle bir açıklık ve başka bir kayıt da yoksa, çek muhatabın merkezinin bulunduğu yerde ödenir.","(3) Düzenlenme yeri gösterilmemiş olan çek, düzenleyenin adı yanında yazılı olan yerde düzenlenmiş sayılır.","(4) (Ek: 15/7/2016-6728/71 md.) Yabancı banka tarafından bastırılan çeklerde, 780 inci maddenin birinci fıkrasının (g) bendinde belirtilen banka tarafından verilen seri numarası ve/veya (h) bendinde belirtilen karekodun bulunmaması senedin çek olarak geçerliliğini etkilemez."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cekk:2":{"kanun":"Çek Kanunu","kisa":"ÇekK","madde":"2","baslik":"Bankanın araştırma yükümlülüğü, çek hesapları ve çek defterleri","fikralar":["(1) Bankalar, çek hesabı açılması ile ilgili olarak bu Kanunla kendilerine verilen görev ve yükümlülükleri yerine getirirken, çek hesabı açtırmak isteyenin yasaklı olup olmadığını bu Kanun hükümlerine göre araştırırlar; ayrıca ilgili kişinin ekonomik ve sosyal durumunun belirlenmesinde gerekli basiret ve özeni gösterirler.","(2) Bankalar, çek hesabı açtırmak isteyenlerin yasaklılık durumuna ilişkin Risk Merkezi ile adli sicil kayıtlarını ve açık kimliklerini saptamak için fotoğraflı nüfus cüzdanı, pasaport veya sürücü belgesi örneklerini, yerleşim yeri belgelerini, vergi kimlik numaralarını, tacir olanların ayrıca ticaret sicili kayıtlarını, esnaf ve sanatkâr olanların ise esnaf ve sanatkâr sicili kayıtlarını almak ve çek hesabının kapatılması hâlinde bunları, hesabın kapatıldığı tarihten itibaren on yıl süreyle saklamakla yükümlüdür. Yerleşim yeri yurt dışında bulunan kişiler, bankaya kendileri ile ilgili olarak Türkiye’de bir adres bildirmek zorundadır. Çekin karşılığının tamamen veya kısmen bulunmaması hâlinde, çek düzenleyenin bankaca bilinen adresleri, talebi hâlinde hamile verilir.","(3) Çek hesabı ilgilinin, vekilin veya yasal temsilcisinin imzası olmadan açılamaz. Çek hesabı açılmasını veya mevcut çek hesabından çek defteri verilmesini isteyen kişi, her defasında tacir veya esnaf ve sanatkâr olup olmadığı ve kendisi hakkında çek düzenleme ve çek hesabı açma yasağı bulunmadığı hususunda bankaya yazılı beyanda bulunur. Tüzel kişiler adına verilecek beyannamede ayrıca, tüzel kişinin yönetim organında görev yapan, temsilcisi olan veya imza yetkilisi olan kişilerin çek düzenleme ve çek hesabı açma yasağı bulunmadığı belirtilir. (Ek cümleler: 15/7/2016-6728/61 md.) Muhatap banka; gerçek veya tüzel kişi adına açılması talep olunan çek hesaplarında bunların, sermaye şirketlerinde ayrıca yönetim organında görev yapanlar ile ticaret siciline tescil edilen şirket yetkililerinin çek hesabı açma yasağının bulunmadığı hususunu kontrol ederek, yasağın bulunmadığına ilişkin sorgulama sonucunu muhafaza eder. Bankalar çek hesabı açtıkları kişiler ile çek hesabı sahibi tüzel kişi ise hesap açılış tarihi itibarıyla tüzel kişi tarafından bildirilen işlem yetkililerini 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanununun 780 inci maddesinin üçüncü fıkrasında belirtilen sisteme kaydeder.","(4) Hakkında çek düzenleme ve çek hesabı açma yasağı kararı bulunan gerçek kişinin, yönetim organında görev yaptığı veya ticaret siciline tescil edilen yetkilisi olduğu tüzel kişiye çek defteri verilmez.","(5) Çek defterleri bankalarca bastırılır.","(6) Çek defterlerinin baskı şeklini belirleyen esaslar, Maliye Bakanlığı, Türkiye Bankalar Birliği ve Türkiye Katılım Bankaları Birliğinin görüşü alınarak, Türkiye Cumhuriyet Merkez Bankasınca Resmî Gazete’de yayımlanacak tebliğle düzenlenir. Tacir olan ve tacir olmayan kişilere verilecek çekler ile hamiline düzenlenecek çekler, açıkça ayırt edilebilecek biçimde bastırılır. Hamiline düzenlenecek çekler için sadece bu çeklere ilişkin işlemlerin işlendiği ayrı çek hesapları açılır. Hamiline düzenlenecek çeklerde, hamiline çek defteri yapraklarının kullanılması gerekir. Çek yapraklarının üzerinde “hamiline” ibaresi matbu olarak yer alır.","(7) Çek defterinin her bir yaprağına;","a) Çek hesabının numarası,","b) Çek hesabının bulunduğu banka şubesinin adı,","c) Çek hesabı sahibi gerçek kişinin adı ve soyadı, tüzel kişinin adı,","ç) Çek hesabı sahibi gerçek veya tüzel kişinin vergi kimlik numarası,","d) (Ek: 31/1/2012-6273/1 md.) Çekin basıldığı tarih,","e) (Ek: 15/7/2016-6728/61 md.) Çek hesabı sahibi gerçek kişi ise Türkiye Cumhuriyeti kimlik numarası; tüzel kişilerde ise varsa Merkezi Sicil Kayıt Sistemi (MERSİS) numarası,","f) (Ek: 15/7/2016-6728/61 md.) Çek hesabı sahibi ile düzenleyenin farklı kişiler olması hâlinde, ayrıca düzenleyenin Türkiye Cumhuriyeti kimlik numarası,","yazılır.","(8) Tüzel kişi adına çek düzenleyen kişinin adı ve soyadı, düzenlenen çek üzerine açıkça yazılır.","(9) Türk Ticaret Kanunundaki unsurları taşıması kaydıyla, düzenlenen çekin bu maddede yer alan koşullara aykırı olması çekin geçerliliğini etkilemez.","(10) Çek hesabı, ancak sahibinin veya yasal temsilcisinin yazılı talebi ya da mevduat veya katılım fonu zamanaşımı süresinin dolması üzerine kapatılabilir. Çek hesabı kapatıldıktan sonra, üzerinde yazılı bulunan düzenleme tarihine göre kanunî ibraz süresi içinde ibraz edilen çekler karşılıksızdır işlemine tabi tutulur.","(11) Esnaf ve sanatkâr odalarına kayıtlı olanlardan, tacir kişilere özgü çek hesabı açtıranlar hakkında bu Kanunun tacirlere ilişkin hükümleri uygulanır.","a) Şikâyetçi ile belirledikleri miktarın belirli vadelerde ödenmesi hususunda anlaşmaya varmaları ve anlaşmanın bir nüshasının şikâyetçi veya yasal temsilcisi tarafından Cumhuriyet başsavcılığına veya mahkemeye verilmesi hâlinde, anlaşmada öngörülen süre kadar soruşturma veya kovuşturmanın durmasına, hükmün infazının ertelenmesine veya durdurulmasına karar verilir. Anlaşmaya varılmış olması, şikâyetçi bakımından şikâyetin geri alınması sonucunu doğurmaz.","b) Bu Kanunun 6 ncı maddesi hükmüne göre ödenmesi gereken miktarı belirli vadelerde ödeyeceğini taahhüt etmesi ve taahhütnamenin, kendisi veya yasal temsilcisi tarafından Cumhuriyet başsavcılığına veya mahkemeye verilmesi hâlinde, anlaşma aranmaksızın, taahhütnamede belirtilen süre kadar, soruşturma veya kovuşturmanın durmasına, hükmün infazının ertelenmesine veya durdurulmasına karar verilir. Bu durumda, ödeme süresi, taahhütnamenin yapıldığı tarihten itibaren iki yılı geçemez. Taahhütnamede yer alacak birinci yıl taksidi, borcun üçte birinden az olamaz. Taahhütnamenin bir örneği alacaklıya gönderilir.","(2) Birinci fıkrada yazılı anlaşma veya taahhütnamenin en geç 1/4/2010 tarihine kadar düzenlenmiş ve mercîlerine verilmiş olması şarttır. Birinci fıkranın (b) bendinden yararlanan kişi, taahhütnamede belirttiği süre içinde şikâyetçi ile anlaşmaya varması ve bu anlaşmanın bir nüshasının şikâyetçi veya yasal temsilcisi tarafından mercilerine verilmiş olması hâlinde, aynı fıkranın (a) bendi hükmünden yararlanır.","(3) Soruşturma veya kovuşturmanın durması hâlinde dava zamanaşımı; hükmün infazının ertelenmesi veya durdurulması hâlinde ise ceza zamanaşımı işlemez.","(4) Anlaşmanın gereği gibi ifa edilmiş veya bu Kanunun 6 ncı maddesi hükmüne göre ödenmesi gereken miktarın ödenmiş olması hâlinde; kovuşturmaya yer olmadığına, davanın düşmesine veya hükmün bütün sonuçlarıyla ortadan kaldırılmasına karar verilir.","(5) Şikâyetçinin başvurusu üzerine, anlaşma veya taahhüde uyulmadığının tespiti hâlinde, soruşturmaya, kovuşturmaya veya hükmün infazına devam edilir.","(6) Soruşturma veya kovuşturması durdurulan ya da hükmün infazı ertelenen veya durdurulan kişi hakkında Ceza Muhakemesi Kanununun 109 uncu maddesinin üçüncü fıkrasının (a) bendinde yer alan adlî kontrol tedbirine karar verilebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-21"},"ttk:672":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"672","baslik":"2. Unsurların bulunmaması","fikralar":["(1) 671 inci maddede yazılı unsurlardan birini içermeyen senet ikinci ilâ dördüncü fıkralarda yazılı hâller dışında poliçe sayılmaz.","(2) Vadesi gösterilmeyen poliçenin görüldüğünde ödenmesi şart edilmiş sayılır.","(3) Ayrıca belirtilmiş olmadıkça muhatabın adı yanında gösterilen yer, ödeme yeri ve aynı zamanda da muhatabın yerleşim yeri sayılır.","(4) Düzenlenme yeri gösterilmeyen poliçe, düzenleyenin adı yanında gösterilen yerde düzenlenmiş sayılır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:753":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"753","baslik":"2. Sürenin hesaplanması","fikralar":["(1) Kanunun bu Kısmında veya poliçede gösterilen süreler hesap edilirken bunların başladığı gün sayılmaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:705":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"705","baslik":"3. Görüldükten belirli bir süre sonra ödenecek poliçe","fikralar":["(1) Görüldükten belirli bir süre sonra ödenecek bir poliçenin vadesi, kabul şerhinde yazılı tarihe veya protesto tarihine göre belirlenir.","(2) Kabul şerhinde tarih gösterilmemiş ve protesto da çekilmemiş olursa poliçe, kabul eden hakkında, kabule ibraz için öngörülmüş bulunan sürenin son günü kabul edilmiş sayılır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:703":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"703","baslik":"1. Genel olarak","fikralar":["(1) Bir poliçe;","a) Görüldüğünde,","b) Görüldükten belirli bir süre sonra,","c) Düzenlenme gününden belirli bir süre sonra,","d) Belirli bir günde,","ödenmek üzere düzenlenebilir.","(2) Vadesi başka şekilde yazılan veya birbirini takip eden çeşitli vadeleri gösteren poliçeler batıldır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:752":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"752","baslik":"1. Tatil günleri","fikralar":["(1) Vadesi pazara veya diğer bir resmî tatil gününe rastlayan poliçenin ödenmesi, ancak tatili izleyen ilk iş günü istenebilir. Poliçeye ilişkin diğer bütün işlemler, özellikle kabul için ibraz ve protesto işlemleri de tatilde yapılmayıp ancak bir iş gününde yapılabilir.","(2) Bu işlemlerden birinin, son günü pazara veya başka bir resmî tatil gününe rastlayan bir süre içinde yapılması gerektiği takdirde, bu süre onu izleyen ilk iş gününe kadar uzar. Aradaki tatil günleri süre hesabına dâhildir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:688":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"688","baslik":"1. Tahsil cirosu","fikralar":["(1) Ciro, “bedeli tahsil içindir”, “vekâleten” veya bedelin başkası adına kabul edileceğini belirten bir şerhi ya da sadece vekil etmeyi ifade eden bir kaydı içerirse, hamil, poliçeden doğan bütün hakları kullanabilir; fakat o poliçeyi ancak tahsil cirosu ile tekrar ciro edebilir.","(2) Poliçeden sorumlu olanlar, bu hâlde, ancak cirantaya karşı ileri sürebilecekleri def’ileri hamile karşı dermeyan edebilirler.","(3) Tahsil cirosunun içerdiği yetki, bu yetkiyi verenin ölümü ile sona ermeyeceği gibi, onun medenî hakları kullanma ehliyetini kaybetmesiyle de ortadan kalkmaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:689":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"689","baslik":"2. Rehin cirosu","fikralar":["(1) Ciro, “bedeli teminattır”, “bedeli rehindir” ibaresini veya rehnetmeyi belirten diğer herhangi bir kaydı içerirse, hamil, poliçeden doğan bütün hakları kullanabilir; fakat kendisi tarafından yapılan bir ciro ancak tahsil cirosu hükmündedir.","(2) Poliçeden sorumlu olanlar, kendileriyle ciranta arasında doğrudan doğruya var olan ilişkilere dayanan def’ileri hamile karşı ileri süremezler; meğerki, hamil poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:687":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"687","baslik":"IV - Def’iler","fikralar":["(1) Poliçeden dolayı kendisine başvurulan kişi, düzenleyen veya önceki hamillerden biriyle kendi arasında doğrudan doğruya var olan ilişkilere dayanan def’ileri başvuran hamile karşı ileri süremez; meğerki, hamil, poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun.","(2) Alacağın temliki yoluyla yapılan devirlere ilişkin hükümler saklıdır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:682":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"682","baslik":"I - Kayıtsız, şartsız olması","fikralar":["(1) Cironun kayıtsız ve şartsız olması gerekir. Cironun bağlı tutulduğu her şart yazılmamış sayılır.","(2) Kısmi ciro batıldır.","(3) Hamiline ciro beyaz ciro hükmündedir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:701":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"701","baslik":"II - Şekil","fikralar":["(1) Aval şerhi, poliçe veya alonj üzerine yazılır.","(2) Aval “aval içindir” veya bununla eş anlamlı başka bir ibareyle ifade edilir ve aval veren kişi tarafından imzalanır.","(3) Muhatabın veya düzenleyenin imzaları hariç olmak üzere, poliçenin yüzüne atılan her imza aval şerhi sayılır.","(4) Kimin için verildiği belirtilmemişse aval, düzenleyici için verilmiş sayılır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:686":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"686","baslik":"3. Hamilin hak sahipliği","fikralar":["(1) Bir poliçeyi elinde bulunduran kişi, son ciro beyaz ciro olsa da kendi hakkı müteselsil ve birbirine bağlı cirolardan anlaşıldığı takdirde, yetkili hamil sayılır. Çizilmiş cirolar bu hususta yazılmamış hükmündedir. Bir beyaz ciroyu diğer bir ciro izlerse son ciroyu imzalayan kişi, poliçeyi beyaz ciro ile iktisap etmiş sayılır.","(2) Poliçe herhangi bir suretle hamilin elinden çıkmış bulunursa, birinci fıkrada yazılı hükümlere göre hakkı anlaşılan yeni hamil, ancak poliçeyi kötüniyetle iktisap etmiş olduğu veya iktisabında ağır bir kusur bulunduğu takdirde o poliçeyi geri vermekle yükümlüdür."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:690":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"690","baslik":"3. Vadeden sonraki ciro","fikralar":["(1) Vadenin geçmesinden sonra yapılan ciro, vadeden önce yapılan bir cironun hükümlerini doğurur; ancak, ödenmeme protestosundan veya bu protestonun düzenlenmesi için öngörülmüş sürenin geçmesinden sonra yapılan ciro, sadece alacağın temliki hükümlerini doğurur.","(2) Aksi sabit oluncaya kadar tarihsiz bir ciro protestonun düzenlenmesi için öngörülen sürenin geçmesinden önce yapılmış sayılır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:793":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"793","baslik":"D) Protestodan ve ibraz süresinin geçmesinden sonraki ciro","fikralar":["(1) Protestonun düzenlenmesinden veya aynı nitelikte bir belirlemeden veya ibraz süresinin geçmesinden sonra yapılan ciro, ancak alacağın temlikinin sonuçlarını doğurur.","(2) Tarihsiz bir cironun, protesto veya aynı nitelikte bir belirlemeden veya ibraz süresinin geçmesinden önce yapıldığı, aksi sabit oluncaya kadar karinedir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:685":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"685","baslik":"2. Teminat işlevi","fikralar":["(1) Aksi şart edilmedikçe, ciranta poliçenin kabul edilmemesinden ve ödenmemesinden sorumludur.","(2) Ciranta, poliçenin tekrar ciro edilmesini yasak edebilir; bu hâlde, senet sonradan kendilerine ciro edilmiş olan kişilere karşı sorumlu olmaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:681":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"681","baslik":"A) Poliçenin devredilmesi","fikralar":["(1) Her poliçe açıkça emre yazılı olmasa da ciro ve zilyetliğin geçirilmesi yoluyla devredilebilir.","(2) Düzenleyen, poliçeye “emre yazılı değildir” ibaresini veya aynı anlamı ifade eden bir kaydı koymuşsa, poliçe ancak alacağın temliki yoluyla devrolunabilir ve bu devir alacağın temlikinin hukuki sonuçlarını doğurur.","(3) Ciro, poliçeyi kabul etmiş olsun veya olmasın muhataba, düzenleyene veya poliçeyle borç altına girmiş olanlardan herhangi birine yapılabilir. Bu kimseler poliçeyi yeniden ciro edebilirler."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tbk:583":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"583","baslik":"II. Şekil","fikralar":["Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır.","Kendi adına kefil olma konusunda özel yetki verilmesi ve diğer tarafa veya bir üçüncü kişiye kefil olma vaadinde bulunulması da aynı şekil koşullarına bağlıdır. Taraflar, yazılı şekle uyarak kefilin sorumluluğunu borcun belirli bir miktarıyla sınırlandırmayı kararlaştırabilirler.","Kefalet sözleşmesinde sonradan yapılan ve kefilin sorumluluğunu artıran değişiklikler, kefalet için öngörülen şekle uyulmadıkça hüküm doğurmaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tbk:591":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"591","baslik":"c. Def’iler","fikralar":["Kefil, asıl borçluya veya mirasçılarına ait olan ve asıl borçlunun ödeme güçsüzlüğünden doğmayan bütün def’ileri alacaklıya karşı ileri sürme hakkına sahip olduğu gibi, bunları ileri sürmek zorundadır. Yanılma veya sözleşme yapma ehliyetsizliği ya da zamanaşımına uğramış bir borç sebebiyle borçlunun yükümlü olmadığı bir borca bilerek kefalet hâli bu hükmün dışındadır.","Asıl borçlu kendisine ait olan bir def’iden vazgeçmiş olsa bile kefil, yine de bu def’iî alacaklıya karşı ileri sürebilir.","Kefil, asıl borçluya ait def’ilerin varlığını bilmeksizin ödemede bulunursa, rücu hakkına sahip olur. Buna karşılık asıl borçlu, kefilin bu def’ileri bildiğini veya bilmesi gerektiğini ispat ederse kefil, bunlar ileri sürülmüş olsaydı ödemeden kurtulacağı ölçüde rücu hakkını kaybeder.","Kumar veya bahisten doğan bir borca kefalette kefil, borcun bu niteliğini bilmiş olsa bile, asıl borçlunun sahip olduğu def’ileri ileri sürebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:702":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"702","baslik":"III - Hükümler","fikralar":["(1) Aval veren kişi, kimin için taahhüt altına girmişse aynen onun gibi sorumlu olur.","(2) Aval veren kişinin teminat altına aldığı borç, şekle ait noksandan başka bir sebepten dolayı batıl olsa da aval verenin taahhüdü geçerlidir.","(3) Aval veren kişi, poliçe bedelini ödediği takdirde, poliçeden dolayı lehine taahhüt altına girmiş olduğu kişiye ve ona, poliçe gereğince sorumlu olan kişilere karşı poliçeden doğan haklarını iktisap eder."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tbk:596":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"596","baslik":"b. Kefilin rücu hakkı","fikralar":["Kefil, alacaklıya ifada bulunduğu ölçüde, onun haklarına halef olur. Kefil, bu hakları asıl borç muaccel olunca kullanabilir.","Kefil, aksi kararlaştırılmamışsa, rehin hakları ile aynı alacak için sağlanmış diğer güvencelerden sadece kefalet anında var olan veya bizzat asıl borçlu tarafından, sonradan özellikle bu alacak için verilmiş bulunanlara halef olur. Alacaklıya kısmen ifada bulunan kefil, rehin hakkının sadece bunu karşılayan kısmına halef olur. Alacaklının rehin konusu üzerinde geriye kalan alacak hakkı, kefilin rehin hakkından ön sırada gelir.","Kefil ile asıl borçlu arasındaki hukuki ilişkiden doğan istem ve def’iler saklıdır.","Bir alacağın güvencesini oluşturan rehin paraya çevrildiği veya borç rehin veren malik tarafından ödendiği takdirde malik, kefile karşı rücu hakkını, ancak kefil ile kendisi arasında böyle bir anlaşma varsa ya da rehin sonradan bir üçüncü kişi tarafından verilmişse kullanabilir.","Kefilin rücu hakkına ilişkin zamanaşımı, kefilin alacaklıya ifada bulunduğu anda işlemeye başlar.","Kefil, dava hakkı vermeyen veya yanılma ya da ehliyetsizlik sebebiyle asıl borçluyu bağlamayan bir borç için ödemede bulunduğu takdirde, asıl borçluya karşı rücu hakkına sahip değildir. Ancak, kefil zamanaşımına uğramış bir asıl borçtan sorumlu olmayı borçlunun vekili sıfatıyla üstlenmişse asıl borçlu, ona karşı vekâlet sözleşmesi hükümleri uyarınca sorumlu olur."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:751":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"751","baslik":"2. Hükümleri","fikralar":["(1) Zamanaşımını kesen işlem, kimin hakkında meydana gelmişse ancak ona karşı hüküm ifade eder.","(2) Zamanaşımı kesilince, süresi aynı olan yeni bir zamanaşımı işlemeye başlar."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tbk:584":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"584","baslik":"III. Eşin rızası","fikralar":["Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır.","Kefalet sözleşmesinde sonradan yapılan ve kefilin sorumlu olacağı miktarın artmasına veya adi kefaletin müteselsil kefalete dönüşmesine ya da kefil yararına olan güvencelerin önemli ölçüde azalmasına sebep olmayan değişiklikler için eşin rızası gerekmez.","(Ek fıkra: 28/3/2013-6455/77 md.) Ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkârlar tarafından verilecek kefaletler, 27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkârlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızası aranmaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:804":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"804","baslik":"2. Hükümleri","fikralar":["(1) Genel olarak çizilen bir çek, muhatap tarafından ancak bir bankaya veya muhatabın bir müşterisine ödenebilir.","(2) Özel olarak çizilen bir çek, muhatap tarafından ancak ticaret unvanı gösterilen bankaya veya bu banka muhatap ise onun müşterisine ödenebilir. Ticaret unvanı gösterilen banka, bedelin tahsili işini diğer bir bankaya bırakabilir.","(3) Bir banka, çizgili çeki, ancak müşterilerinden veya diğer bir bankadan iktisap edebilir. Aynı şekilde onu, sözü geçen kişilerden başkaları hesabına tahsil edemez.","(4) Çek, birden fazla özel olarak çizilmiş ise, muhatabın bu çeki ödeyebilmesi için çekin ikiden fazla çizilmemiş olması ve çizgilerden birinin, çekin bir takas odası tarafından tahsil edilebilmesi amacı ile yapılmış olması şarttır.","(5) Birinci ilâ dördüncü fıkralara aykırı hareket eden muhatap veya banka, çek bedelini aşmamak üzere, oluşan zarardan sorumludur."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:803":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"803","baslik":"1. Şekil ve şartları","fikralar":["(1) Bir çekin düzenleyeni veya hamili onu, 804 üncü maddede gösterilen sonuçları doğurmak üzere çizebilir.","(2) Çekin çizilmesi, çekin ön yüzüne birbirine paralel iki çizgi çekilerek yapılır. Çek, genel veya özel olarak çizilebilir.","(3) İki çizgi arasına hiçbir ibare konmamış veya “banka” kelimesi veya buna benzer bir ibare konmuş ise çek, genel olarak çizilmiş demektir.","(4) İki çizgi arasına belirli bir bankanın ticaret unvanı yazılmış ise çek, özel olarak çizilmiş demektir.","(5) Genel çizgi özel çizgiye dönüştürülebilir; özel çizgi genel çizgiye dönüştürülemez.","(6) Çizgilerin veya zikredilen bankanın ticaret unvanının silinmesi hükümsüz sayılır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:805":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"805","baslik":"1. Genel olarak","fikralar":["(1) Bir çekin düzenleyeni veya hamili çekin ön yüzüne “hesaba geçirilecektir” kaydını veya buna benzer bir ibareyi yazarak çekin nakden ödenmesini önleyebilir. Bu takdirde çek, muhatap tarafından ancak hesaba alacak kaydı, takas, hesap nakli suretiyle kayden ödenebilir. Bu kayıtlar ödeme yerine geçer.","(2) “hesaba geçirilecektir” kaydının çizilmesi geçersizdir.","(3) Birinci ve ikinci fıkralara aykırı hareket eden muhatap, çekin bedelini aşmamak üzere, zarardan sorumludur."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cekk:6":{"kanun":"Çek Kanunu","kisa":"ÇekK","madde":"6","baslik":"Etkin pişmanlık ve çek düzenleme ve çek hesabı açma yasağının kaldırılması","fikralar":["(Başlığı ile Birlikte Değişik: 15/7/2016-6728/64 md.)","(1) Karşılıksız kalan çek bedelinin, çekin üzerinde yazılı bulunan düzenleme tarihine göre kanunî ibraz tarihinden itibaren işleyecek 3095 sayılı Kanuna göre ticarî işlerde temerrüt faiz oranı üzerinden hesaplanacak faizi ile birlikte tamamen ödeyen kişi hakkında,","a) Yargılama aşamasında mahkeme tarafından davanın düşmesine,","b) Mahkûmiyet hükmünün kesinleşmesinden sonra mahkeme tarafından hükmün bütün sonuçlarıyla ortadan kaldırılmasına,","karar verilir. Çek düzenleme ve çek hesabı açma yasağının kaldırıldığı, MERSİS ile Risk Merkezine 5 inci maddenin sekizinci fıkrasındaki usullere göre bildirilir ve ilan olunur.","(2) Şikâyetten vazgeçme hâlinde de birinci fıkra hükmü uygulanır.","(3) Kişi, mahkûm olduğu cezanın tamamen infaz edildiği tarihten itibaren üç yıl ve her halde yasağın konulduğu tarihten itibaren on yıl geçtikten sonra, hükmü veren mahkemeden çek düzenleme ve çek hesabı açma yasağının kaldırılmasını isteyebilir; mahkemenin vereceği karara itiraz edebilir. Bu itiraz bakımından İcra ve İflas Kanununun 353 üncü maddesinin birinci fıkrası hükmü uygulanır. Çek düzenleme ve çek hesabı açma yasağının kaldırılmasına ilişkin karar kesinleştiğinde, yasağın kaldırıldığı, MERSİS ile Risk Merkezine 5 inci maddenin sekizinci fıkrasındaki usullere göre bildirilir ve ilan olunur."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-21"},"cekk:7":{"kanun":"Çek Kanunu","kisa":"ÇekK","madde":"7","baslik":"Diğer ceza hükümleri","fikralar":["(1) Tacirin ticarî işletmesiyle ilgili iş ve işlemlerinde, tacir olmayan kişinin çek defterini kullanarak çek düzenleyen ve düzenleten kişi altı aydan iki yıla kadar hapis cezası ile cezalandırılır.","(2) Tacir olmayan kişiye tacir kişiye verilmesi gereken çek defteri veren banka görevlisi hakkında elli günden yüzelli güne kadar adlî para cezasına hükmolunur.","(3) 2 nci maddenin üçüncü fıkrasındaki yükümlülüğe aykırı olarak bankaya gerçek dışı beyanda bulunan kişi, üç aydan iki yıla kadar hapis cezası ile cezalandırılır. Beyanname almadan veya beyannameye rağmen, hakkında çek düzenleme ve çek hesabı açma yasağı bulunan kişiye veya bu kişinin yönetim organında görev yaptığı veya temsilcisi ya da imza yetkilisi olduğu tüzel kişiye çek defteri veren banka görevlileri elli günden yüzelli güne kadar adlî para cezası ile cezalandırılır.","(4) Kısmen veya tamamen karşılığı bulunmayan çekle ilgili olarak, talebe rağmen, karşılıksızdır işlemi yapmayan banka görevlisi, şikâyet üzerine bir yıla kadar hapis cezası ile cezalandırılır.","(5) Karşılığı tahsil edilmek üzere bankaya ibraz edilen çekin karşılığının hesapta mevcut olmasına rağmen, hamile ödemede bulunmayan ya da bankanın kanunen ödemekle yükümlü olduğu miktarı hamile ödemeyen banka görevlisi, şikâyet üzerine bir yıla kadar hapis cezası ile cezalandırılır.","(6) Hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilmiş olan kişi, buna rağmen çek düzenlerse, fiil daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, bir yıldan üç yıla kadar hapis cezası ile cezalandırılır.","(7) Hakkında çek düzenleme ve çek hesabı açma yasağı kararı verilmiş olan kişi adına çek hesabı açan banka görevlisi, üç aydan bir yıla kadar hapis cezası ile cezalandırılır.","(8) Çek defteri basmaya veya bastırmaya kanunen yetkili kılınanlar dışında çek defteri basanlar ve bastıranlar iki yıldan beş yıla kadar hapis ve binbeşyüz güne kadar adlî para cezasıyla cezalandırılır.","(9) Hamiline çek defteri yaprağını kullanmadan hamiline çek düzenleyen kişi, bu aykırılığı içeren her bir çekle ilgili olarak, Cumhuriyet savcısı tarafından üçyüz Türk Lirasından üçbin Türk Lirasına kadar idarî para cezası ile cezalandırılır.","(10) 2 nci maddenin, sağlanması ve saklanması gereken bilgi ve belgelere ilişkin hükmüne aykırı hareket edilmesi veya çekin karşılıksız çıkması dolayısıyla hamili tarafından talep edilmesi üzerine düzenleyicinin banka kayıtlarındaki adreslerinin kendisine verilmemesi hâlinde, ilgili bankaya Cumhuriyet savcısı tarafından beşyüz Türk Lirasından beşbin Türk Lirasına kadar idarî para cezası verilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-21"},"ttk:783":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"783","baslik":"2. Karşılık","fikralar":["(1) Bir çekin düzenlenmesi için, muhatabın elinde düzenleyenin emrine tahsis edilmiş bir karşılık bulunması ve düzenleyenin bu karşılık üzerinde çek düzenlemek suretiyle tasarruf hakkını haiz olacağına dair muhatapla düzenleyen arasında açık veya zımni bir anlaşma bulunması şarttır. Ancak, bu hükümlere uyulmaması hâlinde senedin çek olarak geçerliliği etkilenmez.","(2) Düzenleyen, muhatap nezdinde çekin ancak bir kısım karşılığını hazır bulundurduğu takdirde, muhatap, bu tutarı ödemekle yükümlüdür.","(3) Muhatap nezdinde karşılığı kısmen veya tamamen bulunmayan bir çek düzenleyen kişi, çekin karşılıksız kalan bedelinin yüzde onunu ödemekle yükümlü olduktan başka, hamilin bu yüzden uğradığı zararı da tazmin eder."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:810":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"810","baslik":"III - Başvurma hakkının kapsamı","fikralar":["(1) Hamil, başvurma yolu ile;","a) Çekin ödenmemiş olan bedelini,","b) İbraz gününden itibaren bu tutarın faizini,","c) Protestonun veya buna denk olan belirlemenin ve gönderilen ihbarnamelerin giderleri ile diğer giderleri ve","d) Çek bedelinin binde üçünü aşmamak üzere komisyon ücretini,","isteyebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:818":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"818","baslik":"F) Uygulanacak hükümler","fikralar":["(1) Poliçeye ait aşağıdaki hükümler çek hakkında da uygulanır:","a) Düzenleyenin bizzat kendi emrine, kendi üzerine ve üçüncü kişi hesabına düzenlediği poliçeler hakkındaki 673 üncü madde.","b) Poliçede gösterilen bedeller arasındaki farklara ilişkin 676 ncı madde.","c) Borçlanmaya ehil olmayan kişilerin imzasına, yetkisiz imzaya, düzenleyenin sorumluluğuna ve açık poliçeye ait 677 ilâ 680 inci maddeler.","d) Ciro hakkındaki 683 ilâ 685 inci maddeler.","e) Poliçeye ait def’ilere ilişkin 687 nci madde.","f) Vekâleten yapılan cirodan doğan haklara dair 688 inci madde.","g) Avalin şekil ve hükümleri hakkındaki 701 ve 702 nci maddeler.","h) Makbuz istemek hakkına ve kısmen ödemeye dair 709 uncu madde.","ı) Protestoya ait 715 ilâ 717 nci ve 719 ilâ 721 inci maddeler.","i) “Protestosuz” kaydına dair 722 nci madde.","j) İhbar hakkındaki 723 üncü madde.","k) Poliçe borçlularının müteselsil sorumluluğuna dair 724 üncü madde.","l) Poliçenin ödenmesi hâlinde başvurma hakkına ve poliçenin, protestonun ve makbuzun kendisine verilmesini istemek hakkına dair 726 ve 727 nci maddeler.","m) Sebepsiz zenginleşmeden doğan haklara dair 732 nci madde.","n) Poliçe karşılığının devrine dair 733 üncü madde.","o) Poliçe nüshaları arasındaki ilişkiye ait 744 üncü madde.","ö) Değişiklikler hakkındaki 748 inci madde.","p) Zamanaşımının kesilmesine dair 750 ve 751 inci maddeler.","r) Atıfet sürelerinin kabul olunamayacağına, poliçeye ilişkin işlemlerin yapılması gereken yer ile elle imzaya dair 754 ilâ 756 ncı maddeler.","s) İptal hakkındaki 757 ilâ 763 üncü maddelerle 764 üncü maddenin birinci fıkrası.","ş) Ehliyete, poliçe ve bonolara ilişkin hakların korunması ile başvurma hakkının kullanılması için gerekli işlemlere ilişkin kanun ihtilaflarına dair 766, 768 ve 769 uncu maddeler.","(2) 722 nci maddenin birinci ve üçüncü fıkralarıyla 723 üncü maddenin birinci fıkrası ve 727 nci madde hükümlerinin çeklere uygulanmasında, protesto yerine 808 inci maddenin birinci fıkrasının (b) ve (c) bentleri gereğince belirleme yapılması da geçerlidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"}},"rozetler":{},"sorular":null,"tablo_liste":[{"id":"t-police-sureler","ad":"Poliçe ve bonoda süreler","grup":"Süreler","html":"<table>\n<thead>\n<tr>\n<th>İş<\/th>\n<th>Süre<\/th>\n<th>Başlangıç ve sonuç<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Görüldüğünde ödenecek poliçeyi ödeme için ibraz<\/td>\n<td>1 yıl<\/td>\n<td>Düzenleme gününden; düzenleyen kısaltıp uzatabilir, ciranta yalnız kısaltabilir (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:704\">TTK m. 704<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Görüldükten belli süre sonra vadeli poliçeyi kabule sunma<\/td>\n<td>1 yıl<\/td>\n<td>Düzenlemeden; kabule sunmak zorunludur (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:693\" data-f=\"1\">TTK m. 693/1<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Vadesi yazılmamış bonoyu ibraz<\/td>\n<td>1 yıl<\/td>\n<td>Düzenlemeden; bono görüldüğünde ödenecek sayılır (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:777\" data-f=\"2\">TTK m. 777/2<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Öteki poliçeleri kabule sunma<\/td>\n<td>Vadeye kadar<\/td>\n<td>Vade günü dâhil değil (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:691\">TTK m. 691<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Muhatabın düşünme süresi<\/td>\n<td>Ertesi gün<\/td>\n<td>Poliçe yeniden sunulur; hamil poliçeyi bırakmak zorunda değil (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:694\">TTK m. 694<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Kabul etmeme protestosu<\/td>\n<td>Kabule sunma süresi içinde<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:714\" data-f=\"2\">TTK m. 714/2<\/a><\/td>\n<\/tr>\n<tr>\n<td>Ödememe protestosu<\/td>\n<td>Ödeme gününü izleyen 2 iş günü<\/td>\n<td>Hak düşürücü (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:714\" data-f=\"3\">TTK m. 714/3<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Hamilin ihbarı<\/td>\n<td>Protesto gününü izleyen 4 iş günü<\/td>\n<td>Protestosuz senette ibraz gününden (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:723\" data-f=\"1\">TTK m. 723/1<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Cirantanın ihbarı<\/td>\n<td>İhbarı aldığı günü izleyen 2 iş günü<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:723\" data-f=\"2\">TTK m. 723/2<\/a><\/td>\n<\/tr>\n<tr>\n<td>Mücbir sebep<\/td>\n<td>Vadeden itibaren 30 günü aşarsa<\/td>\n<td>İbraz ve protesto olmadan başvurulur (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:731\">TTK m. 731<\/a>)<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>İhbar yapılmazsa başvuru hakkı düşmez, yalnız zarardan sorumluluk doğar (poliçe bedelini aşmamak üzere); protesto süresi kaçırılırsa ise kabul eden muhatap dışındaki borçlulara karşı hak düşer (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:730\" data-f=\"1\">TTK m. 730/1<\/a>).<\/p>"},{"id":"t-cek-ibraz","ad":"Çekte ibraz süreleri","grup":"Süreler","html":"<table>\n<thead>\n<tr>\n<th>Durum<\/th>\n<th>İbraz süresi<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Düzenleme yeri ile ödeme yeri aynı (büyükşehirde il sınırı tek yer)<\/td>\n<td>10 gün<\/td>\n<\/tr>\n<tr>\n<td>Düzenleme ve ödeme yeri farklı (aynı kıtada farklı ülkeler dâhil)<\/td>\n<td>1 ay<\/td>\n<\/tr>\n<tr>\n<td>Başka kıtadaki bir ülkede düzenlenmiş<\/td>\n<td>3 ay<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<table>\n<thead>\n<tr>\n<th>Kural<\/th>\n<th>Açıklama<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Başlangıç<\/td>\n<td>Çekte yazılı düzenleme tarihinin ertesi günü: 10 Ekim tarihli çekin son günü 20 Ekim (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:796\" data-f=\"3\">TTK m. 796/3<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Tatil<\/td>\n<td>Son gün tatile rastlarsa ilk iş gününe uzar; aradaki tatiller süreye dâhil (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:816\">TTK m. 816<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Aynı kıta<\/td>\n<td>Avrupa ülkeleri ile Akdeniz'e kıyısı olan ülkeler aynı kıtada sayılır: Şam'da düzenlenip Ankara'da ödenecek çek 1 ay<\/td>\n<\/tr>\n<tr>\n<td>Mücbir sebep<\/td>\n<td>İhbardan itibaren 15 günü aşarsa ibraz ve protesto olmadan başvuru (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:811\" data-f=\"4\">TTK m. 811/4<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>İleri tarihli çek<\/td>\n<td>31.12.2028'e kadar üzerindeki tarihten önce ibraz geçersiz; banka işlem yapmadan geri verir (ÇekK geçici <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:3\" data-f=\"5\">m. 3/5<\/a>, <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:3\" data-f=\"8\">m. 3/8<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Süre kaçırılırsa<\/td>\n<td>Düzenleyene, cirantalara ve avalistlere başvuru hakkı kaybedilir; banka caymamışsa yine ödeyebilir (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:799\" data-f=\"2\">TTK m. 799/2<\/a>)<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-zamanasimi","ad":"Zamanaşımı","grup":"Süreler","html":"<table>\n<thead>\n<tr>\n<th>Kime karşı<\/th>\n<th>Poliçe ve bono (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:749\">TTK m. 749<\/a>)<\/th>\n<th>Çek (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:814\">TTK m. 814<\/a>)<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Kabul eden muhatap (bonoda düzenleyen)<\/td>\n<td>3 yıl, vadeden<\/td>\n<td>Çekte kabul yok<\/td>\n<\/tr>\n<tr>\n<td>Hamilin cirantalara ve düzenleyene karşı<\/td>\n<td>1 yıl, protesto tarihinden (protestosuzda vadeden)<\/td>\n<td>3 yıl, ibraz süresinin bitiminden<\/td>\n<\/tr>\n<tr>\n<td>Cirantanın öncekilere karşı<\/td>\n<td>6 ay, ödediği ya da dava açıldığı tarihten<\/td>\n<td>3 yıl, ödeme ya da dava tarihinden<\/td>\n<\/tr>\n<tr>\n<td>Avalist<\/td>\n<td>Aval verdiği kişiyle aynı süre<\/td>\n<td>Aval verdiği kişiyle aynı süre<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<table>\n<thead>\n<tr>\n<th>Diğer<\/th>\n<th>Süre<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Zorunlu unsuru eksik, kambiyo senedi sayılmayan belge<\/td>\n<td>10 yıl (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5\" data-a=\"tbk:146\">TBK m. 146<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Sebepsiz zenginleşme davası (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:732\">TTK m. 732<\/a>)<\/td>\n<td>Senedin zamanaşımına uğramasından itibaren 1 yıl<\/td>\n<\/tr>\n<tr>\n<td>Bankanın sorumluluk tutarı yükümü<\/td>\n<td>Kitaba göre 3 yıl, Yargıtay'a göre 10 yıl<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Zamanaşımını dava (menfi tespit dâhil), takip talebi, davanın ihbarı ve iflas masasına bildirim keser; kesilme yalnız kendisine karşı yapılan borçlu için hüküm doğurur (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:750\">TTK m. 750<\/a>, 751). Kitaba göre ihtiyati tedbir ve ihtiyati haciz kesmez.<\/p>"},{"id":"t-cekk-sureler","ad":"Çek Kanunu'ndaki süreler","grup":"Süreler","html":"<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Süre<\/th>\n<th>Dayanak<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Karşılıksız çekte şikâyet<\/td>\n<td>Öğrenmeden 3 ay, her hâlde fiilden 1 yıl; hak düşürücü<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:5\" data-f=\"1\">ÇekK m. 5/1<\/a>, <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2004&MevzuatTur=1&MevzuatTertip=3\" data-a=\"iik:347\">İİK m. 347<\/a><\/td>\n<\/tr>\n<tr>\n<td>Yasaklının tahsil edilmemiş çek listesini bankaya vermesi<\/td>\n<td>10 gün<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:5\" data-f=\"7\">ÇekK m. 5/7<\/a><\/td>\n<\/tr>\n<tr>\n<td>Bankanın ÇekK'ya aykırı hamiline çeki bildirmesi<\/td>\n<td>Tespitten en geç 1 hafta<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:4\" data-f=\"3\">ÇekK m. 4/3<\/a><\/td>\n<\/tr>\n<tr>\n<td>Bankanın sorumluluk tutarı yükümünün sonu<\/td>\n<td>Baskı tarihinden 5 yıl<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:3\" data-f=\"9\">ÇekK m. 3/9<\/a><\/td>\n<\/tr>\n<tr>\n<td>Eski usul çek defterleri için banka sorumluluğu<\/td>\n<td>30.06.2018'de sona erdi<\/td>\n<td>ÇekK geçici <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:3\" data-f=\"4\">m. 3/4<\/a><\/td>\n<\/tr>\n<tr>\n<td>İleri tarihli çekin erken ibrazının geçersizliği<\/td>\n<td>31.12.2028'e kadar<\/td>\n<td>ÇekK geçici <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:3\" data-f=\"5\">m. 3/5<\/a><\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-unsurlar","ad":"Bono ve çekte zorunlu unsurlar","grup":"Senedin unsurları","html":"<table>\n<thead>\n<tr>\n<th>Unsur<\/th>\n<th>Bono (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:776\">TTK m. 776<\/a>)<\/th>\n<th>Çek (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:780\">TTK m. 780<\/a>)<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Senedin adı<\/td>\n<td>\"Bono\" ya da \"emre yazılı senet\"<\/td>\n<td>\"Çek\" ya da yazıldığı dildeki karşılığı<\/td>\n<\/tr>\n<tr>\n<td>Bedel<\/td>\n<td>Kayıtsız şartsız ödeme <strong>vaadi<\/strong><\/td>\n<td>Kayıtsız şartsız ödeme <strong>emri<\/strong>; faiz ve cezai şart yazılmamış sayılır<\/td>\n<\/tr>\n<tr>\n<td>Muhatap<\/td>\n<td>Yok<\/td>\n<td>Bankacılık Kanunu'na tabi bir banka<\/td>\n<\/tr>\n<tr>\n<td>Lehtar<\/td>\n<td>Zorunlu: bono hamiline düzenlenemez<\/td>\n<td>Zorunlu değil: lehtarsız çek hamiline sayılır (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:785\">TTK m. 785<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Vade<\/td>\n<td>Dört vadeden biri; yoksa görüldüğünde ödenir<\/td>\n<td>Yok: çek görüldüğünde ödenir, ibraz süreleri vardır<\/td>\n<\/tr>\n<tr>\n<td>Düzenleme tarihi<\/td>\n<td>Zorunlu<\/td>\n<td>Zorunlu: gün, ay, yıl tam yazılır<\/td>\n<\/tr>\n<tr>\n<td>İmza<\/td>\n<td>Düzenleyenin el yazısıyla imzası<\/td>\n<td>Düzenleyenin el yazısıyla imzası; mühür, faksimile, parmak izi yetmez<\/td>\n<\/tr>\n<tr>\n<td>Seri numarası ve karekod<\/td>\n<td>Yok<\/td>\n<td>Zorunlu; yurt dışında basılmış yabancı banka çeklerinde aranmaz (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:781\" data-f=\"4\">TTK m. 781/4<\/a>)<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Takvimde olmayan gün: \"30.02\" ayın son günü sayılır, \"32 Ocak\" geçersizdir. Çekin basım tarihi ve ÇekK'nın istediği öteki bilgiler eksikse çek yine geçerlidir (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:2\" data-f=\"9\">ÇekK m. 2/9<\/a>).<\/p>"},{"id":"t-alternatif","ad":"Alternatif unsurlar eksikse","grup":"Senedin unsurları","html":"<table>\n<thead>\n<tr>\n<th>Eksik unsur<\/th>\n<th>Poliçe<\/th>\n<th>Bono<\/th>\n<th>Çek<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Düzenleme yeri<\/td>\n<td>Düzenleyenin adı yanındaki yer (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:672\" data-f=\"4\">TTK m. 672/4<\/a>)<\/td>\n<td>Düzenleyenin adı yanındaki yer (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:777\" data-f=\"4\">TTK m. 777/4<\/a>)<\/td>\n<td>Düzenleyenin adı yanındaki yer (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:781\" data-f=\"3\">TTK m. 781/3<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Ödeme yeri<\/td>\n<td>Muhatabın adı yanındaki yer (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:672\" data-f=\"3\">TTK m. 672/3<\/a>)<\/td>\n<td>Düzenleme yeri (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:777\" data-f=\"3\">TTK m. 777/3<\/a>)<\/td>\n<td>Muhatabın unvanı yanındaki yer, o da yoksa muhatabın merkezi (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:781\" data-f=\"2\">TTK m. 781/2<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Hiçbiri yoksa<\/td>\n<td>Senet geçersiz<\/td>\n<td>Senet geçersiz<\/td>\n<td>Senet geçersiz<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<table>\n<thead>\n<tr>\n<th>Yer yazımı<\/th>\n<th>Sonuç<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>İl ya da ilçe adı<\/td>\n<td>Geçerli<\/td>\n<\/tr>\n<tr>\n<td>Yalnız semt, meydan, sokak (\"Taksim\", \"Kızılay\")<\/td>\n<td>Geçersiz; \"Taksim/İstanbul\" geçerli<\/td>\n<\/tr>\n<tr>\n<td>Tek yeri gösteren kısaltma (\"İst.\", \"Ank.\", \"G.antep\")<\/td>\n<td>Geçerli<\/td>\n<\/tr>\n<tr>\n<td>Birden çok yere uyan kısaltma (\"İz.\", \"Ad.\", \"Man\")<\/td>\n<td>Geçersiz<\/td>\n<\/tr>\n<tr>\n<td>Seçimlik ya da iki yere uyan ödeme yeri (\"Adana'da veya Ankara'da\", \"Ereğli\")<\/td>\n<td>Geçersiz<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-vade","ad":"Vade türleri","grup":"Senedin unsurları","html":"<table>\n<thead>\n<tr>\n<th>Tür<\/th>\n<th>Örnek<\/th>\n<th>Not<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Belirli bir gün<\/td>\n<td>\"2 Ocak 2026\"<\/td>\n<td>Rüşt, ölüm gibi belirsiz olay vade olamaz<\/td>\n<\/tr>\n<tr>\n<td>Düzenlemeden belli süre sonra<\/td>\n<td>\"Düzenleme tarihinden 61 gün sonra\"<\/td>\n<td>Başlangıç günü sayılmaz (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:753\">TTK m. 753<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Görüldüğünde<\/td>\n<td>\"Görüldüğünde ödenecektir\"<\/td>\n<td>1 yıl içinde ibraz (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:704\">TTK m. 704<\/a>); vadesiz senet de böyledir<\/td>\n<\/tr>\n<tr>\n<td>Görüldükten belli süre sonra<\/td>\n<td>\"Görüldükten 30 gün sonra\"<\/td>\n<td>1 yıl içinde kabule sunulur; vade görülme tarihinden işler (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:705\">TTK m. 705<\/a>); bonoda görülme şerhini düzenleyen yazar<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Bu dördü dışında bir vade ya da birden fazla vade senedi geçersiz kılar (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:703\">TTK m. 703<\/a>). Vade tatile rastlarsa ödeme ilk iş günü istenir (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:752\" data-f=\"1\">TTK m. 752/1<\/a>). Çekte vade yazılırsa yazılmamış sayılır.<\/p>"},{"id":"t-ciro-turleri","ad":"Amacına göre ciro türleri","grup":"Ciro ve aval","html":"<table>\n<thead>\n<tr>\n<th><\/th>\n<th>Temlik cirosu<\/th>\n<th>Tahsil cirosu<\/th>\n<th>Rehin cirosu<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Kayıt<\/td>\n<td>Kayıt gerekmez; tam ya da beyaz ciro<\/td>\n<td>\"Bedeli tahsil içindir\", \"vekâleten\" (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:688\">TTK m. 688<\/a>)<\/td>\n<td>\"Bedeli teminattır\", \"bedeli rehindir\" (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:689\">TTK m. 689<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Hamil ne kazanır<\/td>\n<td>Senedin mülkiyeti ve bütün haklar<\/td>\n<td>Vekâlet: tahsil yetkisi<\/td>\n<td>Senetteki hak üzerinde rehin hakkı<\/td>\n<\/tr>\n<tr>\n<td>Sulh, feragat, ibra<\/td>\n<td>Yapabilir<\/td>\n<td>Özel yetki yoksa yapamaz<\/td>\n<td>Yapamaz<\/td>\n<\/tr>\n<tr>\n<td>Yeniden ciro<\/td>\n<td>Her türlü ciro<\/td>\n<td>Yalnız tahsil cirosu<\/td>\n<td>Yalnız tahsil cirosu<\/td>\n<\/tr>\n<tr>\n<td>Teminat işlevi (cirantaya başvuru)<\/td>\n<td>Var<\/td>\n<td>Yok<\/td>\n<td>Yok (hâkim görüş ve Yargıtay)<\/td>\n<\/tr>\n<tr>\n<td>Def'iler<\/td>\n<td>Cirantaya karşı kişisel def'iler iyiniyetli hamile ileri sürülemez (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:687\">TTK m. 687<\/a>)<\/td>\n<td>Cirantaya karşı def'iler hamile de ileri sürülür (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:688\" data-f=\"2\">TTK m. 688/2<\/a>)<\/td>\n<td>Kişisel def'iler ileri sürülemez; güvence altındaki alacağa ilişkinler sürülür (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:689\" data-f=\"2\">TTK m. 689/2<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Beyaz ciroyla<\/td>\n<td>Olur<\/td>\n<td>Olur<\/td>\n<td>Olmaz (kitap ve hoca)<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Çekte rehin cirosu: Yargıtay'ın son (2025) kararına ve hocaya göre hüküm doğurmaz. Gizli tahsil cirosunda iyiniyetli üçüncü kişi korunur; borçlu gizli tahsil cirosunu ispat ederse cirantaya karşı def'ilerini hamile de ileri sürer.<\/p>"},{"id":"t-ciro-kayitlari","ad":"Ciroya konan kayıtlar ve sonuçları","grup":"Ciro ve aval","html":"<table>\n<thead>\n<tr>\n<th>Durum<\/th>\n<th>Sonuç<\/th>\n<th>Dayanak<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Ciroya şart bağlanması<\/td>\n<td>Şart yazılmamış sayılır, ciro geçerli<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:682\" data-f=\"1\">TTK m. 682/1<\/a><\/td>\n<\/tr>\n<tr>\n<td>Kısmi ciro (\"L1 ve L2\" lehtarından birinin tek başına cirosu dâhil)<\/td>\n<td>Ciro batıl<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:682\" data-f=\"2\">TTK m. 682/2<\/a><\/td>\n<\/tr>\n<tr>\n<td>Hamiline ciro<\/td>\n<td>Beyaz ciro hükmünde<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:682\" data-f=\"3\">TTK m. 682/3<\/a><\/td>\n<\/tr>\n<tr>\n<td>Ön yüze atılan yalın imza<\/td>\n<td>Ciro değil aval (muhatap ve düzenleyen dışındakiler)<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:701\" data-f=\"3\">TTK m. 701/3<\/a><\/td>\n<\/tr>\n<tr>\n<td>Çizilmiş, kazınmış, silinmiş ciro<\/td>\n<td>Yazılmamış sayılır; tam ciroda yalnız ad çizilse de beyaz ciroya dönüşmez<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:686\" data-f=\"1\">TTK m. 686/1<\/a><\/td>\n<\/tr>\n<tr>\n<td>Vadeden sonra ciro<\/td>\n<td>Olağan ciro etkisi<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:690\" data-f=\"1\">TTK m. 690/1<\/a><\/td>\n<\/tr>\n<tr>\n<td>Protestodan ya da protesto süresinden sonra ciro<\/td>\n<td>Yalnız alacağın temliki etkisi<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:690\" data-f=\"1\">TTK m. 690/1<\/a><\/td>\n<\/tr>\n<tr>\n<td>Çekte ibraz süresinden ya da karşılıksızdır işleminden sonra ciro<\/td>\n<td>Yalnız temlik hükmünde<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:793\">TTK m. 793<\/a><\/td>\n<\/tr>\n<tr>\n<td>Tarihsiz ciro<\/td>\n<td>Aksi ispatlanana kadar protesto süresinden önce yapılmış sayılır<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:690\" data-f=\"2\">TTK m. 690/2<\/a><\/td>\n<\/tr>\n<tr>\n<td>\"Ciro ile devredilemez\" kaydı (ciranta koymuşsa)<\/td>\n<td>Yalnız kendisinden sonra gelenlere karşı sorumlu olmaz<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:685\" data-f=\"2\">TTK m. 685/2<\/a><\/td>\n<\/tr>\n<tr>\n<td>\"Teminatsız\" kaydı<\/td>\n<td>Ciranta hiç sorumlu olmaz<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:685\">TTK m. 685<\/a><\/td>\n<\/tr>\n<tr>\n<td>\"Emre yazılı değildir\" kaydı (düzenleyen koymuşsa)<\/td>\n<td>Senet nama yazılı olur, ancak temlikle devredilir<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:681\" data-f=\"2\">TTK m. 681/2<\/a><\/td>\n<\/tr>\n<tr>\n<td>Düzenleyene ciro<\/td>\n<td>Senet tedavül etmemiş gibi olur; düzenleyen cirantalara başvuramaz<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:681\" data-f=\"3\">TTK m. 681/3<\/a><\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-aval-kefalet","ad":"Aval ile kefalet","grup":"Ciro ve aval","html":"<table>\n<thead>\n<tr>\n<th><\/th>\n<th>Aval<\/th>\n<th>Kefalet<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Şekil<\/td>\n<td>Yalnız senede ya da alonja yazılır (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:701\" data-f=\"1\">TTK m. 701/1<\/a>)<\/td>\n<td>Ayrı kâğıtta da yapılabilir (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5\" data-a=\"tbk:583\">TBK m. 583<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Def'iler<\/td>\n<td>Avalist, lehine aval verilenin kişisel def'ilerini ileri süremez<\/td>\n<td>Kefil asıl borçlunun def'ilerini ileri sürer (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5\" data-a=\"tbk:591\">TBK m. 591<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Bağımlılık<\/td>\n<td>Yalnız şekil bakımından bağlı; aval verilenin ehliyetsizliği, sahte imzası avali etkilemez (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:702\" data-f=\"2\">TTK m. 702/2<\/a>)<\/td>\n<td>Asıl borca bağlı<\/td>\n<\/tr>\n<tr>\n<td>Sorumluluk türü<\/td>\n<td>Müteselsil; protestoyla doğrudan avaliste başvurulur<\/td>\n<td>Kural olarak adi kefalet<\/td>\n<\/tr>\n<tr>\n<td>Ödeyince<\/td>\n<td>Senetten doğan bağımsız hak kazanır (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:702\" data-f=\"3\">TTK m. 702/3<\/a>)<\/td>\n<td>Alacaklıya halef olur (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5\" data-a=\"tbk:596\">TBK m. 596<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Zamanaşımı ve birleşme<\/td>\n<td>Avalat için kesilen zamanaşımı avalist için kesilmez (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:751\" data-f=\"1\">TTK m. 751/1<\/a>); alacaklı ve borçlu sıfatlarının birleşmesiyle sona ermez<\/td>\n<td>–<\/td>\n<\/tr>\n<tr>\n<td>Eşin rızası<\/td>\n<td>Aranmaz (Yargıtay İBK 20.04.2018)<\/td>\n<td>Aranır; işletmeyle ilgili kefalette aranmaz (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5\" data-a=\"tbk:584\">TBK m. 584<\/a>)<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Kimin için verildiği yazılmamış aval düzenleyen için verilmiş sayılır (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:701\" data-f=\"4\">TTK m. 701/4<\/a>). Şirket kaşesi üzerindeki imza şirketi, kaşe dışına atılan ikinci imza imzalayanı (aval olarak) bağlar.<\/p>"},{"id":"t-cek-turleri","ad":"Çek türleri","grup":"Çek","html":"<table>\n<thead>\n<tr>\n<th>Tür<\/th>\n<th>Ne yapar<\/th>\n<th>Sonuç<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Garantili çek<\/td>\n<td>Banka müşterisinin çeklerini belli tutara kadar karşılık aramadan öder<\/td>\n<td>Sınır aşılırsa çek karşılıksız kalır<\/td>\n<\/tr>\n<tr>\n<td>Banka çeki<\/td>\n<td>Düzenleyen ve muhatap aynı banka<\/td>\n<td>Karşılıksız kalmaz; kitaba göre TTK anlamında çek değil<\/td>\n<\/tr>\n<tr>\n<td>Teyitli çek<\/td>\n<td>Banka karşılığın bulunduğunu çeke yazar ve tutarı bloke eder<\/td>\n<td>Kabul değildir; ibraz süresini uzatmaz<\/td>\n<\/tr>\n<tr>\n<td>Genel çizgili çek<\/td>\n<td>Ön yüzde iki paralel çizgi, arası boş ya da \"banka\"<\/td>\n<td>Yalnız bir bankaya ya da muhatabın müşterisine ödenir (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:804\" data-f=\"1\">TTK m. 804/1<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Özel çizgili çek<\/td>\n<td>Çizgiler arasında belli bir bankanın unvanı<\/td>\n<td>Yalnız o bankaya ödenir; genele dönüştürülemez (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:803\" data-f=\"5\">TTK m. 803/5<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Hesaba geçirilecek çek<\/td>\n<td>Ön yüzde \"hesaba geçirilecektir\"<\/td>\n<td>Nakden ödenmez; kayıt, virman, takasla (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:805\">TTK m. 805<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Posta çeki<\/td>\n<td>Posta Kanunu'na tabi havale<\/td>\n<td>Kıymetli evrak değil<\/td>\n<\/tr>\n<tr>\n<td>Seyahat çeki<\/td>\n<td>İki imzayla ödenir<\/td>\n<td>Hamiline olamaz; TTK ve ÇekK uygulanmaz<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Çizgilerin, banka adının ya da \"hesaba geçirilecektir\" kaydının silinmesi hükümsüzdür; kurala uymayan banka çek bedelini aşmamak üzere zarardan sorumludur (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:803\" data-f=\"6\">TTK m. 803/6<\/a>, 804/5, 805/3).<\/p>"},{"id":"t-sorumluluk-tutari","ad":"Bankanın sorumluluk tutarı ve karşılıksız tutar","grup":"Çek","html":"<table>\n<thead>\n<tr>\n<th>Hesaptaki durum<\/th>\n<th>Banka ne öder (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:3\" data-f=\"3\">ÇekK m. 3/3<\/a>)<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Karşılık yok, çek bedeli sorumluluk tutarına eşit ya da üstünde<\/td>\n<td>Sorumluluk tutarı<\/td>\n<\/tr>\n<tr>\n<td>Karşılık yok, çek bedeli sorumluluk tutarının altında<\/td>\n<td>Çek bedeli<\/td>\n<\/tr>\n<tr>\n<td>Kısmi karşılık var, çek bedeli sorumluluk tutarına eşit ya da altında<\/td>\n<td>Kısmi karşılığı sorumluluk tutarına tamamlayan miktar<\/td>\n<\/tr>\n<tr>\n<td>Kısmi karşılık var, çek bedeli sorumluluk tutarının üstünde<\/td>\n<td>Kısmi karşılık + sorumluluk tutarının tamamı<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Karşılıksız tutar = çek bedeli − (kısmi karşılık + sorumluluk tutarı). Ödeme hiçbir hâlde çek bedelini aşamaz. Sorumluluk tutarı 2026 için 16.350 TL.<\/p>\n<table>\n<thead>\n<tr>\n<th>Çek<\/th>\n<th>Hesap<\/th>\n<th>Banka öder<\/th>\n<th>Karşılıksızdır işlemi<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>50.000 TL<\/td>\n<td>0<\/td>\n<td>16.350 TL<\/td>\n<td>33.650 TL<\/td>\n<\/tr>\n<tr>\n<td>50.000 TL<\/td>\n<td>30.000 TL<\/td>\n<td>46.350 TL<\/td>\n<td>3.650 TL<\/td>\n<\/tr>\n<tr>\n<td>100.000 TL<\/td>\n<td>90.000 TL<\/td>\n<td>100.000 TL<\/td>\n<td>Yapılmaz<\/td>\n<\/tr>\n<tr>\n<td>10.000 TL<\/td>\n<td>0<\/td>\n<td>10.000 TL<\/td>\n<td>Yapılmaz<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Hamil bankanın kısmi ödeme teklifini reddetse de karşılıksızdır işlemi reddedilen tutar düşülerek yapılır; hamil o tutarı kaybeder (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:3\" data-f=\"2\">ÇekK m. 3/2<\/a>, 3/5). Banka sorumluluk tutarını hamil istemese de teklif eder; ret, hamilin imzasıyla tutanağa bağlanır. Kısmi ödemeyi kabul eden hamile çekin onaylı fotokopisi, reddedene aslı verilir (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:3\" data-f=\"5\">ÇekK m. 3/5<\/a>-6). Takip ve faize esas tutar karşılıksız kalan tutardır (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:6\" data-f=\"1\">ÇekK m. 6/1<\/a>).<\/p>"},{"id":"t-cek-yaptirim","ad":"Çek hukukunda yaptırımlar ve ek talepler","grup":"Çek","html":"<table>\n<thead>\n<tr>\n<th>Kim<\/th>\n<th>Ne<\/th>\n<th>Dayanak<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Karşılıksızdır işlemine sebep olan<\/td>\n<td>Her çek için 1500 güne kadar adli para cezası (karşılıksız tutara göre) ve çek düzenleme yasağı; ödenmezse hapse çevrilir<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:5\" data-f=\"1\">ÇekK m. 5/1<\/a><\/td>\n<\/tr>\n<tr>\n<td>Tüzel kişi adına<\/td>\n<td>Karşılığı bulundurmakla görevli yönetim organı üyesi sorumlu<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:5\" data-f=\"2\">ÇekK m. 5/2<\/a><\/td>\n<\/tr>\n<tr>\n<td>Karşılıksız tutarı faiziyle ödeyen<\/td>\n<td>Dava düşer ya da hüküm bütün sonuçlarıyla kalkar<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:6\">ÇekK m. 6<\/a><\/td>\n<\/tr>\n<tr>\n<td>Hesap açarken gerçeğe aykırı beyan<\/td>\n<td>3 aydan 2 yıla kadar hapis<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:7\" data-f=\"3\">ÇekK m. 7/3<\/a><\/td>\n<\/tr>\n<tr>\n<td>Karşılıksızdır işlemini yapmayan banka görevlisi<\/td>\n<td>1 yıla kadar hapis<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:7\" data-f=\"4\">ÇekK m. 7/4<\/a><\/td>\n<\/tr>\n<tr>\n<td>Karşılık varken ödemeyen banka görevlisi<\/td>\n<td>1 yıla kadar hapis<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:7\" data-f=\"5\">ÇekK m. 7/5<\/a><\/td>\n<\/tr>\n<tr>\n<td>Karşılık varken ödemeyen ya da geciktiren banka<\/td>\n<td>Hamile her gün için binde üç gecikme cezası<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:3\" data-f=\"7\">ÇekK m. 3/7<\/a><\/td>\n<\/tr>\n<tr>\n<td>Hamiline yaprağı olmadan hamiline çek düzenleyen<\/td>\n<td>Her çek için 300–3.000 TL idari para cezası; çek geçerli<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5941&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cekk:7\" data-f=\"9\">ÇekK m. 7/9<\/a>, 2/9<\/td>\n<\/tr>\n<tr>\n<td>Karşılıksız çekte düzenleyen<\/td>\n<td>Karşılıksız bedelin %10'u tazminat (faiz değil)<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:783\" data-f=\"3\">TTK m. 783/3<\/a><\/td>\n<\/tr>\n<tr>\n<td>Başvuru borçluları<\/td>\n<td>Bedel, ibraz gününden faiz, giderler, binde üçü aşmayan komisyon<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:810\" data-f=\"1\">TTK m. 810/1<\/a><\/td>\n<\/tr>\n<tr>\n<td>Ödeyen başvuru borçlusunun öncekilere karşı<\/td>\n<td>Ödediği, faiz, gider, binde biri aşmayan komisyon<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:818\" data-f=\"1\">TTK m. 818/1<\/a>, 724<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"}]}</script>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Başa dön
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Öğrenci notlarıdır; İZÜ ile resmi bir bağı yoktur.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Kopyaland\u0131", "clipboard.copy": "Kopyala", "search.result.more.one": "Bu sayfada 1 tane daha", "search.result.more.other": "Bu sayfada # tane daha", "search.result.none": "E\u015fle\u015fen dok\u00fcman bulunamad\u0131", "search.result.one": "1 dok\u00fcman bulundu", "search.result.other": "# dok\u00fcman bulundu", "search.result.placeholder": "Aramaya ba\u015flamak i\u00e7in yaz\u0131n", "search.result.term.missing": "Eksik", "select.version": "Versiyon se\u00e7"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../assets/intro.js?v=1b2e2dc564"></script>
+      
+        <script src="../../../assets/cam.js?v=1adaf0ee1d"></script>
+      
+        <script src="../../../assets/izu.js?v=944b51e26c"></script>
+      
+    
+  </body>
+</html>

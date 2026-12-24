@@ -1,0 +1,127 @@
+/* İZÜ Hukuk Notları: renk, yazı, boşluk ve hareket değişkenleri.
+   Açık mod: kemik beyazı kâğıt, mürekkep siyahı yazı. Koyu mod: tam siyah.
+   Vurgu: mühür kırmızısı (madde başlıkları). Önem işareti (!!!) için ikinci, sıcak bir ton: okra.
+   Açıklama ve soru rozetleri renksiz (yazı rengi), yüzeyleriyle ayrılır. */
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px;
+  --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px;
+  /* Material kökü 20px yapar: 0.8rem = 16px */
+  --text-xs: 0.65rem; --text-sm: 0.7rem; --text-md: 0.8rem; --text-lg: 1rem; --text-xl: 1.25rem;
+  --text-display: clamp(2.4rem, 4vw + 1rem, 4.2rem);
+  --text-lead: clamp(0.95rem, 0.3vw + 0.85rem, 1.1rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 480ms;
+  --container: 1280px;
+
+  /* Kemik beyazı */
+  --color-paper: #f1ece2;
+  --color-paper-2: #f7f3ec;
+  --color-paper-3: #e7e0d3;
+  --color-ink: #1d1a15;
+  --color-ink-2: #514a40;
+  --color-muted: #6c6357;
+  --color-rule: rgb(29 26 21 / 0.11);
+  --color-accent: #9a2b21;
+  --color-accent-ink: #f7f3ec;
+  --color-focus: #9a2b21;
+  --color-mark: rgb(154 43 33 / 0.14);
+  /* Önem işareti (!!!): mühür kırmızısıyla aynı sıcaklıkta okra */
+  --color-signal: #8a5a10;
+  /* Basılabilir yüzey (açıklama düğmesi, rozet): kâğıttan bir ton açık, süt beyazı */
+  --color-raised: #faf7f1;
+  --color-raised-edge: rgb(29 26 21 / 0.14);
+  /* Test cevabı: doğru yeşil-zeytin, yanlış mühür kırmızısının kendisi */
+  --color-right: #3d6b35;
+  --color-right-wash: rgb(61 107 53 / 0.12);
+  --color-wrong-wash: rgb(154 43 33 / 0.10);
+  --color-scrim: rgb(29 26 21 / 0.28);
+  /* Ayrım işaretleri (sayılır / sayılmaz / istisna): yalnız etiket kelimesinde, hafif zemin */
+  --color-except-wash: rgb(138 90 16 / 0.12);
+
+  /* Sıvı cam */
+  --glass-fill: rgb(247 243 236 / 0.62);
+  --glass-fill-strong: rgb(247 243 236 / 0.82);
+  --glass-rim: rgb(255 253 249 / 0.9);
+  --glass-edge: rgb(29 26 21 / 0.10);
+  --glass-shade: rgb(29 26 21 / 0.06);
+  --glass-shadow: 0 1px 2px rgb(29 26 21 / 0.05), 0 12px 32px rgb(29 26 21 / 0.08);
+  --glass-light: rgb(255 253 249 / 0.75);
+  --color-pencil-shadow: rgb(29 26 21 / 0.22);
+
+  --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+
+  --radius-control: 12px; --radius-card: 20px; --radius-panel: 28px; --radius-pill: 999px;
+  --tracking-display: -0.035em;
+}
+
+/* Tam siyah */
+:root[data-mode="dark"] {
+  color-scheme: dark;
+  --color-paper: #000000;
+  --color-paper-2: #0b0b0b;
+  --color-paper-3: #161616;
+  --color-ink: #f1ece2;
+  --color-ink-2: #aaa398;
+  --color-muted: #8a847a;
+  --color-rule: rgb(241 236 226 / 0.12);
+  --color-accent: #e5786c;
+  --color-accent-ink: #000000;
+  --color-focus: #e5786c;
+  --color-mark: rgb(229 120 108 / 0.22);
+  --color-signal: #e2b257;
+  --color-raised: #1c1c1e;
+  --color-raised-edge: rgb(255 255 255 / 0.14);
+  --color-right: #8fc283;
+  --color-right-wash: rgb(143 194 131 / 0.14);
+  --color-wrong-wash: rgb(229 120 108 / 0.14);
+  --color-scrim: rgb(0 0 0 / 0.6);
+  --color-except-wash: rgb(226 178 87 / 0.16);
+
+  --glass-fill: rgb(18 18 18 / 0.55);
+  --glass-fill-strong: rgb(18 18 18 / 0.78);
+  --glass-rim: rgb(255 255 255 / 0.16);
+  --glass-edge: rgb(255 255 255 / 0.08);
+  --glass-shade: rgb(0 0 0 / 0.5);
+  --glass-shadow: 0 0 0 1px rgb(255 255 255 / 0.04);
+  --glass-light: rgb(255 255 255 / 0.10);
+  --color-pencil-shadow: rgb(0 0 0 / 0.6);
+}
+
+/* ---------- Okuma modu (göz düğmesi, 2026-12-21, kullanıcı istedi) ----------
+   Kullanıcının dijital okuma araştırmasına göre: saf siyah/beyaz yok, uzun metinde 7:1–12:1 kontrast.
+   Açık: sıcak krem kâğıt #f4f1ea + antrasit #222. Koyu: #121212 zemin, #1e1e1e yüzey, yumuşak gri #d4d4d4.
+   Düğme kapalıyken yukarıdaki asıl temalar (kemik beyazı / tam siyah) aynen geçerli. */
+:root[data-okuma] {
+  --color-paper: #f4f1ea;
+  --color-paper-2: #f8f6f1;
+  --color-paper-3: #ebe6dc;
+  --color-ink: #222222;
+  --color-ink-2: #444444;
+  --color-muted: #5a5a5a;
+  --color-rule: #ddd8ce;
+  --color-raised: #faf8f4;
+  --color-raised-edge: rgb(34 34 34 / 0.13);
+  --glass-fill: rgb(244 241 234 / 0.66);
+  --glass-fill-strong: rgb(244 241 234 / 0.84);
+  --glass-edge: rgb(34 34 34 / 0.10);
+}
+:root[data-okuma][data-mode="dark"] {
+  --color-paper: #121212;
+  --color-paper-2: #1a1a1a;
+  --color-paper-3: #252525;
+  --color-ink: #d4d4d4;
+  --color-ink-2: #b4b4b4;
+  --color-muted: #9e9e9e;
+  --color-rule: #2e2e2e;
+  --color-raised: #1e1e1e;
+  --color-raised-edge: rgb(212 212 212 / 0.12);
+  --color-accent: #e0857a;
+  --color-focus: #e0857a;
+  --glass-fill: rgb(30 30 30 / 0.62);
+  --glass-fill-strong: rgb(30 30 30 / 0.82);
+  --glass-edge: rgb(212 212 212 / 0.08);
+}

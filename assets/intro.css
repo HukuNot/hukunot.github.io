@@ -1,0 +1,110 @@
+/* ===== Açılış animasyonu ===== */
+html.izu-intro-on,
+html.izu-intro-on body { overflow: hidden !important; overscroll-behavior: none; }
+
+/* JS yüklenene kadar sayfa görünmesin (flaş olmasın) */
+html.izu-intro-on::before {
+  content: ""; position: fixed; inset: 0; z-index: 9998;
+  background: var(--color-paper);
+}
+html.izu-hazir::before { display: none; }
+
+#izu-intro {
+  --blur: 28px;
+  position: fixed; inset: 0; z-index: 9999;
+  overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none;
+  backdrop-filter: blur(var(--blur)) saturate(160%);
+  -webkit-backdrop-filter: blur(var(--blur)) saturate(160%);
+}
+.izu-bg {
+  position: absolute; inset: 0;
+  background: var(--color-paper);
+}
+.izu-stage { position: absolute; inset: 0; display: grid; place-items: center; }
+.izu-svg {
+  width: min(88vw, 1200px); max-height: 56vh; overflow: visible;
+}
+.izu-zoom { transform-box: view-box; will-change: transform; }
+.izu-line path {
+  fill: none; stroke: var(--color-ink); stroke-width: 16;
+  stroke-linecap: round; stroke-linejoin: round;
+}
+.izu-fill path { fill: var(--color-ink); opacity: 0; }
+.izu-kalem {
+  position: absolute; left: 0; top: 0; width: auto;
+  pointer-events: none; will-change: transform;
+  filter: drop-shadow(-14px 22px 18px var(--color-pencil-shadow));
+}
+
+.izu-gec-tek {
+  position: absolute; z-index: 2; font: 500 15px/1 var(--font-body);
+  color: var(--color-ink); cursor: pointer;
+  padding: var(--space-sm) var(--space-lg); border-radius: var(--radius-pill); border: 0;
+  top: max(18px, env(safe-area-inset-top)); right: 20px;
+}
+#izu-intro[hidden] { display: none; }
+
+/* Üstte cam ders çubuğu: her ders tek dokunuşla kendi sayfasında açılır */
+.izu-dersler {
+  position: absolute; z-index: 3;
+  top: max(var(--space-md), env(safe-area-inset-top));
+  left: 50%; transform: translateX(-50%);
+  max-width: calc(100% - var(--space-lg));
+  display: flex; align-items: center; gap: var(--space-2xs);
+  padding: var(--space-2xs);
+  border-radius: var(--radius-pill);
+  overflow-x: auto; scrollbar-width: none;
+  overscroll-behavior-x: contain; touch-action: pan-x;
+}
+.izu-dersler::-webkit-scrollbar { display: none; }
+.izu-ders, .izu-dersler .izu-gec {
+  position: static; flex: none;
+  display: inline-flex; align-items: center; min-height: 40px;
+  padding: 0 var(--space-md);
+  border: 0; border-radius: var(--radius-pill);
+  background: transparent; color: var(--color-ink);
+  font: 500 15px/1 var(--font-body); letter-spacing: -0.01em;
+  text-decoration: none; white-space: nowrap; cursor: pointer;
+  transition: background-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out);
+}
+/* ders adı iki satır: daha kısa çubuk, daha az yana kaydırma */
+.izu-ders {
+  flex-direction: column; justify-content: center; align-items: center;
+  min-height: 48px; padding: var(--space-2xs) var(--space-md);
+  border-radius: 18px; line-height: 1.15; text-align: center;
+}
+.izu-ders:hover, .izu-ders:focus-visible { background: var(--color-rule); }
+.izu-ders:active { background: var(--color-rule); }
+.izu-dersler .izu-gec { color: var(--color-muted); margin-left: var(--space-2xs); box-shadow: inset 1px 0 0 var(--color-rule); border-radius: 0 var(--radius-pill) var(--radius-pill) 0; }
+.izu-dersler .izu-gec:hover { color: var(--color-ink); }
+@media (max-width: 44.9844em) {
+  .izu-dersler { left: var(--space-sm); right: var(--space-sm); transform: none; max-width: none; }
+  .izu-ders, .izu-dersler .izu-gec { padding-inline: var(--space-sm); font-size: 14px; }
+  .izu-dersler { border-radius: 24px; }
+}
+/* Kaydırma ipucu: sade bir cümle ve altında ince bir çizgi. Döngü yok,
+   bir kez sakin belirir, kaydırma başlayınca kaybolur. */
+.izu-ipucu-kap {
+  position: absolute; z-index: 2; left: 0; right: 0;
+  bottom: max(var(--space-xl), env(safe-area-inset-bottom));
+  display: flex; justify-content: center; pointer-events: none;
+  animation: izu-ipucu-gel 600ms var(--ease-out) 1200ms both;
+}
+.izu-ipucu {
+  pointer-events: auto;
+  display: flex; flex-direction: column; align-items: center; gap: var(--space-sm);
+  padding: var(--space-xs) var(--space-sm);
+  border: 0; border-radius: var(--radius-control); background: transparent;
+  font: 400 13px/1.2 var(--font-body); color: var(--color-muted);
+  cursor: pointer;
+  transition: color var(--dur-short) var(--ease-out);
+}
+.izu-ipucu:hover { color: var(--color-ink); }
+.izu-ipucu-cizgi { display: block; width: 1px; height: 32px; background: currentColor; opacity: 0.5; }
+@keyframes izu-ipucu-gel {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .izu-ipucu-kap { animation: none; }
+}

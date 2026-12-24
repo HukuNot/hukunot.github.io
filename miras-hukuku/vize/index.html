@@ -1,0 +1,5423 @@
+
+<!doctype html>
+<html lang="tr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Öğrenci ders notları (resmi değildir)">
+      
+      
+      
+      
+        <link rel="prev" href="../final/pratikler/">
+      
+      
+        <link rel="next" href="cikmislar/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Notlar - İZÜ Hukuk Sınav Notları</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/tokens.css?v=015e09ade0">
+    
+      <link rel="stylesheet" href="../../assets/glass.css?v=e1b873bdb0">
+    
+      <link rel="stylesheet" href="../../assets/intro.css?v=9597cba6d6">
+    
+      <link rel="stylesheet" href="../../assets/izu.css?v=167b9555c8">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="robots" content="noindex, nofollow">
+  <script>
+    /* Arama dizini (~420 KB) her sayfada arka planda inip işleniyordu (telefonu yoruyordu, 2026-12-19).
+       Material'in search_index.json isteği (XMLHttpRequest), kullanıcı aramayı açana (ya da / s f tuşuna basana) kadar bekletilir. */
+    (function () {
+      var X = XMLHttpRequest.prototype, acik = X.open, gonder = X.send, bekleyen = [], birak = false;
+      X.open = function (yontem, adres) { this.__izuAra = /search_index\.json(\?|$)/.test(String(adres)); return acik.apply(this, arguments); };
+      X.send = function () {
+        if (this.__izuAra && !birak) { bekleyen.push([this, arguments]); return; }
+        return gonder.apply(this, arguments);
+      };
+      function ac() { if (birak) return; birak = true; bekleyen.splice(0).forEach(function (b) { gonder.apply(b[0], b[1]); }); }
+      document.addEventListener("change", function (e) { if (e.target && e.target.id === "__search") ac(); }, true);
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) ac(); }, true);
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) ac(); }, true);
+      document.addEventListener("keydown", function (e) { if (/^[/sf]$/.test(e.key) && !/INPUT|TEXTAREA/.test((e.target || {}).tagName || "")) ac(); }, true);
+    })();
+  </script>
+  <script>
+    /* Tema: Material'in seçimini <html data-mode> olarak yansıt (renk değişkenleri buna bağlı) */
+    (function () {
+      var kok = document.documentElement;
+      function uygula(sema) { kok.dataset.mode = sema === "slate" ? "dark" : "light"; }
+      try {
+        var p = __md_get("__palette");
+        if (p && p.color && p.color.scheme) uygula(p.color.scheme);
+        else uygula(matchMedia("(prefers-color-scheme: dark)").matches ? "slate" : "default");
+      } catch (e) {}
+      new MutationObserver(function (_, gozcu) {
+        if (!document.body) return;
+        gozcu.disconnect();
+        var izle = function () { var s = document.body.getAttribute("data-md-color-scheme"); if (s) uygula(s); };
+        izle();
+        new MutationObserver(izle).observe(document.body, { attributes: true, attributeFilter: ["data-md-color-scheme"] });
+      }).observe(kok, { childList: true });
+    })();
+    /* Tarayıcının geri tuşu sayfayı önbellekten (bfcache) getirince eski tema görünmesin;
+       başka sekmede tema değişirse bu sekme de uysun. Seçim Material'in "__palette" kaydında. */
+    (function () {
+      function esitle() {
+        try {
+          var p = __md_get("__palette");
+          if (!p || !p.color || !document.body) return;
+          if (document.body.getAttribute("data-md-color-scheme") === p.color.scheme) return;
+          var girdi = document.querySelector('input[name="__palette"][data-md-color-scheme="' + p.color.scheme + '"]');
+          if (girdi) { girdi.checked = true; girdi.dispatchEvent(new Event("change", { bubbles: true })); }
+          else document.body.setAttribute("data-md-color-scheme", p.color.scheme);
+        } catch (e) {}
+      }
+      addEventListener("pageshow", esitle);
+      addEventListener("storage", function (e) { if (!e.key || /__palette$/.test(e.key)) esitle(); });
+      document.addEventListener("visibilitychange", function () { if (!document.hidden) esitle(); });
+    })();
+    /* Okuma ayarları: sayfa çizilmeden önce */
+    (function () {
+      var kok = document.documentElement;
+      try {
+        if (localStorage.getItem("izu-toc") === "kapali") kok.classList.add("izu-toc-kapali");
+      } catch (e) {}
+      /* Okuma modu (göz düğmesi): okuma paleti ve yazı düzeni */
+      function goz() {
+        try {
+          if (localStorage.getItem("izu-goz") === "1") kok.setAttribute("data-okuma", "");
+          else kok.removeAttribute("data-okuma");
+        } catch (e) {}
+      }
+      goz();
+      addEventListener("pageshow", goz);
+      addEventListener("storage", function (e) { if (!e.key || e.key === "izu-goz") goz(); });
+      try {
+        var a = JSON.parse(localStorage.getItem("izu-okuma") || "null");
+        if (a) {
+          if (a.boy) kok.style.setProperty("--izu-olcek", a.boy / 100);
+          if (a.satir) kok.style.setProperty("--izu-satir", a.satir);
+        }
+      } catch (e) {}
+    })();
+    /* Açılış animasyonu: oturumda bir kez (sekme kapanana dek). Sitede geri gelince tekrar oynamaz;
+       sayfa yenilenirse yeniden oynar. */
+    if (false) (function () {
+      var yenile = false, gorulmus = false;
+      try {
+        var n = performance.getEntriesByType("navigation")[0];
+        yenile = !!n && n.type === "reload";
+        gorulmus = sessionStorage.getItem("izu-intro") === "1";
+        sessionStorage.setItem("izu-intro", "1");
+      } catch (e) {}
+      if (yenile || !gorulmus) {
+        var kok = document.documentElement;
+        kok.classList.add("izu-intro-on");
+        /* Güvenlik: intro.js yüklenemez ya da hata verirse sayfa boş ekranda kalmasın */
+        setTimeout(function () {
+          if (kok.classList.contains("izu-hazir")) return;
+          kok.classList.remove("izu-intro-on");
+          var ov = document.getElementById("izu-intro");
+          if (ov) ov.hidden = true;
+        }, 4000);
+      }
+    })();
+  </script>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#miras-hukuku-vize-notu" class="md-skip">
+          Ana içeriğe geç
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Başlık">
+    <a href="../.." title="İZÜ Hukuk Sınav Notları" class="md-header__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            İZÜ Hukuk Sınav Notları
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Notlar
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Karanlık mod"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Karanlık mod" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Aydınlık mod"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Aydınlık mod" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Ara" placeholder="Ara" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Ara">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Temizle" aria-label="Temizle" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Arama başlatılıyor
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasyon" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="İZÜ Hukuk Sınav Notları" class="md-nav__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    İZÜ Hukuk Sınav Notları
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ana sayfa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Miras Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="İçindekiler">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      İçindekiler
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#yasal-mirascilar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Yasal mirasçılar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Yasal mirasçılar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#g495-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Kan hısımları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A. Kan hısımları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m495" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        495 Altsoy !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m496" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        496 Ana ve baba
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m497" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        497 Büyük ana ve büyük baba
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m498" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        498 Evlilik dışı hısımlar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m499" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        499 Sağ kalan eş !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m500" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        500 Evlâtlık !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m501" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        501 Devlet
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tasarruf-ehliyeti" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tasarruf ehliyeti
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tasarruf ehliyeti">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#g502-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Ehliyet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A. Ehliyet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m502" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        502 Vasiyette !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m503" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        503 Miras sözleşmesinde
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m504" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        504 İrade sakatlığı !
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tasarruf-ozgurlugu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tasarruf özgürlüğü
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tasarruf özgürlüğü">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#g505-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Tasarruf edilebilir kısım
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A. Tasarruf edilebilir kısım">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m505" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        505 Kapsamı
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m506" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        506 Saklı pay !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g507-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        III. Tasarruf edilebilir kısmın hesabı
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="III. Tasarruf edilebilir kısmın hesabı">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m507" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        507 Borçların indirilmesi !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m508" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        508 Sağlararası karşılıksız kazandırmalar !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m509" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        509 Sigorta alacakları
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g510-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Mirasçılıktan çıkarma
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="B. Mirasçılıktan çıkarma">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m510" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        510 Sebepleri
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m511" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        511 Hükümleri !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m512" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        512 İspat yükü
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m513" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        513 Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#olume-bagli-tasarruflarin-cesitleri" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ölüme bağlı tasarrufların çeşitleri
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ölüme bağlı tasarrufların çeşitleri">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m514" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        514 Genel olarak
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m515" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        515 Koşullar ve yüklemeler !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m516" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        516 Mirasçı atama !!!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g517-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Belirli mal bırakma
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="D. Belirli mal bırakma">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m517" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        517 Konusu !!!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m518" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        518 Teslim borcu !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m519" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        519 Tereke ile ilgisi
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m520" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        520 Yedek mirasçı atama !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g521-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F. Artmirasçı atama
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="F. Artmirasçı atama">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m521" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        521 Belirlenmesi !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m522" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        522 Artmirasçıya geçiş !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m523" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        523 Güvence !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g524-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IV. Hükümleri
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="IV. Hükümleri">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m524" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        524 Önmirasçı hakkında !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m525" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        525 Artmirasçı hakkında
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m526" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        526 Vakıf !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g527-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        H. Miras sözleşmeleri
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="H. Miras sözleşmeleri">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m527" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        527 Olumlu miras sözleşmesi !!!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g528-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Mirastan feragat sözleşmesi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="II. Mirastan feragat sözleşmesi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m528" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        528 Kapsamı !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#olume-bagli-tasarruflarin-sekilleri" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ölüme bağlı tasarrufların şekilleri
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ölüme bağlı tasarrufların şekilleri">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#g531-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I. Şekilleri
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="I. Şekilleri">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m531" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        531 Genel olarak !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g532-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Resmî vasiyetname
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Resmî vasiyetname">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m532" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        532 Düzenlenmesi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m533" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        533 Memurun işlevi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m534" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        534 Tanıkların katılması
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m535" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        535 Mirasbırakan tarafından okunmaksızın ve imzalanmaksızın düzenleme
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m536" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        536 Düzenlemeye katılma yasağı !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m537" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        537 Vasiyetnamenin saklanması
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m538" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        538 El yazılı vasiyetname !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g539-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Sözlü vasiyet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Sözlü vasiyet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m539" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        539 Son arzuları anlatma
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m540" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        540 Belgeleme
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m541" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        541 Hükümden düşme
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g542-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Vasiyetten dönme
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="II. Vasiyetten dönme">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m542" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        542 Yeni vasiyetname ile
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m543" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        543 Yok etme ile
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m544" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        544 Sonraki tasarruflar !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g545-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Miras sözleşmesi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="B. Miras sözleşmesi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m545" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        545 Şekli
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g546-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Ortadan kaldırılması
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="II. Ortadan kaldırılması">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#g546-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Sağlararasında
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Sağlararasında">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m546" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        546 Sözleşme veya vasiyetname ile !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m547" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        547 Sözleşmeden dönme yolu ile !!!
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m548" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        548 Mirasbırakandan önce ölme
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İş Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kıymetli Evrak Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İdare Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Milletlerarası Özel Hukuk
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../milletlerarasi-ozel-hukuk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../milletlerarasi-ozel-hukuk/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../milletlerarasi-ozel-hukuk/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../milletlerarasi-ozel-hukuk/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_3" id="__nav_6_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../milletlerarasi-ozel-hukuk/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../milletlerarasi-ozel-hukuk/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../milletlerarasi-ozel-hukuk/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Ceza Yargılaması Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_2" id="__nav_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_3" id="__nav_7_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İcra ve İflas Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_2" id="__nav_8_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_3" id="__nav_8_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="İçindekiler">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      İçindekiler
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#yasal-mirascilar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Yasal mirasçılar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Yasal mirasçılar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#g495-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Kan hısımları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A. Kan hısımları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m495" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        495 Altsoy !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m496" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        496 Ana ve baba
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m497" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        497 Büyük ana ve büyük baba
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m498" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        498 Evlilik dışı hısımlar
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m499" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        499 Sağ kalan eş !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m500" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        500 Evlâtlık !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m501" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        501 Devlet
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tasarruf-ehliyeti" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tasarruf ehliyeti
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tasarruf ehliyeti">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#g502-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Ehliyet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A. Ehliyet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m502" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        502 Vasiyette !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m503" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        503 Miras sözleşmesinde
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m504" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        504 İrade sakatlığı !
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tasarruf-ozgurlugu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tasarruf özgürlüğü
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tasarruf özgürlüğü">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#g505-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A. Tasarruf edilebilir kısım
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A. Tasarruf edilebilir kısım">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m505" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        505 Kapsamı
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m506" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        506 Saklı pay !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g507-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        III. Tasarruf edilebilir kısmın hesabı
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="III. Tasarruf edilebilir kısmın hesabı">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m507" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        507 Borçların indirilmesi !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m508" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        508 Sağlararası karşılıksız kazandırmalar !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m509" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        509 Sigorta alacakları
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g510-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Mirasçılıktan çıkarma
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="B. Mirasçılıktan çıkarma">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m510" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        510 Sebepleri
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m511" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        511 Hükümleri !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m512" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        512 İspat yükü
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m513" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        513 Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#olume-bagli-tasarruflarin-cesitleri" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ölüme bağlı tasarrufların çeşitleri
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ölüme bağlı tasarrufların çeşitleri">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m514" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        514 Genel olarak
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m515" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        515 Koşullar ve yüklemeler !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m516" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        516 Mirasçı atama !!!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g517-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D. Belirli mal bırakma
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="D. Belirli mal bırakma">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m517" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        517 Konusu !!!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m518" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        518 Teslim borcu !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m519" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        519 Tereke ile ilgisi
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m520" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        520 Yedek mirasçı atama !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g521-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        F. Artmirasçı atama
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="F. Artmirasçı atama">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m521" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        521 Belirlenmesi !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m522" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        522 Artmirasçıya geçiş !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m523" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        523 Güvence !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g524-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IV. Hükümleri
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="IV. Hükümleri">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m524" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        524 Önmirasçı hakkında !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m525" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        525 Artmirasçı hakkında
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m526" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        526 Vakıf !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g527-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        H. Miras sözleşmeleri
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="H. Miras sözleşmeleri">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m527" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        527 Olumlu miras sözleşmesi !!!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g528-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Mirastan feragat sözleşmesi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="II. Mirastan feragat sözleşmesi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m528" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        528 Kapsamı !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#olume-bagli-tasarruflarin-sekilleri" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ölüme bağlı tasarrufların şekilleri
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ölüme bağlı tasarrufların şekilleri">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#g531-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I. Şekilleri
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="I. Şekilleri">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m531" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        531 Genel olarak !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g532-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Resmî vasiyetname
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Resmî vasiyetname">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m532" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        532 Düzenlenmesi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m533" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        533 Memurun işlevi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m534" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        534 Tanıkların katılması
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m535" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        535 Mirasbırakan tarafından okunmaksızın ve imzalanmaksızın düzenleme
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m536" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        536 Düzenlemeye katılma yasağı !
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m537" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        537 Vasiyetnamenin saklanması
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m538" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        538 El yazılı vasiyetname !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g539-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Sözlü vasiyet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Sözlü vasiyet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m539" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        539 Son arzuları anlatma
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m540" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        540 Belgeleme
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m541" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        541 Hükümden düşme
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g542-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Vasiyetten dönme
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="II. Vasiyetten dönme">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m542" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        542 Yeni vasiyetname ile
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m543" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        543 Yok etme ile
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m544" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        544 Sonraki tasarruflar !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g545-0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B. Miras sözleşmesi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="B. Miras sözleşmesi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m545" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        545 Şekli
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#g546-1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Ortadan kaldırılması
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="II. Ortadan kaldırılması">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#g546-2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Sağlararasında
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Sağlararasında">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#m546" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        546 Sözleşme veya vasiyetname ile !!
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m547" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        547 Sözleşmeden dönme yolu ile !!!
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#m548" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        548 Mirasbırakandan önce ölme
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div class="izu-tepe"><a class="izu-geri lg-press" href="/miras-hukuku/"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M12 5 7 10l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dönem seçimi</span></a><a class="izu-pdf lg lg-press" href="/pdf/miras-hukuku-vize-notlar.pdf" target="_blank" rel="noopener" aria-label="Ders notunu PDF olarak indir"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 3.5v9M6 9l4 4 4-4M4.5 16.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>PDF</span></a></div>
+
+<h1 id="miras-hukuku-vize-notu">Miras Hukuku vize notu</h1>
+<div class="izu-ust">
+<nav class="izu-sekmeler lg" aria-label="Bölümler">
+<a class="lg-press" href="/miras-hukuku/vize/" aria-current="page">Notlar</a>
+<a class="lg-press" href="/miras-hukuku/vize/cikmislar/">Çıkmışlar <span class="izu-sayi">23</span></a>
+<a class="lg-press" href="/miras-hukuku/vize/pratikler/">Pratikler <span class="izu-sayi">7</span></a>
+</nav>
+<nav class="izu-donem" aria-label="Dönem">
+<a class="lg-press" href="/miras-hukuku/final/">Final</a>
+<a class="lg-press" href="/miras-hukuku/vize/" aria-current="page">Vize</a>
+</nav></div>
+
+<p>Vize kapsamı <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:495">TMK m. 495</a>–528 ve 531–548'dir. Madde metinleri kanunun güncel hâlinden, değiştirilmeden alınmıştır. Bu maddeler final sınavında da sorumluluk kapsamındadır; hocanın final döneminde işlediği maddelerin açıklamaları burada, ilgili maddenin altındadır.</p>
+<p class="izu-imler">Başlığın yanındaki işaret maddenin derste aldığı ağırlığı gösterir: <span class="izu-onem">!!!</span> hocanın üzerinde uzun durduğu, <span class="izu-onem">!!</span> derste ya da hocanın pratiğinde ayrıca işlenen, <span class="izu-onem">!</span> kısaca değinilen veya hocanın sorularında geçen maddeler.<span class="izu-yalniz-site"> İşaretli maddelerin altındaki <strong>Açıklama</strong> satırına dokununca hocanın anlatımı ve örnekleri açılır.</span></p>
+
+<p class="kanun-ust"><span>BİRİNCİ KISIM</span><span>MİRASÇILAR</span></p>
+
+<h2 class="kanun-bolum" id="yasal-mirascilar"><span class="kanun-no">BİRİNCİ BÖLÜM</span> YASAL MİRASÇILAR</h2>
+<h3 class="grup" id="g495-0">A. Kan hısımları</h3>
+<h4 class="madde-b" id="m495">I. Altsoy <span class="izu-onem" aria-label="önem: 1">!</span></h4>
+<p><span class="madde-no">Madde 495-</span> Mirasbırakanın birinci derece mirasçıları, onun altsoyudur.</p>
+<p>Çocuklar eşit olarak mirasçıdırlar.</p>
+<p>Mirasbırakandan önce ölmüş olan çocukların yerini, her derecede halefiyet yoluyla kendi altsoyları alır.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Yasal mirasçılık zümre sistemine dayanır. Birinci zümre altsoydur. Altsoy varsa ana-baba zümresi mirasçı olamaz. Çocuklar eşit pay alır. Mirasbırakandan önce ölen çocuğun payı ortadan kalkmaz; halefiyet yoluyla onun altsoyuna geçer.</p>
+<p><strong>Örnek (hocanın test sorusu):</strong> M öldüğünde geride eşi E, kızı K ve kendisinden önce ölen oğlunun çocukları B ile C kalmıştır. Eş, altsoyla birlikte mirasın 1/4'ünü alır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:499">m. 499</a>). Kalan 3/4 iki çocuk kökü arasında yarı yarıya bölünür: K 3/8 alır. Ölen oğlun 3/8'lik payı halefiyetle çocuklarına geçer, B ve C 3/16'şar alır. M'nin annesi altsoy bulunduğu için mirasçı olamaz.</p>
+</details>
+<h4 class="madde-b" id="m496">II. Ana ve baba</h4>
+<p><span class="madde-no">Madde 496-</span> Altsoyu bulunmayan mirasbırakanın mirasçıları, ana ve babasıdır. Bunlar eşit olarak mirasçıdırlar.</p>
+<p>Mirasbırakandan önce ölmüş olan ana ve babanın yerlerini, her derecede halefiyet yoluyla kendi altsoyları alır.</p>
+<p>Bir tarafta hiç mirasçı bulunmadığı takdirde, bütün miras diğer taraftaki mirasçılara kalır.</p>
+<h4 class="madde-b" id="m497">III. Büyük ana ve büyük baba</h4>
+<p><span class="madde-no">Madde 497-</span> Altsoyu, ana ve babası ve onların altsoyu bulunmayan mirasbırakanın mirasçıları, büyük ana ve büyük babalarıdır. Bunlar, eşit olarak mirasçıdırlar.</p>
+<p>Mirasbırakandan önce ölmüş olan büyük ana ve büyük babaların yerlerini, her derecede halefiyet yoluyla kendi altsoyları alır.</p>
+<p>Ana veya baba tarafından olan büyük ana ve büyük babalardan biri altsoyu bulunmaksızın mirasbırakandan önce ölmüşse, ona düşen pay aynı taraftaki mirasçılara kalır.</p>
+<p>Ana veya baba tarafından olan büyük ana ve büyük babaların ikisi de altsoyları bulunmaksızın mirasbırakandan önce ölmüşlerse, bütün miras diğer taraftaki mirasçılara kalır.</p>
+<p>Sağ kalan eş varsa, büyük ana ve büyük babalardan birinin mirasbırakandan önce ölmüş olması hâlinde, payı kendi çocuğuna; çocuğu yoksa o taraftaki büyük ana ve büyük babaya; bir taraftaki büyük ana ve büyük babanın her ikisinin de ölmüş olmaları hâlinde onların payları diğer tarafa geçer.</p>
+<h4 class="madde-b" id="m498">IV. Evlilik dışı hısımlar</h4>
+<p><span class="madde-no">Madde 498-</span> Evlilik dışında doğmuş ve soybağı, tanıma veya hâkim hükmüyle kurulmuş olanlar, baba yönünden evlilik içi hısımlar gibi mirasçı olurlar.</p>
+<h3 class="madde-b" id="m499">B. Sağ kalan eş <span class="izu-onem" aria-label="önem: 1">!</span></h3>
+<p><span class="madde-no">Madde 499-</span> Sağ kalan eş, birlikte bulunduğu zümreye göre mirasbırakana aşağıdaki oranlarda mirasçı olur:</p>
+<p>1. Mirasbırakanın altsoyu ile birlikte mirasçı olursa, mirasın dörtte biri,</p>
+<p>2. Mirasbırakanın ana ve baba zümresi ile birlikte mirasçı olursa, mirasın yarısı,</p>
+<p>3. Mirasbırakanın büyük ana ve büyük babaları ve onların çocukları ile birlikte mirasçı olursa, mirasın dörtte üçü, bunlar da yoksa mirasın tamamı eşe kalır.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Sağ kalan eşin payı sabit değildir, hangi zümreyle birlikte mirasçı olduğuna göre değişir: altsoyla 1/4, ana-baba zümresiyle 1/2, büyük ana-baba zümresiyle 3/4. Bunlar da yoksa mirasın tamamı eşe kalır. Ana-baba zümresine ana ve babanın altsoyu, yani mirasbırakanın kardeşleri de dahildir.</p>
+<p><strong>Örnek (hocanın test soruları):</strong> Geride eşi ve kız kardeşi kalan M'nin ana ve babası ölmüşse kardeş, ana-baba zümresinden mirasçı olur. Eş 1/2, kız kardeş 1/2 alır. Evlatlık altsoy gibi mirasçı olduğundan eş, evlatlıkla birlikte mirasçı olursa 1/2 değil 1/4 alır. Ahmet'in 320.000 TL'lik terekesinde eşi Gülfem 80.000 TL, oğlu Barış 240.000 TL alır; annesi ve kız kardeşi altsoy bulunduğu için mirasçı olamaz.</p>
+</details>
+<h3 class="madde-b" id="m500">C. Evlâtlık <span class="izu-onem" aria-label="önem: 1">!</span></h3>
+<p><span class="madde-no">Madde 500-</span> Evlâtlık ve altsoyu, evlât edinene kan hısımı gibi mirasçı olurlar. Evlâtlığın kendi ailesindeki mirasçılığı da devam eder.</p>
+<p>Evlât edinen ve hısımları, evlâtlığa mirasçı olmazlar.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Evlatlığın mirasçılığı tek yönlüdür. Evlatlık ve altsoyu, evlat edinene kan hısımı gibi, yani birinci zümreden mirasçı olur ve saklı pay sahibidir. Evlatlığın kendi ailesindeki mirasçılığı da devam eder. Buna karşılık evlat edinen ve onun hısımları evlatlığa mirasçı olamaz. Hocanın test sorusunda "Evlat edinen, evlatlığın yasal mirasçısıdır" ifadesi bu yüzden yanlıştır.</p>
+</details>
+<h3 class="madde-b" id="m501">D. Devlet</h3>
+<p><span class="madde-no">Madde 501-</span> Mirasçı bırakmaksızın ölen kimsenin mirası Devlete geçer.</p>
+<p class="kanun-ust"><span>İKİNCİ BÖLÜM</span><span>ÖLÜME BAĞLI TASARRUFLAR</span></p>
+
+<h2 class="kanun-bolum" id="tasarruf-ehliyeti"><span class="kanun-no">BİRİNCİ AYIRIM</span> TASARRUF EHLİYETİ</h2>
+<h3 class="grup" id="g502-0">A. Ehliyet</h3>
+<h4 class="madde-b" id="m502">I. Vasiyette <span class="izu-onem" aria-label="önem: 1">!</span></h4>
+<p><span class="madde-no">Madde 502-</span> Vasiyet yapabilmek için ayırt etme gücüne sahip ve onbeş yaşını doldurmuş olmak gerekir.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Vasiyet ehliyeti için iki koşul birlikte aranır: ayırt etme gücü ve on beş yaşın doldurulmuş olması. Ergin olmak şart değildir.</p>
+<p><strong>Örnek (hocanın pratiği):</strong> On yedi yaşındaki hukuk öğrencisi Mehmet'in el yazısıyla düzenlediği vasiyetname, ehliyet yönünden geçerlidir. Mehmet on beş yaşını doldurmuştur ve ayırt etme gücüne sahiptir.</p>
+</details>
+<h4 class="madde-b" id="m503">II. Miras sözleşmesinde</h4>
+<p><span class="madde-no">Madde 503-</span> Miras sözleşmesi yapabilmek için ayırt etme gücüne sahip ve ergin olmak, kısıtlı bulunmamak gerekir.</p>
+<h3 class="madde-b" id="m504">B. İrade sakatlığı <span class="izu-onem" aria-label="önem: 1">!</span></h3>
+<p><span class="madde-no">Madde 504-</span> Mirasbırakanın yanılma, aldatma, korkutma veya zorlama etkisi altında yaptığı ölüme bağlı tasarruf geçersizdir. Ancak, mirasbırakan yanıldığını veya aldatıldığını öğrendiği ya da korkutma veya zorlamanın etkisinden kurtulduğu günden başlayarak bir yıl içinde tasarruftan dönmediği takdirde tasarruf geçerli sayılır.</p>
+<p>Ölüme bağlı tasarrufta kişinin veya şeyin belirtilmesinde açık yanılma hâlinde mirasbırakanın gerçek arzusu kesin olarak tespit edilebilirse, tasarruf bu arzuya göre düzeltilir.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Yanılma, aldatma, korkutma veya zorlama altında yapılan ölüme bağlı tasarruf geçersizdir. Ancak mirasbırakan durumu öğrendiği günden başlayarak bir yıl içinde tasarruftan dönmezse tasarruf geçerli hâle gelir.</p>
+<p><strong>Örnek (hocanın tenkis pratiği):</strong> M, arkadaşı K'nın iflas ettiğini düşünerek dükkânını ona vasiyet etmiş, sonra K'nın durumunun iyi olduğunu öğrenmiştir. M bunu sağlığında öğrenir ve bir yıl içinde dönmezse tasarruf geçerli sayılır. Bu durumda mirasçılar da artık aynı saik hatasına dayanarak iptal isteyemez. M'nin ölümünden sonra öğrenilirse yol iptal davasıdır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:557">m. 557</a>).</p>
+</details>
+<h2 class="kanun-bolum" id="tasarruf-ozgurlugu"><span class="kanun-no">İKİNCİ AYIRIM</span> TASARRUF ÖZGÜRLÜĞÜ</h2>
+<h3 class="grup" id="g505-0">A. Tasarruf edilebilir kısım</h3>
+<h4 class="madde-b" id="m505">I. Kapsamı</h4>
+<p><span class="madde-no">Madde 505-</span> (Değişik birinci fıkra: 4/5/2007-5650/1 md.) Mirasçı olarak altsoyu, ana ve babası veya eşi bulunan miras bırakan, mirasının saklı paylar dışında kalan kısmında ölüme bağlı tasarrufta bulunabilir.</p>
+<p>Bu mirasçılardan hiç biri yoksa, mirasbırakan mirasının tamamında tasarruf edebilir.</p>
+<h4 class="madde-b" id="m506">II. Saklı pay <span class="izu-onem" aria-label="önem: 2">!!</span></h4>
+<p><span class="madde-no">Madde 506-</span> Saklı pay aşağıdaki oranlardan ibarettir:</p>
+<p>1. Altsoy için yasal miras payının yarısı,</p>
+<p>2. Ana ve babadan her biri için yasal miras payının dörtte biri,</p>
+<p>3. (Mülga: 4/5/2007-5650/2 md.)</p>
+<p>4. Sağ kalan eş için, altsoy veya ana ve baba zümresiyle birlikte mirasçı olması hâlinde yasal miras payının tamamı, diğer hâllerde yasal miras payının dörtte üçü.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Saklı pay, yasal mirasçının yasal payı üzerinden hesaplanır: altsoy için yarısı, ana ve babadan her biri için dörtte biri. Sağ kalan eşin saklı payı, altsoy veya ana-baba zümresiyle birlikteyse yasal payının tamamı, diğer hâllerde dörtte üçüdür. Kardeşlerin saklı payı 2007'de kaldırılmıştır (3. bent mülga). Bu nedenle hocanın test sorularında mirasbırakanın kardeşi ve eşinin annesi saklı paylı mirasçı sayılmaz.</p>
+<p><strong>Örnek (hocanın tenkise giriş anlatımı):</strong> M öldüğünde bankada 4 milyon TL vardır; mirasçıları iki çocuğu A ve B'dir. Her birinin yasal payı 2 milyon, saklı payı bunun yarısı olan 1 milyondur.</p>
+<p><strong>Örnek (hocanın pratiği):</strong> Eş ve iki çocuk varsa eşin yasal payı 1/4'tür ve saklı payı da 1/4'tür. Çocukların yasal payı 3/8'er, saklı payı 3/16'şardır. Saklı paylar toplamı 10/16'dır; tasarruf edilebilir kısım 3/8'dir.</p>
+</details>
+<h4 class="grup" id="g507-1">III. Tasarruf edilebilir kısmın hesabı</h4>
+<h5 class="madde-b" id="m507">1. Borçların indirilmesi <span class="izu-onem" aria-label="önem: 2">!!</span></h5>
+<p><span class="madde-no">Madde 507-</span> Tasarruf edilebilir kısım, terekenin mirasbırakanın ölümü günündeki durumuna göre hesaplanır.</p>
+<p>Hesap yapılırken, mirasbırakanın borçları, cenaze giderleri, terekenin mühürlenmesi ve yazımı giderleri, mirasbırakan ile birlikte yaşayan ve onun tarafından bakılan kimselerin üç aylık geçim giderleri terekeden indirilir.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Tasarruf edilebilir kısım, mirasbırakanın ölüm günündeki terekesi üzerinden hesaplanır. Önce borçlar ve sayılan giderler çıkarılır; sonra tenkise tabi sağlararası kazandırmalar (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:508">m. 508</a>) ve sigorta alacakları (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:509">m. 509</a>) eklenir. Bu işlemle bulunan değere uygulamada "fiktif (varsayımsal) tereke" denir.</p>
+<p><strong>Örnek (hocanın tenkis pratiği):</strong> Terekede bankada 170 milyon TL ve 60 milyon TL'lik bir dükkân vardır (aktif 230 milyon). 5 milyon TL kredi borcu ve 5 milyon TL cenaze gideri çıkarılır. Ölümden on ay önce bağışlanan 100 milyon TL'lik ev eklenir. Hesap şöyledir: 230 + 100 − 10 = 320 milyon TL. Saklı paylar ve tasarruf edilebilir kısım bu rakam üzerinden hesaplanır.</p>
+</details>
+<h5 class="madde-b" id="m508">2. Sağlararası karşılıksız kazandırmalar <span class="izu-onem" aria-label="önem: 1">!</span></h5>
+<p><span class="madde-no">Madde 508-</span> Mirasbırakanın sağlararası karşılıksız kazandırmaları, tenkise tâbi oldukları ölçüde, tasarruf edilebilir kısmın hesabında terekeye eklenir.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Sağlararası karşılıksız kazandırmalar hesaba ancak tenkise tabi oldukları ölçüde eklenir; hangilerinin tenkise tabi olduğunu <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:565">m. 565</a> sayar. Hocanın pratiğinde mirasbırakanın ölümünden on ay önce yardımcısı H'ye bağışladığı ev, âdet üzere verilen bir hediye olmadığı için <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:565">m. 565</a>'in 3. bendi gereği terekeye eklenmiştir.</p>
+</details>
+<h5 class="madde-b" id="m509">3. Sigorta alacakları</h5>
+<p><span class="madde-no">Madde 509-</span> Mirasbırakanın kendi ölümünde ödenmek üzere üçüncü kişi lehine hayat sigortası sözleşmesi yapması veya böyle bir kişiyi sonradan lehdar olarak tayin etmesi ya da sigortacıya karşı olan istem hakkını sağlararası veya ölüme bağlı tasarrufla karşılıksız olarak üçüncü kişiye devretmesi hâlinde, sigorta alacağının mirasbırakanın ölümü zamanındaki satın alma değeri terekeye eklenir.</p>
+<h3 class="grup" id="g510-0">B. Mirasçılıktan çıkarma</h3>
+<h4 class="madde-b" id="m510">I. Sebepleri</h4>
+<p><span class="madde-no">Madde 510-</span> Aşağıdaki durumlarda mirasbırakan, ölüme bağlı bir tasarrufla saklı paylı mirasçısını mirasçılıktan çıkarabilir:</p>
+<p>1. Mirasçı, mirasbırakana veya mirasbırakanın yakınlarından birine karşı ağır bir suç işlemişse,</p>
+<p>2. Mirasçı, mirasbırakana veya mirasbırakanın ailesi üyelerine karşı aile hukukundan doğan yükümlülüklerini önemli ölçüde yerine getirmemişse.</p>
+<h4 class="madde-b" id="m511">II. Hükümleri <span class="izu-onem" aria-label="önem: 1">!</span></h4>
+<p><span class="madde-no">Madde 511-</span> Mirasçılıktan çıkarılan kimse, mirastan pay alamayacağı gibi; tenkis davası da açamaz.</p>
+<p>Mirasbırakan başka türlü tasarrufta bulunmuş olmadıkça, mirasçılıktan çıkarılan kimsenin miras payı, o kimse mirasbırakandan önce ölmüş gibi, mirasçılıktan çıkarılanın varsa altsoyuna, yoksa mirasbırakanın yasal mirasçılarına kalır.</p>
+<p>Mirasçılıktan çıkarılan kimsenin altsoyu, o kimse mirasbırakandan önce ölmüş gibi saklı payını isteyebilir.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Mirasçılıktan çıkarılan kimse saklı payını da kaybeder; bu yüzden tenkis davası açamaz. Çıkarılanın altsoyu ise, o kimse mirasbırakandan önce ölmüş gibi saklı payını isteyebilir. Hocanın test sorularında iki kural da doğru ifade olarak geçmektedir.</p>
+</details>
+<h4 class="madde-b" id="m512">III. İspat yükü</h4>
+<p><span class="madde-no">Madde 512-</span> Mirasçılıktan çıkarma, mirasbırakan ancak buna ilişkin tasarrufunda çıkarma sebebini belirtmişse geçerlidir.</p>
+<p>Mirasçılıktan çıkarılan kimse itiraz ederse, belirtilen sebebin varlığını ispat, çıkarmadan yararlanan mirasçıya veya vasiyet alacaklısına düşer.</p>
+<p>Sebebin varlığı ispat edilememiş veya çıkarma sebebi tasarrufta belirtilmemişse tasarruf, mirasçının saklı payı dışında yerine getirilir; ancak, mirasbırakan bu tasarrufu çıkarma sebebi hakkında düştüğü açık bir yanılma yüzünden yapmışsa, çıkarma geçersiz olur.</p>
+<h4 class="madde-b" id="m513">IV. Borç ödemeden aciz sebebiyle mirasçılıktan çıkarma</h4>
+<p><span class="madde-no">Madde 513-</span> Mirasbırakan, hakkında borç ödemeden aciz belgesi bulunan altsoyunu, saklı payının yarısı için mirasçılıktan çıkarabilir. Ancak, bu yarıyı mirasçılıktan çıkarılanın doğmuş ve doğacak çocuklarına özgülemesi şarttır.</p>
+<p>Miras açıldığı zaman borç ödemeden aciz belgesinin hükmü kalmamışsa veya belgenin kapsadığı borç tutarı mirasçılıktan çıkarılanın miras payının yarısını aşmıyorsa, mirasçılıktan çıkarılanın istemi üzerine çıkarma iptal olunur.</p>
+<h2 class="kanun-bolum" id="olume-bagli-tasarruflarin-cesitleri"><span class="kanun-no">ÜÇÜNCÜ AYIRIM</span> ÖLÜME BAĞLI TASARRUFLARIN ÇEŞİTLERİ</h2>
+<h3 class="madde-b" id="m514">A. Genel olarak</h3>
+<p><span class="madde-no">Madde 514-</span> Mirasbırakan, tasarruf özgürlüğünün sınırları içinde, malvarlığının tamamında veya bir kısmında vasiyetname ya da miras sözleşmesiyle tasarrufta bulunabilir.</p>
+<p>Mirasbırakanın üzerinde tasarruf etmediği kısım yasal mirasçılarına kalır.</p>
+<h3 class="madde-b" id="m515">B. Koşullar ve yüklemeler <span class="izu-onem" aria-label="önem: 2">!!</span></h3>
+<p><span class="madde-no">Madde 515-</span> Mirasbırakan, ölüme bağlı tasarruflarını koşullara veya yüklemelere bağlayabilir. Tasarruf hüküm ve sonuçlarını doğurduğu andan itibaren, her ilgili koşul veya yüklemenin yerine getirilmesini isteyebilir.</p>
+<p>Hukuka veya ahlâka aykırı koşullar ve yüklemeler, ilişkin bulundukları tasarrufu geçersiz kılar.</p>
+<p>Anlamsız veya yalnız başkalarını rahatsız edici nitelikte olan koşullar ve yüklemeler yok sayılır.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Koşul, gerçekleşip gerçekleşmeyeceği belli olmayan gelecekteki bir olaydır. Tasarrufun hükmü bu olaya bağlanır. Geciktirici koşulda tasarruf koşul gerçekleşinceye kadar askıdadır. Bozucu koşulda tasarruf hüküm doğurur, koşul gerçekleşince hükümsüz kalır. Koşul tek başına bir tasarruf değildir. Yükleme ise lehine tasarruf yapılan kişiye bir şeyi yapma, yapmama veya katlanma yükümlülüğü yükler ve tek başına bir ölüme bağlı tasarruf olabilir. Yüklemeden yararlanan kişi alacak hakkı kazanmaz; ilgililer yalnız yüklemenin yerine getirilmesini isteyebilir (1. fıkra), tazminat isteyemez.</p>
+<p>Hukuka veya ahlâka aykırı koşul ve yüklemeler tasarrufu sakatlar. Hocanın notuna göre 2. fıkradaki "geçersiz kılar" ifadesi "iptal edilebilir" diye anlaşılmalıdır: iptal davası açılmazsa tasarruf ayakta kalır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:557">m. 557</a>, 3. bent). Anlamsız veya yalnız başkalarını rahatsız edici koşul ve yüklemeler ise tasarrufu etkilemez, sadece yok sayılır. Hocanın test sorusunda bu tür koşulların "tasarrufu geçersiz kılacağını" söyleyen şık bu yüzden yanlıştır.</p>
+</details>
+<h3 class="madde-b" id="m516">C. Mirasçı atama <span class="izu-onem" aria-label="önem: 3">!!!</span></h3>
+<p><span class="madde-no">Madde 516-</span> Mirasbırakan, mirasının tamamı veya belli bir oranı için bir veya birden çok kişiyi mirasçı atayabilir.</p>
+<p>Bir kişinin, mirasın tamamını veya belli bir oranını almasını içeren her tasarruf, mirasçı atanması sayılır.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Mirasçı atama, mirasbırakanın mirasının <strong>tamamı veya belli bir oranı</strong> için bir ya da birden çok kişiyi mirasçı yapmasıdır. Belirleyici ölçü, kazandırmanın terekenin oranı üzerinden mi, belirli bir mal üzerinden mi yapıldığıdır. Hoca bu ayrımın (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:516">m. 516</a> ve <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:517">m. 517</a>) üzerinde derste çok uzun durdu: hangi maddenin uygulanacağı açılacak davayı da belirler.</p>
+<p>Atanmış mirasçı, yasal mirasçı gibi külli haleftir. Mirasın açılmasıyla tereke mallarının mülkiyetini kendiliğinden kazanır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:599">m. 599</a>). Taşınmazlarda da tescil beklenmez; mülkiyet tescilden önce kazanılmıştır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:705" data-f="2">TMK m. 705/2</a>). Buna karşılık mirasbırakanın borçlarından da sorumludur.</p>
+<p><strong>Örnek:</strong> "Mirasımın yarısı arkadaşıma kalsın" diyen kişi arkadaşını mirasçı atamıştır. Pratikte "mirasımın %3'ü Betül'e kalsın" ifadesi de mirasçı atamadır. Tapuda kendi adına tescil yapılmazsa Betül malik olarak yolsuz tescilin düzeltilmesi davası açar (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:1025">TMK m. 1025</a>).</p>
+<p><strong>Dikkat:</strong> Mirasbırakanın tek malvarlığı bir tablodan ibaretse ve "tablom Ayşe'ye kalsın" demişse, tek miras kalemi bu olduğundan bu da mirasçı atama sayılır.</p>
+</details>
+<h3 class="grup" id="g517-0">D. Belirli mal bırakma</h3>
+<h4 class="madde-b" id="m517">I. Konusu <span class="izu-onem" aria-label="önem: 3">!!!</span></h4>
+<p><span class="madde-no">Madde 517-</span> Mirasbırakan, bir kimseye onu mirasçı atamaksızın belirli bir mal bırakma yoluyla kazandırmada bulunabilir.</p>
+<p>Belirli mal bırakma, ölüme bağlı tasarrufla bir kimseye terekedeki bir malın mülkiyetinin veya terekenin tamamı ya da bir kısmı üzerinde intifa hakkının kazandırılmasına yönelik olabileceği gibi; bir kimse lehine tereke değeri üzerinden bir edimin yerine getirilmesinin, bir iradın bağlanmasının veya bir kimsenin bir borçtan kurtarılmasının, mirasçılar veya belirli mal bırakılanlara yükletilmesi suretiyle de olabilir.</p>
+<p>Bırakılan belirli mal terekede bulunmadığı takdirde, tasarruftan aksi anlaşılmadıkça, ölüme bağlı tasarrufu yerine getirmekle yükümlü olanlar borçtan kurtulurlar.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Belirli mal bırakmada (vasiyet), kazandırılan kişi mirasçı <strong>atanmaksızın</strong> belirli bir maldan yararlandırılır; kanun bu ifadeyi bilerek kullanmıştır. Lehine belirli mal bırakılan kişiye vasiyet alacaklısı denir. Vasiyet alacaklısı mirasçı değildir, tereke borçlarından sorumlu değildir. Ölümle malın mülkiyetini kazanmaz, yalnız mirasçılara veya vasiyeti yerine getirme görevlisine karşı <strong>alacak hakkı</strong> kazanır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:600">m. 600</a>). Alacak hakkı nispî bir haktır, mülkiyet ise mutlak bir haktır.</p>
+<p>Belirli mal bırakmanın konusu yalnız bir malın mülkiyeti değildir. Terekenin tamamı veya bir kısmı üzerinde intifa hakkı, bir irat bağlanması ya da bir borçtan kurtarma da vasiyet konusu olabilir (2. fıkra). Hoca bunun sınavlarda güzel bir soru olabileceğini belirtti.</p>
+<p><strong>Örnek (hocanın pratiği):</strong> Mirasbırakan "Milas'taki evim kuzenim Kenan'a kalsın" demiştir. Bu bir belirli mal bırakmadır. Kenan malik olmadığı için evdeki kiracıya karşı ihtiyaç sebebiyle tahliye davası açarsa ya da evi işgal edene karşı malik sıfatıyla dava açarsa davası reddedilir. Doğru yol şudur: Kenan önce mirasçılardan tescile yanaşmalarını ister. Kaçınırlarsa tescile zorlama davası açar (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:716">TMK m. 716</a>). Karar kesinleşince mülkiyeti mahkeme kararıyla, tescilden önce kazanır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:705" data-f="2">TMK m. 705/2</a>). Vasiyetnameyle tapuya gidip "beni malik yapın" demek sonuç vermez. Hoca, yanlış dava açan tarafın haklıyken haksız duruma düştüğünü ve yıllar kaybettiğini anlattı.</p>
+<p><strong>3. fıkra:</strong> Bırakılan mal mirasbırakanın ölümünde terekede yoksa, tasarruftan aksi anlaşılmadıkça yükümlüler borçtan kurtulur. Mirasbırakan vasiyet ettiği saati sağlığında satabilir. Hocanın benzetmesiyle bu, kâğıda kurşun kalemle yazılanı silgiyle silmek gibidir. Hocanın pratiğinde de Meltem, Gül'e bıraktığı yazlığı ipotek ettirip banka tarafından sattırmış ya da Ahmet'e satmıştır. Yazlık terekede bulunmadığından mirasçılar Gül'e devir borcundan kurtulur (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:527" data-f="2">m. 527/2</a> ile birlikte).</p>
+</details>
+<h4 class="madde-b" id="m518">II. Teslim borcu <span class="izu-onem" aria-label="önem: 1">!</span></h4>
+<p><span class="madde-no">Madde 518-</span> Bırakılan belirli mal, mirasın açılması anındaki durumuyla teslim olunur; yarar ve hasar, mirasın açılması anında kendisine belirli mal bırakılana geçer.</p>
+<p>Tasarrufu yerine getirme ile yükümlü olan kimse, mirasın açılmasından sonra bırakılan belirli mala yaptığı harcamalar ve mala verdiği zararlardan dolayı, vekâletsiz iş görenin haklarına sahip ve borçlarıyla yükümlü olur.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Bırakılan mal, mirasın açıldığı andaki durumuyla teslim edilir; yarar ve hasar da o anda vasiyet alacaklısına geçer. Bırakılan kol saati terekede kırık ya da çizik çıkarsa vasiyet alacaklısı onu bu hâliyle alır.</p>
+<p>Mirasın açılmasından sonra yükümlünün mala yaptığı harcamalar ve verdiği zararlar vekâletsiz iş görme hükümlerine tabidir. Hoca burada önce borcun kaynağının belirlenmesi gerektiğini vurguladı: bu, sözleşme ve haksız fiil dışındaki dördüncü borç kaynağıdır.</p>
+</details>
+<h4 class="madde-b" id="m519">III. Tereke ile ilgisi</h4>
+<p><span class="madde-no">Madde 519-</span> Tereke mevcudunu veya tasarrufu yerine getirme yükümlüsüne yapılan kazandırmayı ya da saklı payı zedeleyen tasarrufların orantılı olarak tenkisi istenebilir.</p>
+<p>Tasarrufu yerine getirme yükümlüsü, mirasçılığı veya kendisine bırakılan kazandırmayı reddetmiş ya da mirasbırakandan önce ölmüş veya mirastan yoksun kalmış olsa bile tasarruf yürürlükte kalır; yerine getirme borcu, bu durumlardan yararlananlara geçer.</p>
+<p>Yasal veya atanmış mirasçı, mirası reddetmiş olsa bile lehine yapılmış bir tasarrufun yerine getirilmesini isteyebilir.</p>
+<h3 class="madde-b" id="m520">E. Yedek mirasçı atama <span class="izu-onem" aria-label="önem: 1">!</span></h3>
+<p><span class="madde-no">Madde 520-</span> Mirasbırakan, atadığı mirasçının kendisinden önce ölmesi veya mirası reddetmesi hâlinde onun yerine geçmek üzere bir veya birden çok kişiyi yedek mirasçı olarak atayabilir.</p>
+<p>Bu kural belirli mal bırakmada da uygulanır.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Yedek mirasçı, atanan mirasçı mirasbırakandan önce ölür veya mirası reddederse onun yerine geçecek kişidir. Kimin önce öleceği belli olmadığı için kurulur. Aynı kural belirli mal bırakmada da uygulanır.</p>
+<p><strong>Örnek:</strong> "Etiler'deki evim arkadaşım A'ya kalsın; A benden önce ölürse onun yerine B geçsin."</p>
+</details>
+<h3 class="grup" id="g521-0">F. Artmirasçı atama</h3>
+<h4 class="madde-b" id="m521">I. Belirlenmesi <span class="izu-onem" aria-label="önem: 2">!!</span></h4>
+<p><span class="madde-no">Madde 521-</span> Mirasbırakan, ölüme bağlı tasarrufuyla önmirasçı atadığı kişiyi mirası artmirasçıya devretmekle yükümlü kılabilir.</p>
+<p>Aynı yükümlülük artmirasçıya yüklenemez.</p>
+<p>Bu kurallar belirli mal bırakmada da uygulanır.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Art mirasçı atamada miras önce ön mirasçıya, belirli bir zamanda da art mirasçıya geçer. Ön mirasçı, mirası art mirasçıya devretme yükümlülüğü altındadır. Aynı yükümlülük art mirasçıya yüklenemez: zincir ikinci halkada biter. Hoca uygulamada az görüldüğünü, önemli malvarlıklarında kullanıldığını söyledi.</p>
+<p><strong>Örnek:</strong> Arkadaş A ön mirasçı, komşunun çocuğu K art mirasçı olarak atanır: "Miras önce A'ya kalsın; K üniversiteyi bitirdiğinde ona geçsin." Hocanın test sorusunda Kezban kolyesini Şefika'ya, Şefika'nın ölümünden sonra da Şermin'e bırakmıştır. Şermin art mirasçıdır.</p>
+</details>
+<h4 class="madde-b" id="m522">II. Artmirasçıya geçiş <span class="izu-onem" aria-label="önem: 1">!</span></h4>
+<p><span class="madde-no">Madde 522-</span> Tasarrufta geçiş anı belirtilmemişse miras, önmirasçının ölümüyle artmirasçıya geçer.</p>
+<p>Tasarrufta geçiş anı gösterilmiş olup önmirasçının ölümünde bu an henüz gelmemişse miras, güvence göstermeleri koşuluyla önmirasçının mirasçılarına teslim edilir.</p>
+<p>Mirasın artmirasçıya geçmesine herhangi bir sebeple olanak kalmadığı anda miras, önmirasçıya; önmirasçı ölmüşse onun mirasçılarına kesin olarak kalır.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Geçiş anı belirtilmemişse miras, ön mirasçının ölümüyle art mirasçıya geçer. Geçiş anı gelmeden ön mirasçı ölürse miras, güvence göstermeleri koşuluyla onun mirasçılarına yalnızca teslim edilir; hoca "mülkiyet geçmiyor, teslim edilir sadece" diye vurguladı. Art mirasçı geçiş anından önce ölürse, tasarrufta aksi öngörülmedikçe miras kesin olarak ön mirasçıya kalır.</p>
+</details>
+<h4 class="madde-b" id="m523">III. Güvence <span class="izu-onem" aria-label="önem: 1">!</span></h4>
+<p><span class="madde-no">Madde 523-</span> Önmirasçıya geçen mirasın sulh mahkemesince defteri tutulur.</p>
+<p>Mirasbırakan açıkça bağışık tutmadıkça, mirasın önmirasçıya teslimi onun güvence göstermesine bağlıdır. Taşınmazlarda bu güvence, yeterli görüldüğü takdirde mirası geçirme yükümlülüğünün tapu kütüğüne şerh verilmesiyle de sağlanabilir.</p>
+<p>Önmirasçı güvence göstermez veya artmirasçının beklenen haklarını tehlikeye düşürürse, mirasın resmen yönetimine karar verilir.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Ön mirasçının güvence göstermesi kuraldır. Hoca güvence denince ilk akla gelenin banka teminat mektubu olduğunu, rehin ve ipoteğin de kullanılabileceğini söyledi. Ön mirasçı güvence göstermez ya da art mirasçının beklenen haklarını tehlikeye düşürürse, örneğin eve zarar verirse, mirasın resmen yönetimine karar verilir.</p>
+</details>
+<h4 class="grup" id="g524-1">IV. Hükümleri</h4>
+<h5 class="madde-b" id="m524">1. Önmirasçı hakkında <span class="izu-onem" aria-label="önem: 1">!</span></h5>
+<p><span class="madde-no">Madde 524-</span> Önmirasçı, mirası atanmış mirasçılar gibi kazanır.</p>
+<p>Önmirasçı, mirasa artmirasçıya geçirme yükümlülüğü ile sahip olur.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Ön mirasçı mirası atanmış mirasçılar gibi kazanır, ancak art mirasçıya geçirme yükümlülüğüyle.</p>
+</details>
+<h5 class="madde-b" id="m525">2. Artmirasçı hakkında</h5>
+<p><span class="madde-no">Madde 525-</span> Artmirasçı, mirası belirlenmiş olan geçiş anında sağ ise kazanır.</p>
+<p>Artmirasçı geçiş anından önce ölmüşse, tasarrufta aksi öngörülmüş olmadıkça, miras önmirasçıya kalır.</p>
+<p>Önmirasçı mirasbırakanın ölümünde sağ değilse veya mirastan yoksun kalmışsa ya da mirası reddederse, miras artmirasçıya geçer.</p>
+<h3 class="madde-b" id="m526">G. Vakıf <span class="izu-onem" aria-label="önem: 1">!</span></h3>
+<p><span class="madde-no">Madde 526-</span> Mirasbırakan, terekesinin tasarruf edilebilir kısmının tamamını veya bir bölümünü özgülemek suretiyle vakıf kurabilir.</p>
+<p>Vakıf, ancak kanun hükümlerine uyulmak koşuluyla tüzel kişilik kazanır.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Vakıf hem sağlararası işlemle hem ölüme bağlı tasarrufla kurulabilir. Hoca bunun testlerde kafa karıştırıcı bir soru olabileceğini belirtti. Vakıf, ancak kanun hükümlerine uyulursa tüzel kişilik kazanır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:102">TMK m. 102</a>). Medeni Kanun'daki tüzel kişiler yalnız dernek ve vakıftır; şirketler TTK'da düzenlenir.</p>
+<p><strong>Örnek:</strong> "Ben öldükten sonra malvarlığımın yarısıyla zihinsel engelli çocukların eğitimi için bir vakıf kurulsun."</p>
+</details>
+<h3 class="grup" id="g527-0">H. Miras sözleşmeleri</h3>
+<h4 class="madde-b" id="m527">I. Olumlu miras sözleşmesi <span class="izu-onem" aria-label="önem: 3">!!!</span></h4>
+<p><span class="madde-no">Madde 527-</span> Mirasbırakan, miras sözleşmesiyle mirasını veya belirli malını sözleşme yaptığı kimseye ya da üçüncü bir kişiye bırakma yükümlülüğü altına girebilir.</p>
+<p>Mirasbırakan, malvarlığında eskisi gibi serbestçe tasarruf edebilir; ancak, miras sözleşmesindeki yükümlülüğü ile bağdaşmayan ölüme bağlı tasarruflarına veya bağışlamalarına itiraz edilebilir.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Olumlu miras sözleşmesiyle mirasbırakan, mirasını veya belirli bir malını karşı tarafa ya da üçüncü kişiye bırakmayı üstlenir. Sözleşme mirasbırakanın sağlığındaki tasarruf özgürlüğünü kaldırmaz: malvarlığında eskisi gibi serbestçe tasarruf edebilir (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:683">TMK m. 683</a>). Ancak sözleşmeyle bağdaşmayan <strong>ölüme bağlı tasarruflarına ve bağışlamalarına</strong> itiraz edilebilir. Hoca bunu şöyle özetledi: miras sözleşmesi yapmış olmak, o kişi öldüğünde mutlaka o mala kavuşulacağı anlamına gelmez.</p>
+<p><strong>Örnek (hocanın Meltem–Gül pratiği):</strong> Meltem, yazlığını ölünce Gül'e bırakmayı miras sözleşmesiyle üstlenmiştir.</p>
+<ul>
+<li>Meltem yazlığı sonradan el yazılı vasiyetnameyle oğluna bırakırsa bu, sözleşmeyle bağdaşmayan bir ölüme bağlı tasarruftur; Gül itiraz edebilir.</li>
+<li>Yazlığı oğluna bağışlarsa bağdaşmayan bir bağışlama söz konusudur ve Gül yine itiraz edebilir. Hoca, bağışlamanın ölüme bağlı tasarruf değil sağlararası işlem olduğunu, ikisinin karıştırılmaması gerektiğini özellikle uyardı.</li>
+<li>Yazlığı oğluna satmış gibi gösterip gerçekte bağışlarsa nispî muvazaa vardır; buna uygulamada muris muvazaası denir. Gizlenen bağışlama tapuda resmî şekilde yapılmadığından tescil yolsuzdur. Gül önce taşınmazın terekeye dönmesi için yolsuz tescilin düzeltilmesini ister (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:1025">TMK m. 1025</a>), ardından alacak hakkına dayanarak kendi adına tescil davası açar (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:716">TMK m. 716</a>).</li>
+<li>Meltem yazlığı ipotek ettirir ve banka satarsa ya da yazlığı Ahmet'e gerçekten satarsa, 2. fıkra gereği bu tasarruflara itiraz edilemez. Yazlık terekede bulunmadığından mirasçılar devir borcundan kurtulur (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:517" data-f="3">m. 517/3</a>).</li>
+</ul>
+</details>
+<h4 class="grup" id="g528-1">II. Mirastan feragat sözleşmesi</h4>
+<h5 class="madde-b" id="m528">1. Kapsamı <span class="izu-onem" aria-label="önem: 2">!!</span></h5>
+<p><span class="madde-no">Madde 528-</span> Mirasbırakan, bir mirasçısı ile karşılıksız veya bir karşılık sağlanarak mirastan feragat sözleşmesi yapabilir.</p>
+<p>Feragat eden, mirasçılık sıfatını kaybeder.</p>
+<p>Bir karşılık sağlanarak mirastan feragat, sözleşmede aksi öngörülmedikçe feragat edenin altsoyu için de sonuç doğurur.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Mirastan feragat sözleşmesi karşılıksız ya da bir karşılık (ivaz) sağlanarak yapılabilir; hoca bu iki ihtimale "dikkat, dikkat, dikkat" diyerek dikkat çekti. Feragat eden mirasçılık sıfatını, dolayısıyla saklı payını da kaybeder. Feragat bir sözleşmedir: kimse dava yoluyla feragate zorlanamaz ve noterde gerekçe göstermek gerekmez. Hocanın test sorusuna göre ölüme bağlı tasarruflar içinde yalnız miras sözleşmesiyle yapılabilen işlem mirastan feragattir.</p>
+<p>Karşılık sağlanarak yapılan feragat, sözleşmede aksi öngörülmedikçe feragat edenin altsoyu için de sonuç doğurur. Hocanın uygulama tavsiyesi şudur: sözleşmeye, ivazlı ya da ivazsız olsun, feragat edenin ve altsoyunun mirasbırakanın mirasından hiçbir zaman pay alamayacağını açıkça yazın ki ileride uyuşmazlık çıkmasın.</p>
+<p><strong>Örnek:</strong> Yaşlı bir kişi genç biriyle evlenir; ilk evliliğinden olan çocukları endişelenir. Bodrum'daki yazlık karşılık olarak verilerek eşle mirastan feragat sözleşmesi yapılır. Baba ile çocukları arasında da feragat sözleşmesi yapılabilir.</p>
+</details>
+<h2 class="kanun-bolum" id="olume-bagli-tasarruflarin-sekilleri"><span class="kanun-no">DÖRDÜNCÜ AYIRIM</span> ÖLÜME BAĞLI TASARRUFLARIN ŞEKİLLERİ</h2>
+<h3 class="grup" id="g531-0">I. Şekilleri</h3>
+<h4 class="madde-b" id="m531">1. Genel olarak <span class="izu-onem" aria-label="önem: 1">!</span></h4>
+<p><span class="madde-no">Madde 531-</span> Vasiyet, resmî şekilde veya mirasbırakanın el yazısı ile ya da sözlü olarak yapılabilir.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Ölüme bağlı tasarrufların şekilleri vasiyetname (resmî, el yazılı, sözlü) ve miras sözleşmesidir. Mirasçı atama ise bir şekil değil, tasarrufun içeriğidir; bu yüzden hocanın test sorusunda "şekli anlamda ölüme bağlı tasarruf değildir" sorusunun cevabı mirasçı atamadır.</p>
+</details>
+<h4 class="grup" id="g532-1">2. Resmî vasiyetname</h4>
+<h5 class="madde-b" id="m532">a. Düzenlenmesi</h5>
+<p><span class="madde-no">Madde 532-</span> Resmî vasiyetname, iki tanığın katılmasıyla resmî memur tarafından düzenlenir.</p>
+<p>Resmî memur, sulh hâkimi, noter veya kanunla kendisine bu yetki verilmiş diğer bir görevli olabilir.</p>
+<h5 class="madde-b" id="m533">b. Memurun işlevi</h5>
+<p><span class="madde-no">Madde 533-</span> Mirasbırakan, arzularını resmî memura bildirir. Bunun üzerine memur, vasiyetnameyi yazar veya yazdırır ve okuması için mirasbırakana verir.</p>
+<p>Vasiyetname, mirasbırakan tarafından okunup imzalanır.</p>
+<p>Memur, vasiyetnameyi tarih koyarak imzalar.</p>
+<h5 class="madde-b" id="m534">c. Tanıkların katılması</h5>
+<p><span class="madde-no">Madde 534-</span> Vasiyetnameye tarih ve imza konulduktan hemen sonra mirasbırakan, vasiyetnameyi okuduğunu, bunun son arzularını içerdiğini memurun huzurunda iki tanığa beyan eder.</p>
+<p>Tanıklar, bu beyanın kendi önlerinde yapıldığını ve mirasbırakanı tasarrufa ehil gördüklerini vasiyetnameye yazarak veya yazdırarak altını imzalarlar.</p>
+<p>Vasiyetname içeriğinin tanıklara bildirilmesi zorunlu değildir.</p>
+<h5 class="madde-b" id="m535">d. Mirasbırakan tarafından okunmaksızın ve imzalanmaksızın düzenleme</h5>
+<p><span class="madde-no">Madde 535-</span> Mirasbırakan vasiyetnameyi bizzat okuyamaz veya imzalayamazsa, memur vasiyetnameyi iki tanığın önünde ona okur ve bunun üzerine mirasbırakan vasiyetnamenin son arzularını içerdiğini beyan eder.</p>
+<p>Bu durumda tanıklar, hem mirasbırakanın beyanının kendi önlerinde yapıldığını ve onu tasarrufa ehil gördüklerini; hem vasiyetnamenin kendi önlerinde memur tarafından mirasbırakana okunduğunu ve onun vasiyetnamenin son arzularını içerdiğini beyan ettiğini vasiyetnameye yazarak veya yazdırarak altını imzalarlar.</p>
+<h5 class="madde-b" id="m536">e. Düzenlemeye katılma yasağı <span class="izu-onem" aria-label="önem: 1">!</span></h5>
+<p><span class="madde-no">Madde 536-</span> Fiil ehliyeti bulunmayanlar, bir ceza mahkemesi kararıyla kamu hizmetinden yasaklılar, okur yazar olmayanlar, mirasbırakanın eşi, üstsoy ve altsoy kan hısımları, kardeşleri ve bu kişilerin eşleri, resmî vasiyetnamenin düzenlenmesine memur veya tanık olarak katılamazlar.</p>
+<p>Resmî vasiyetnamenin düzenlenmesine katılan memura ve tanıklara, bunların üstsoy ve altsoy kan hısımlarına, kardeşlerine ve bu kişilerin eşlerine o vasiyetname ile kazandırmada bulunulamaz.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Mirasbırakanın eşi, üstsoyu ve altsoyu, kardeşleri ve bu kişilerin eşleri resmî vasiyetnamede memur veya tanık olamaz. Hocanın test sorusunda mirasbırakanın nişanlısı bu listede olmadığı için tanık olabilir; kardeşin eşi ise olamaz.</p>
+</details>
+<h5 class="madde-b" id="m537">f. Vasiyetnamenin saklanması</h5>
+<p><span class="madde-no">Madde 537-</span> Resmî vasiyetnameyi düzenleyen memur, vasiyetnamenin aslını saklamakla yükümlüdür.</p>
+<h4 class="madde-b" id="m538">3. El yazılı vasiyetname <span class="izu-onem" aria-label="önem: 2">!!</span></h4>
+<p><span class="madde-no">Madde 538-</span> El yazılı vasiyetnamenin yapıldığı yıl, ay ve gün gösterilerek başından sonuna kadar mirasbırakanın el yazısıyla yazılmış ve imzalanmış olması zorunludur.</p>
+<p>El yazılı vasiyetname, saklanmak üzere açık veya kapalı olarak notere, sulh hâkimine veya yetkili memura bırakılabilir.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>El yazılı vasiyetnamenin geçerlilik şartları sınırlı sayıdadır: yılın, ayın ve günün gösterilmesi, metnin baştan sona mirasbırakanın el yazısıyla yazılması ve imzalanması. Düzenleme yeri, tanık veya onay şart değildir. Hocanın test sorusunda zorunlu unsur olarak doğru şık mirasbırakanın imzasıdır.</p>
+<p><strong>Örnek (hocanın pratiği):</strong> Hukuk öğrencisi Mehmet, not defterine kurşun kalemle "17. yaş günümde düzenlediğim bu belge ile..." diye başlayan ve kitaplarını Bilal'e, diğer malvarlığını Celal'e bırakan bir metin yazıp imzalamıştır. Hocanın çözümünde belge, kanunun aradığı şekle uygun bir el yazılı vasiyetname sayılmıştır.</p>
+</details>
+<h4 class="grup" id="g539-1">4. Sözlü vasiyet</h4>
+<h5 class="madde-b" id="m539">a. Son arzuları anlatma</h5>
+<p><span class="madde-no">Madde 539-</span> Mirasbırakan; yakın ölüm tehlikesi, ulaşımın kesilmesi, hastalık, savaş gibi olağanüstü durumlar yüzünden resmî veya el yazılı vasiyetname yapamıyorsa, sözlü vasiyet yoluna başvurabilir.</p>
+<p>Bunun için mirasbırakan, son arzularını iki tanığa anlatır ve onlara bu beyanına uygun bir vasiyetname yazmaları veya yazdırmaları görevini yükler.</p>
+<p>Resmî vasiyetname düzenlenmesinde okur yazar olma koşulu dışında, tanıklara ilişkin yasaklar, sözlü vasiyetteki tanıklar için de geçerlidir.</p>
+<h5 class="madde-b" id="m540">b. Belgeleme</h5>
+<p><span class="madde-no">Madde 540-</span> Mirasbırakan tarafından görevlendirilen tanıklardan biri, kendilerine beyan edilen son arzuları, yer, yıl, ay ve günü de belirterek hemen yazar, bu belgeyi imzalar ve diğer tanığa imzalatır. Yazılan belgeyi ikisi birlikte vakit geçirmeksizin bir sulh veya asliye mahkemesine verirler ve mirasbırakanı vasiyetname yapmaya ehil gördüklerini, onun son arzularını olağanüstü durum içinde kendilerine anlattığını hâkime beyan ederler.</p>
+<p>Tanıklar, daha önce bir belge düzenlemek yerine, vakit geçirmeksizin mahkemeye başvurup yukarıdaki hususları beyan ederek mirasbırakanın son arzularını bir tutanağa geçirtebilirler.</p>
+<p>Sözlü vasiyet yoluna başvuran kimse askerlik hizmetinde bulunuyorsa, teğmen veya daha yüksek rütbeli bir subay; Ülke sınırları dışında seyreden bir ulaşım aracında bulunuyorsa, o aracın sorumlu yöneticisi; sağlık kurumlarında tedavi edilmekteyse, sağlık kurumunun en yetkili yöneticisi hâkim yerine geçer.</p>
+<h5 class="madde-b" id="m541">c. Hükümden düşme</h5>
+<p><span class="madde-no">Madde 541-</span> Mirasbırakan için sonradan diğer şekillerde vasiyetname yapma olanağı doğarsa, bu tarihin üzerinden bir ay geçince sözlü vasiyet hükümden düşer.</p>
+<h3 class="grup" id="g542-0">II. Vasiyetten dönme</h3>
+<h4 class="madde-b" id="m542">1. Yeni vasiyetname ile</h4>
+<p><span class="madde-no">Madde 542-</span> Mirasbırakan, vasiyetname için kanunda öngörülen şekillerden birine uymak suretiyle yeni bir vasiyetname yaparak önceki vasiyetnameden her zaman dönebilir.</p>
+<p>Vasiyetnamenin tamamından veya bir kısmından dönülebilir.</p>
+<h4 class="madde-b" id="m543">2. Yok etme ile</h4>
+<p><span class="madde-no">Madde 543-</span> Mirasbırakan, yok etmek suretiyle de vasiyetnameden dönebilir.</p>
+<p>Kaza sonucunda veya üçüncü kişinin kusuruyla yok olan ve içeriğinin aynen ve tamamen belirlenmesine olanak bulunmayan vasiyetname hükümsüz kalır. Tazminat isteme hakkı saklıdır.</p>
+<h4 class="madde-b" id="m544">3. Sonraki tasarruflar <span class="izu-onem" aria-label="önem: 2">!!</span></h4>
+<p><span class="madde-no">Madde 544-</span> Mirasbırakan, önceki vasiyetnamesini ortadan kaldırmaksızın yeni bir vasiyetname yaparsa, kuşkuya yer bırakmayacak surette önceki vasiyetnameyi tamamlamadıkça, sonraki vasiyetname onun yerini alır.</p>
+<p>Belirli mal bırakma vasiyeti de, vasiyetnamede aksi belirtilmedikçe, mirasbırakanın sonradan o mal üzerinde bu vasiyetle bağdaşmayan başka bir tasarrufta bulunmasıyla ortadan kalkar.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Mirasbırakan önceki vasiyetnamesini kaldırmadan yeni bir vasiyetname yaparsa, öncekini açıkça tamamlamadıkça sonraki onun yerini alır. Belirli mal vasiyeti de mirasbırakanın o mal üzerinde vasiyetle bağdaşmayan bir tasarrufta bulunmasıyla kendiliğinden ortadan kalkar.</p>
+<p><strong>Örnek (hocanın pratiği):</strong> A, resmî vasiyetnamesinde evindeki Devrim Erbil tablosunu Pera Müzesi'ne bırakmış, ölümünden kısa süre önce tabloyu satmıştır. A, sağlararası işlemle vasiyetinden dönmüş sayılır. Malik olduğu için vasiyetname yapmış olması, malı üzerinde tasarruf yetkisini kısıtlamaz (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:683">TMK m. 683</a>).</p>
+</details>
+<h3 class="grup" id="g545-0">B. Miras sözleşmesi</h3>
+<h4 class="madde-b" id="m545">I. Şekli</h4>
+<p><span class="madde-no">Madde 545-</span> Miras sözleşmesinin geçerli olması için resmî vasiyetname şeklinde düzenlenmesi gerekir.</p>
+<p>Sözleşmenin tarafları, arzularını resmî memura aynı zamanda bildirirler ve düzenlenen sözleşmeyi memurun ve iki tanığın önünde imzalarlar.</p>
+<h4 class="grup" id="g546-1">II. Ortadan kaldırılması</h4>
+<h5 class="grup" id="g546-2">1. Sağlararasında</h5>
+<h6 class="madde-b" id="m546">a. Sözleşme veya vasiyetname ile <span class="izu-onem" aria-label="önem: 2">!!</span></h6>
+<p><span class="madde-no">Madde 546-</span> Miras sözleşmesi, tarafların yazılı anlaşmasıyla her zaman ortadan kaldırılabilir.</p>
+<p>Miras sözleşmesiyle mirasçı atanan veya kendisine belirli mal bırakılan kişinin, mirasbırakana karşı miras sözleşmesinin yapılmasından sonra mirasçılıktan çıkarma sebebi oluşturan davranışta bulunduğu ortaya çıkarsa; mirasbırakan, miras sözleşmesini tek taraflı olarak ortadan kaldırabilir.</p>
+<p>Tek taraflı ortadan kaldırma, vasiyetnameler için kanunda öngörülen şekillerden biriyle yapılır.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Miras sözleşmesi tarafların yazılı anlaşmasıyla her zaman ortadan kaldırılabilir. Resmî şekil gerekmez, adi yazılı belge yeterlidir. Bu anlaşmaya ikale denir.</p>
+<p><strong>Örnek (hocanın Meltem–Gül pratiği):</strong> Gül parayı ödemiştir. Meltem, dedesinden yüklü bir miras kaldığı için sözleşmeyi bitirmek ister. Gül kabul eder ve taraflar adi yazılı bir belge imzalar. Miras sözleşmesi ikaleyle ortadan kalkmıştır. Ödenen 20 milyon TL, sona eren sebebe dayalı sebepsiz zenginleşme olarak iade edilir (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5" data-a="tbk:77">TBK m. 77</a>). Hoca ek bir uyarı yaptı: iyiniyetli iade borçlusunun temerrüde düşmesi için ihtar gerekir ve ihtarnamede verilen "2 iş günü"ne hafta sonu sayılmaz.</p>
+</details>
+<h6 class="madde-b" id="m547">b. Sözleşmeden dönme yolu ile <span class="izu-onem" aria-label="önem: 3">!!!</span></h6>
+<p><span class="madde-no">Madde 547-</span> Miras sözleşmesi gereğince sağlararası edimleri isteme hakkı bulunan taraf, bu edimlerin sözleşmeye uygun olarak yerine getirilmemesi veya güvenceye bağlanmaması hâlinde borçlar hukuku kuralları uyarınca sözleşmeden dönebilir.</p>
+<details class="aciklama">
+<summary>Açıklama</summary>
+<p>Miras sözleşmesinde sağlararası bir edim (çoğunlukla para) kararlaştırılmış ve bu edim yerine getirilmemiş ya da güvenceye bağlanmamışsa, edimi isteme hakkı olan taraf <strong>borçlar hukuku kurallarına göre</strong> sözleşmeden dönebilir. Hoca, maddenin kişiyi doğrudan TBK'ya gönderdiğini vurguladı. Borçlu güvence göstermişse sözleşmeden dönülemez.</p>
+<p><strong>Örnek (hocanın Meltem–Gül pratiği):</strong> Meltem ile Gül 05.05.2026'da noterde miras sözleşmesi yapar. Gül bir hafta içinde Meltem'e 20 milyon TL ödeyecek, Meltem'in yazlığı da Meltem ölünce Gül'e kalacaktır. Bu, ivazlı bir miras sözleşmesidir ve Gül lehine belirli mal bırakma içerir (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:517">m. 517</a>).</p>
+<ol>
+<li>Vade belirli bir gündür (12.05.2026). Gül ödemeyince ihtara gerek olmadan temerrüde düşer (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5" data-a="tbk:117" data-f="2">TBK m. 117/2</a>).</li>
+<li>Meltem, <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:547">m. 547</a> uyarınca borçlar hukukuna göre sözleşmeden dönebilir. Kural olarak uygun bir süre verilir (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5" data-a="tbk:123">TBK m. 123</a>); süre vermeyi gereksiz kılan bir hâl varsa buna gerek yoktur (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5" data-a="tbk:124">TBK m. 124</a>). Sonra dönme hakkı kullanılır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5" data-a="tbk:125">TBK m. 125</a>). Hoca, para borcunun imkânsızlığa uğramayacağını ayrıca hatırlattı.</li>
+<li>Gül, sözleşmenin ertesi günü 1 milyon TL ödemişse ve Meltem sözleşmeden dönmüşse, bu parayı sona eren sebebe dayalı sebepsiz zenginleşme olarak geri ister (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5" data-a="tbk:77">TBK m. 77</a>).</li>
+</ol>
+</details>
+<h5 class="madde-b" id="m548">2. Mirasbırakandan önce ölme</h5>
+<p><span class="madde-no">Madde 548-</span> Mirasçı atanan veya kendisine belirli mal bırakılan kişi mirasbırakanın ölümünde sağ değilse, miras sözleşmesi kendiliğinden ortadan kalkar.</p>
+<p>Mirasbırakandan önce ölen kişinin mirasçıları, aksi kararlaştırılmış olmadıkça, ölüme bağlı tasarrufta bulunandan, miras sözleşmesi uyarınca elde ettiği ölüm tarihindeki zenginleşmeyi geri isteyebilirler.</p>
+<script type="application/json" class="izu-veri">{"maddeler":{"tmk:495":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"495","baslik":"I. Altsoy","fikralar":["Mirasbırakanın birinci derece mirasçıları, onun altsoyudur.","Çocuklar eşit olarak mirasçıdırlar.","Mirasbırakandan önce ölmüş olan çocukların yerini, her derecede halefiyet yoluyla kendi altsoyları alır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:499":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"499","baslik":"B. Sağ kalan eş","fikralar":["Sağ kalan eş, birlikte bulunduğu zümreye göre mirasbırakana aşağıdaki oranlarda mirasçı olur:","1. Mirasbırakanın altsoyu ile birlikte mirasçı olursa, mirasın dörtte biri,","2. Mirasbırakanın ana ve baba zümresi ile birlikte mirasçı olursa, mirasın yarısı,","3. Mirasbırakanın büyük ana ve büyük babaları ve onların çocukları ile birlikte mirasçı olursa, mirasın dörtte üçü, bunlar da yoksa mirasın tamamı eşe kalır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:557":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"557","baslik":"I. Sebepleri","fikralar":["Aşağıdaki sebeplerle ölüme bağlı bir tasarrufun iptali için dava açılabilir:","1. Tasarruf mirasbırakanın tasarruf ehliyeti bulunmadığı bir sırada yapılmışsa,","2. Tasarruf yanılma, aldatma, korkutma veya zorlama sonucunda yapılmışsa,","3. Tasarrufun içeriği, bağlandığı koşullar veya yüklemeler hukuka veya ahlâka aykırı ise,","4. Tasarruf kanunda öngörülen şekillere uyulmadan yapılmışsa."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:508":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"508","baslik":"2. Sağlararası karşılıksız kazandırmalar","fikralar":["Mirasbırakanın sağlararası karşılıksız kazandırmaları, tenkise tâbi oldukları ölçüde, tasarruf edilebilir kısmın hesabında terekeye eklenir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:509":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"509","baslik":"3. Sigorta alacakları","fikralar":["Mirasbırakanın kendi ölümünde ödenmek üzere üçüncü kişi lehine hayat sigortası sözleşmesi yapması veya böyle bir kişiyi sonradan lehdar olarak tayin etmesi ya da sigortacıya karşı olan istem hakkını sağlararası veya ölüme bağlı tasarrufla karşılıksız olarak üçüncü kişiye devretmesi hâlinde, sigorta alacağının mirasbırakanın ölümü zamanındaki satın alma değeri terekeye eklenir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:565":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"565","baslik":"a. Tenkise tâbi kazandırmalar","fikralar":["Aşağıdaki karşılıksız kazandırmalar, ölüme bağlı tasarruflar gibi tenkise tâbidir:","1. Mirasbırakanın, mirasçılık sıfatını kaybeden yasal mirasçıya miras payına mahsuben yapmış olduğu sağlararası kazandırmalar, geri verilmemek kaydıyla altsoyuna malvarlığı devri veya borçtan kurtarma yoluyla yaptığı kazandırmalar ya da alışılmışın dışında verilen çeyiz ve kuruluş sermayesi,","2. Miras haklarının ölümden önce tasfiyesi maksadıyla yapılan kazandırmalar,","3. Mirasbırakanın serbestçe dönme hakkını saklı tutarak yaptığı bağışlamalar ve ölümünden önceki bir yıl içinde âdet üzere verilen hediyeler dışında yapmış olduğu bağışlamalar,","4. Mirasbırakanın saklı pay kurallarını etkisiz kılmak amacıyla yaptığı açık olan kazandırmalar."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:516":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"516","baslik":"C. Mirasçı atama","fikralar":["Mirasbırakan, mirasının tamamı veya belli bir oranı için bir veya birden çok kişiyi mirasçı atayabilir.","Bir kişinin, mirasın tamamını veya belli bir oranını almasını içeren her tasarruf, mirasçı atanması sayılır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:517":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"517","baslik":"I. Konusu","fikralar":["Mirasbırakan, bir kimseye onu mirasçı atamaksızın belirli bir mal bırakma yoluyla kazandırmada bulunabilir.","Belirli mal bırakma, ölüme bağlı tasarrufla bir kimseye terekedeki bir malın mülkiyetinin veya terekenin tamamı ya da bir kısmı üzerinde intifa hakkının kazandırılmasına yönelik olabileceği gibi; bir kimse lehine tereke değeri üzerinden bir edimin yerine getirilmesinin, bir iradın bağlanmasının veya bir kimsenin bir borçtan kurtarılmasının, mirasçılar veya belirli mal bırakılanlara yükletilmesi suretiyle de olabilir.","Bırakılan belirli mal terekede bulunmadığı takdirde, tasarruftan aksi anlaşılmadıkça, ölüme bağlı tasarrufu yerine getirmekle yükümlü olanlar borçtan kurtulurlar."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:599":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"599","baslik":"I. Mirasçılar tarafından","fikralar":["Mirasçılar, mirasbırakanın ölümü ile mirası bir bütün olarak, kanun gereğince kazanırlar.","Kanunda öngörülen ayrık durumlar saklı kalmak üzere mirasçılar, mirasbırakanın aynî haklarını, alacaklarını, diğer malvarlığı haklarını, taşınır ve taşınmazlar üzerindeki zilyetliklerini doğrudan doğruya kazanırlar ve mirasbırakanın borçlarından kişisel olarak sorumlu olurlar.","Atanmış mirasçılar da mirası, mirasbırakanın ölümü ile kazanırlar. Yasal mirasçılar, atanmış mirasçılara düşen mirası onlara zilyetlik hükümleri uyarınca teslim etmekle yükümlüdürler."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:705":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"705","baslik":"I. Tescil","fikralar":["Taşınmaz mülkiyetinin kazanılması, tescille olur.","Miras, mahkeme kararı, cebrî icra, işgal, kamulaştırma hâlleri ile kanunda öngörülen diğer hâllerde, mülkiyet tescilden önce kazanılır. Ancak, bu hâllerde malikin tasarruf işlemleri yapabilmesi, mülkiyetin tapu kütüğüne tescil edilmiş olmasına bağlıdır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:1025":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"1025","baslik":"I. Yolsuz tescilde","fikralar":["Bir aynî hak yolsuz olarak tescil edilmiş veya bir tescil yolsuz olarak terkin olunmuş ya da değiştirilmiş ise, bu yüzden aynî hakkı zedelenen kimse tapu sicilinin düzeltilmesini dava edebilir.","İyiniyetli üçüncü kişilerin bu tescile dayanarak kazandıkları aynî haklar ve her türlü tazminat istemi saklıdır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:600":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"600","baslik":"1. İstem","fikralar":["Vasiyet alacaklısı, vasiyeti yerine getirme görevlisi varsa ona; yoksa yasal veya atanmış mirasçılara karşı kişisel bir istem hakkına sahip olur.","Bu alacak, tasarruftan aksi anlaşılmıyorsa vasiyet yükümlüsünün mirası kabul etmesi veya ret hakkının düşmesiyle muaccel olur.","Vasiyet alacaklısı, yükümlülüğünü yerine getirmeyen vasiyet yükümlüsüne karşı, vasiyet edilen malın teslimini veya hakkın devrini; vasiyet konusu bir davranış ise, bunun yerine getirilmemesinden doğan zararın giderilmesini dava edebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:716":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"716","baslik":"III. Tescili isteme hakkı","fikralar":["Mülkiyetin kazanılmasına esas olacak bir hukukî sebebe dayanarak malikten mülkiyetin kendi adına tescilini istemek hususunda kişisel hakka sahip olan kimse, malikin kaçınması hâlinde hâkimden, mülkiyetin hükmen geçirilmesini isteyebilir.","Bir taşınmazın mülkiyetini işgal, miras, kamulaştırma, cebrî icra veya mahkeme kararına dayanarak kazanan kişi tescili doğrudan doğruya yaptırabilir.","Bir taşınmazın mülkiyetinde eşler arasındaki mal rejimi dolayısıyla meydana gelen değişiklikler, eşlerden birinin istemiyle tapu kütüğüne doğrudan tescil olunur."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:527":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"527","baslik":"I. Olumlu miras sözleşmesi","fikralar":["Mirasbırakan, miras sözleşmesiyle mirasını veya belirli malını sözleşme yaptığı kimseye ya da üçüncü bir kişiye bırakma yükümlülüğü altına girebilir.","Mirasbırakan, malvarlığında eskisi gibi serbestçe tasarruf edebilir; ancak, miras sözleşmesindeki yükümlülüğü ile bağdaşmayan ölüme bağlı tasarruflarına veya bağışlamalarına itiraz edilebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:102":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"102","baslik":"II. Kuruluş şekli","fikralar":["Vakıf kurma iradesi, resmî senetle veya ölüme bağlı tasarrufla açıklanır. Vakıf, yerleşim yeri mahkemesi nezdinde tutulan sicile tescil ile tüzel kişilik kazanır.","Resmî senetle vakıf kurma işleminin temsilci aracılığıyla yapılması, temsil yetkisinin noterlikçe düzenlenmiş bir belgeyle verilmiş olmasına ve bu belgede vakfın amacı ile özgülenecek mal ve hakların belirlenmiş bulunmasına bağlıdır.","Mahkemeye başvurma, resmî senet düzenlenmiş ise vakfeden tarafından; vakıf ölüme bağlı tasarrufa dayanıyorsa ilgililerin veya vasiyetnameyi açan sulh hâkiminin bildirimi üzerine ya da Vakıflar Genel Müdürlüğünce re'sen yapılır.","Başvurulan mahkeme, mal ve hakların korunması için gerekli önlemleri re'sen alır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:683":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"683","baslik":"A. Mülkiyet hakkının içeriği","fikralar":["Bir şeye malik olan kimse, hukuk düzeninin sınırları içinde, o şey üzerinde dilediği gibi kullanma, yararlanma ve tasarrufta bulunma yetkisine sahiptir.","Malik, malını haksız olarak elinde bulunduran kimseye karşı istihkak davası açabileceği gibi, her türlü haksız elatmanın önlenmesini de dava edebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tbk:77":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"77","baslik":"I. Genel olarak","fikralar":["Haklı bir sebep olmaksızın, bir başkasının malvarlığından veya emeğinden zenginleşen, bu zenginleşmeyi geri vermekle yükümlüdür.","Bu yükümlülük, özellikle zenginleşmenin geçerli olmayan veya gerçekleşmemiş ya da sona ermiş bir sebebe dayanması durumunda doğmuş olur."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tbk:117":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"117","baslik":"I. Koşulları","fikralar":["Muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer.","Borcun ifa edileceği gün, birlikte belirlenmiş veya sözleşmede saklı tutulan bir hakka dayanarak taraflardan biri usulüne uygun bir bildirimde bulunmak suretiyle belirlemişse, bu günün geçmesiyle; haksız fiilde fiilin işlendiği, sebepsiz zenginleşmede ise zenginleşmenin gerçekleştiği tarihte borçlu temerrüde düşmüş olur. Ancak sebepsiz zenginleşenin iyiniyetli olduğu hâllerde temerrüt için bildirim şarttır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:547":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"547","baslik":"b. Sözleşmeden dönme yolu ile","fikralar":["Miras sözleşmesi gereğince sağlararası edimleri isteme hakkı bulunan taraf, bu edimlerin sözleşmeye uygun olarak yerine getirilmemesi veya güvenceye bağlanmaması hâlinde borçlar hukuku kuralları uyarınca sözleşmeden dönebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tbk:123":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"123","baslik":"a. Süre verilmesi","fikralar":["Karşılıklı borç yükleyen sözleşmelerde, taraflardan biri temerrüde düştüğü takdirde diğeri, borcun ifa edilmesi için uygun bir süre verebilir veya uygun bir süre verilmesini hâkimden isteyebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tbk:124":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"124","baslik":"b. Süre verilmesini gerektirmeyen durumlar","fikralar":["Aşağıdaki durumlarda süre verilmesine gerek yoktur:","1. Borçlunun içinde bulunduğu durumdan veya tutumundan süre verilmesinin etkisiz olacağı anlaşılıyorsa.","2. Borçlunun temerrüdü sonucunda borcun ifası alacaklı için yararsız kalmışsa.","3. Borcun ifasının, belirli bir zamanda veya belirli bir süre içinde gerçekleşmemesi üzerine, ifanın artık kabul edilmeyeceği sözleşmeden anlaşılıyorsa."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tbk:125":{"kanun":"Türk Borçlar Kanunu","kisa":"TBK","madde":"125","baslik":"c. Seçimlik haklar","fikralar":["Temerrüde düşen borçlu, verilen süre içinde, borcunu ifa etmemişse veya süre verilmesini gerektirmeyen bir durum söz konusu ise alacaklı, her zaman borcun ifasını ve gecikme sebebiyle tazminat isteme hakkına sahiptir.","Alacaklı, ayrıca borcun ifasından ve gecikme tazminatı isteme hakkından vazgeçtiğini hemen bildirerek, borcun ifa edilmemesinden doğan zararın giderilmesini isteyebilir veya sözleşmeden dönebilir.","Sözleşmeden dönme hâlinde taraflar, karşılıklı olarak ifa yükümlülüğünden kurtulurlar ve daha önce ifa ettikleri edimleri geri isteyebilirler. Bu durumda borçlu, temerrüde düşmekte kusuru olmadığını ispat edemezse alacaklı, sözleşmenin hükümsüz kalması sebebiyle uğradığı zararın giderilmesini de isteyebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6098&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"}},"rozetler":{"m531":[{"id":"ht-1","tur":"test","etiket":"Hocanın sorusu","kaynak":"Hocanın test soruları, 17.12.2026"}],"m506":[{"id":"ht-2","tur":"test","etiket":"Hocanın sorusu","kaynak":"Hocanın test soruları, 17.12.2026"},{"id":"ht-9","tur":"test","etiket":"Hocanın sorusu","kaynak":"Hocanın test soruları, 17.12.2026"},{"id":"cs-9","tur":"test","etiket":"Çalışma sorusu","kaynak":"Test çalışma soruları"},{"id":"p-2210-3","tur":"pratik","etiket":"Pratik","kaynak":"Hoca pratiği, 22.10.2026 (Olay III)"},{"id":"f25-o1","tur":"pratik","etiket":"Çıkmış pratik","kaynak":"2025 Final (02.01.2025), Olay I"},{"id":"cx-a3","tur":"dy","etiket":"Çıkmış","kaynak":"Çıkmış sınav (yılı belirsiz), açık uçlu 3"}],"m521":[{"id":"ht-3","tur":"test","etiket":"Hocanın sorusu","kaynak":"Hocanın test soruları, 17.12.2026"}],"m528":[{"id":"ht-4","tur":"test","etiket":"Hocanın sorusu","kaynak":"Hocanın test soruları, 17.12.2026"}],"m500":[{"id":"ht-6","tur":"test","etiket":"Hocanın sorusu","kaynak":"Hocanın test soruları, 17.12.2026"}],"m499":[{"id":"ht-7","tur":"test","etiket":"Hocanın sorusu","kaynak":"Hocanın test soruları, 17.12.2026"},{"id":"ht-8","tur":"test","etiket":"Hocanın sorusu","kaynak":"Hocanın test soruları, 17.12.2026"},{"id":"cs-7","tur":"test","etiket":"Çalışma sorusu","kaynak":"Test çalışma soruları"}],"m495":[{"id":"ht-12","tur":"test","etiket":"Hocanın sorusu","kaynak":"Hocanın test soruları, 17.12.2026"},{"id":"cs-1","tur":"test","etiket":"Çalışma sorusu","kaynak":"Test çalışma soruları"},{"id":"cx-5","tur":"test","etiket":"Çıkmış","kaynak":"Çıkmış sınav (yılı belirsiz), test 5"}],"m515":[{"id":"ht-15","tur":"test","etiket":"Hocanın sorusu","kaynak":"Hocanın test soruları, 17.12.2026"}],"m538":[{"id":"cs-2","tur":"test","etiket":"Çalışma sorusu","kaynak":"Test çalışma soruları"},{"id":"p-2210-1","tur":"pratik","etiket":"Pratik","kaynak":"Hoca pratiği, 22.10.2026 (Olay I)"},{"id":"cx-6","tur":"test","etiket":"Çıkmış","kaynak":"Çıkmış sınav (yılı belirsiz), test 6"}],"m536":[{"id":"cs-8","tur":"test","etiket":"Çalışma sorusu","kaynak":"Test çalışma soruları"}],"m544":[{"id":"p-2210-2","tur":"pratik","etiket":"Pratik","kaynak":"Hoca pratiği, 22.10.2026 (Olay II)"},{"id":"f25-o3","tur":"pratik","etiket":"Çıkmış pratik","kaynak":"2025 Final (02.01.2025), Olay III"}],"m547":[{"id":"p-0312","tur":"pratik","etiket":"Pratik","kaynak":"Hoca pratiği, 03.12.2026 (derste çözüldü)"}],"m510":[{"id":"f25-o4","tur":"pratik","etiket":"Çıkmış pratik","kaynak":"2025 Final (02.01.2025), Olay IV"},{"id":"cx-dy3","tur":"dy","etiket":"Çıkmış","kaynak":"Çıkmış sınav (yılı belirsiz), doğru-yanlış 3"}],"m502":[{"id":"f25-dy1","tur":"dy","etiket":"Çıkmış","kaynak":"2025 Final (02.01.2025), doğru-yanlış"},{"id":"cx-a2","tur":"dy","etiket":"Çıkmış","kaynak":"Çıkmış sınav (yılı belirsiz), açık uçlu 2"}],"m497":[{"id":"cx-a1","tur":"dy","etiket":"Çıkmış","kaynak":"Çıkmış sınav (yılı belirsiz), açık uçlu 1"}],"m532":[{"id":"cx-a4","tur":"dy","etiket":"Çıkmış","kaynak":"Çıkmış sınav (yılı belirsiz), açık uçlu 4"}]},"sorular":"/sorular/miras-hukuku-vize.json?v=d352b4aee7","tablolar":{}}</script>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Başa dön
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Öğrenci notlarıdır; İZÜ ile resmi bir bağı yoktur.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Kopyaland\u0131", "clipboard.copy": "Kopyala", "search.result.more.one": "Bu sayfada 1 tane daha", "search.result.more.other": "Bu sayfada # tane daha", "search.result.none": "E\u015fle\u015fen dok\u00fcman bulunamad\u0131", "search.result.one": "1 dok\u00fcman bulundu", "search.result.other": "# dok\u00fcman bulundu", "search.result.placeholder": "Aramaya ba\u015flamak i\u00e7in yaz\u0131n", "search.result.term.missing": "Eksik", "select.version": "Versiyon se\u00e7"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/intro.js?v=1b2e2dc564"></script>
+      
+        <script src="../../assets/cam.js?v=1adaf0ee1d"></script>
+      
+        <script src="../../assets/izu.js?v=944b51e26c"></script>
+      
+    
+  </body>
+</html>

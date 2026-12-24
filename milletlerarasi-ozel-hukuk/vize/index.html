@@ -1,0 +1,4393 @@
+
+<!doctype html>
+<html lang="tr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Öğrenci ders notları (resmi değildir)">
+      
+      
+      
+      
+        <link rel="prev" href="../final/pratikler/">
+      
+      
+        <link rel="next" href="cikmislar/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Notlar - İZÜ Hukuk Sınav Notları</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/tokens.css?v=015e09ade0">
+    
+      <link rel="stylesheet" href="../../assets/glass.css?v=e1b873bdb0">
+    
+      <link rel="stylesheet" href="../../assets/intro.css?v=9597cba6d6">
+    
+      <link rel="stylesheet" href="../../assets/izu.css?v=167b9555c8">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="robots" content="noindex, nofollow">
+  <script>
+    /* Arama dizini (~420 KB) her sayfada arka planda inip işleniyordu (telefonu yoruyordu, 2026-12-19).
+       Material'in search_index.json isteği (XMLHttpRequest), kullanıcı aramayı açana (ya da / s f tuşuna basana) kadar bekletilir. */
+    (function () {
+      var X = XMLHttpRequest.prototype, acik = X.open, gonder = X.send, bekleyen = [], birak = false;
+      X.open = function (yontem, adres) { this.__izuAra = /search_index\.json(\?|$)/.test(String(adres)); return acik.apply(this, arguments); };
+      X.send = function () {
+        if (this.__izuAra && !birak) { bekleyen.push([this, arguments]); return; }
+        return gonder.apply(this, arguments);
+      };
+      function ac() { if (birak) return; birak = true; bekleyen.splice(0).forEach(function (b) { gonder.apply(b[0], b[1]); }); }
+      document.addEventListener("change", function (e) { if (e.target && e.target.id === "__search") ac(); }, true);
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) ac(); }, true);
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) ac(); }, true);
+      document.addEventListener("keydown", function (e) { if (/^[/sf]$/.test(e.key) && !/INPUT|TEXTAREA/.test((e.target || {}).tagName || "")) ac(); }, true);
+    })();
+  </script>
+  <script>
+    /* Tema: Material'in seçimini <html data-mode> olarak yansıt (renk değişkenleri buna bağlı) */
+    (function () {
+      var kok = document.documentElement;
+      function uygula(sema) { kok.dataset.mode = sema === "slate" ? "dark" : "light"; }
+      try {
+        var p = __md_get("__palette");
+        if (p && p.color && p.color.scheme) uygula(p.color.scheme);
+        else uygula(matchMedia("(prefers-color-scheme: dark)").matches ? "slate" : "default");
+      } catch (e) {}
+      new MutationObserver(function (_, gozcu) {
+        if (!document.body) return;
+        gozcu.disconnect();
+        var izle = function () { var s = document.body.getAttribute("data-md-color-scheme"); if (s) uygula(s); };
+        izle();
+        new MutationObserver(izle).observe(document.body, { attributes: true, attributeFilter: ["data-md-color-scheme"] });
+      }).observe(kok, { childList: true });
+    })();
+    /* Tarayıcının geri tuşu sayfayı önbellekten (bfcache) getirince eski tema görünmesin;
+       başka sekmede tema değişirse bu sekme de uysun. Seçim Material'in "__palette" kaydında. */
+    (function () {
+      function esitle() {
+        try {
+          var p = __md_get("__palette");
+          if (!p || !p.color || !document.body) return;
+          if (document.body.getAttribute("data-md-color-scheme") === p.color.scheme) return;
+          var girdi = document.querySelector('input[name="__palette"][data-md-color-scheme="' + p.color.scheme + '"]');
+          if (girdi) { girdi.checked = true; girdi.dispatchEvent(new Event("change", { bubbles: true })); }
+          else document.body.setAttribute("data-md-color-scheme", p.color.scheme);
+        } catch (e) {}
+      }
+      addEventListener("pageshow", esitle);
+      addEventListener("storage", function (e) { if (!e.key || /__palette$/.test(e.key)) esitle(); });
+      document.addEventListener("visibilitychange", function () { if (!document.hidden) esitle(); });
+    })();
+    /* Okuma ayarları: sayfa çizilmeden önce */
+    (function () {
+      var kok = document.documentElement;
+      try {
+        if (localStorage.getItem("izu-toc") === "kapali") kok.classList.add("izu-toc-kapali");
+      } catch (e) {}
+      /* Okuma modu (göz düğmesi): okuma paleti ve yazı düzeni */
+      function goz() {
+        try {
+          if (localStorage.getItem("izu-goz") === "1") kok.setAttribute("data-okuma", "");
+          else kok.removeAttribute("data-okuma");
+        } catch (e) {}
+      }
+      goz();
+      addEventListener("pageshow", goz);
+      addEventListener("storage", function (e) { if (!e.key || e.key === "izu-goz") goz(); });
+      try {
+        var a = JSON.parse(localStorage.getItem("izu-okuma") || "null");
+        if (a) {
+          if (a.boy) kok.style.setProperty("--izu-olcek", a.boy / 100);
+          if (a.satir) kok.style.setProperty("--izu-satir", a.satir);
+        }
+      } catch (e) {}
+    })();
+    /* Açılış animasyonu: oturumda bir kez (sekme kapanana dek). Sitede geri gelince tekrar oynamaz;
+       sayfa yenilenirse yeniden oynar. */
+    if (false) (function () {
+      var yenile = false, gorulmus = false;
+      try {
+        var n = performance.getEntriesByType("navigation")[0];
+        yenile = !!n && n.type === "reload";
+        gorulmus = sessionStorage.getItem("izu-intro") === "1";
+        sessionStorage.setItem("izu-intro", "1");
+      } catch (e) {}
+      if (yenile || !gorulmus) {
+        var kok = document.documentElement;
+        kok.classList.add("izu-intro-on");
+        /* Güvenlik: intro.js yüklenemez ya da hata verirse sayfa boş ekranda kalmasın */
+        setTimeout(function () {
+          if (kok.classList.contains("izu-hazir")) return;
+          kok.classList.remove("izu-intro-on");
+          var ov = document.getElementById("izu-intro");
+          if (ov) ov.hidden = true;
+        }, 4000);
+      }
+    })();
+  </script>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#milletleraras-ozel-hukuk-ders-notu" class="md-skip">
+          Ana içeriğe geç
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Başlık">
+    <a href="../.." title="İZÜ Hukuk Sınav Notları" class="md-header__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            İZÜ Hukuk Sınav Notları
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Notlar
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Karanlık mod"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Karanlık mod" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Aydınlık mod"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Aydınlık mod" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Ara" placeholder="Ara" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Ara">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Temizle" aria-label="Temizle" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Arama başlatılıyor
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasyon" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="İZÜ Hukuk Sınav Notları" class="md-nav__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    İZÜ Hukuk Sınav Notları
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ana sayfa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Miras Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../miras-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../miras-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../miras-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../miras-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../miras-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../miras-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../miras-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İş Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../is-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kıymetli Evrak Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../kiymetli-evrak-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İdare Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../idare-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Milletlerarası Özel Hukuk
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6_3" id="__nav_6_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="İçindekiler">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      İçindekiler
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#birinci-bolum-milletleraras-ozel-hukukun-genel-esaslar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Birinci Bölüm — Milletlerarası Özel Hukukun Genel Esasları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Birinci Bölüm — Milletlerarası Özel Hukukun Genel Esasları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#i-milletleraras-ozel-hukuk-kavram-ve-icerigi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I. “Milletlerarası Özel Hukuk” Kavramı ve İçeriği
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="I. “Milletlerarası Özel Hukuk” Kavramı ve İçeriği">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-genel-olarak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A- Genel Olarak
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-milletleraras-ozel-hukuk-alann-tanzim-eden-maddi-hukuk-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B- Milletlerarası Özel Hukuk Alanını Tanzim Eden Maddi Hukuk Kuralları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="B- Milletlerarası Özel Hukuk Alanını Tanzim Eden Maddi Hukuk Kuralları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-maddi-milletleraras-ozel-hukuk-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1) Maddi Milletlerarası Özel Hukuk Kuralları
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-dogrudan-uygulanan-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2) Doğrudan Uygulanan Kurallar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-milletleraras-ticari-orf-adet-ve-teamul-milletleraras-ticaret-hukuku-lex-mercatoria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3) Milletlerarası Ticari Örf-Âdet ve Teamül (Milletlerarası Ticaret Hukuku – Lex Mercatoria)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-milletleraras-sozlesmeler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4) Milletlerarası Sözleşmeler
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-milletleraras-ozel-hukuk-iliskilerine-uygulanacak-maddi-hukuku-gosteren-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C- Milletlerarası Özel Hukuk İlişkilerine Uygulanacak Maddi Hukuku Gösteren Kurallar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="C- Milletlerarası Özel Hukuk İlişkilerine Uygulanacak Maddi Hukuku Gösteren Kurallar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-genel-olarak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1) Genel Olarak
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-milletleraras-ozel-hukukun-hakkaniyet-anlays-ve-gozettigi-menfaatler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2) Milletlerarası Özel Hukukun Hakkaniyet Anlayışı ve Gözettiği Menfaatler
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-kanunlar-ihtilaf-kurallarnn-unsurlar-baglama-konusu-baglama-noktas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3) Kanunlar İhtilâfı Kurallarının Unsurları: Bağlama Konusu – Bağlama Noktası
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3) Kanunlar İhtilâfı Kurallarının Unsurları: Bağlama Konusu – Bağlama Noktası">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-genel-olarak_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        a) Genel Olarak
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-milletleraras-ozel-hukuk-alannda-kullanlan-baslca-baglama-noktalar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        b) Milletlerarası Özel Hukuk Alanında Kullanılan Başlıca Bağlama Noktaları
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-baglama-noktalarnn-vasflandrlmas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        c) Bağlama Noktalarının Vasıflandırılması
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-baglama-noktalarnn-degistirilmesinden-kaynaklanan-meseleler-statu-degisikligi-conflit-mobile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        d) Bağlama Noktalarının Değiştirilmesinden Kaynaklanan Meseleler: Statü Değişikliği (Conflit Mobile)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ii-metodolojik-olarak-kanunlar-ihtilaf-kurallarnn-isleyisi-ve-bu-isleyis-esnasnda-ortaya-ckan-sorunlar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Metodolojik Olarak Kanunlar İhtilâfı Kurallarının İşleyişi ve Bu İşleyiş Esnasında Ortaya Çıkan Sorunlar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="II. Metodolojik Olarak Kanunlar İhtilâfı Kurallarının İşleyişi ve Bu İşleyiş Esnasında Ortaya Çıkan Sorunlar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-vasflandrma-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A- Vasıflandırma (Classification)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-atf-renvoi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B- Atıf (Renvoi)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-yabanc-hukukun-tatbiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C- Yabancı Hukukun Tatbiki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-kamu-duzeni-public-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D- Kamu Düzeni (Public Policy)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-onsorun-incidental-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E- Önsorun (Incidental Question)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ikinci-bolum-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        İkinci Bölüm — Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="İkinci Bölüm — Kanunlar İhtilâfı Kuralları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#i-genel-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I. Genel Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="I. Genel Kanunlar İhtilâfı Kuralları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-hukuki-islemlerin-sekli" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A- Hukuki İşlemlerin Şekli
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A- Hukuki İşlemlerin Şekli">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-genel-olarak_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1) Genel Olarak
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-hukuki-islemlerin-sekline-iliskin-genel-kanunlar-ihtilaf-kural" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2) Hukuki İşlemlerin Şekline İlişkin Genel Kanunlar İhtilâfı Kuralı
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-hukuki-islemlerin-sekline-iliskin-ozel-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3) Hukuki İşlemlerin Şekline İlişkin Özel Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-zamanasm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B- Zamanaşımı
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ii-ozel-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Özel Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="II. Özel Kanunlar İhtilâfı Kuralları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-sahsn-hukukuna-iliskin-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A- Şahsın Hukukuna İlişkin Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A- Şahsın Hukukuna İlişkin Kanunlar İhtilâfı Kuralları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-ehliyet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1) Ehliyet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1) Ehliyet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-gercek-kisiler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        a) Gerçek Kişiler
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-tuzel-kisiler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        b) Tüzel Kişiler
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-gercek-kisilerin-ad-ve-soyadlar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2) Gerçek Kişilerin Ad ve Soyadları
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-cinsiyet-degisikligi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3) Cinsiyet Değişikliği
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-aile-hukukuna-iliskin-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B- Aile Hukukuna İlişkin Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Ceza Yargılaması Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_2" id="__nav_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_3" id="__nav_7_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ceza-yargilamasi-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İcra ve İflas Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_2" id="__nav_8_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_3" id="__nav_8_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../icra-iflas-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="İçindekiler">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      İçindekiler
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#birinci-bolum-milletleraras-ozel-hukukun-genel-esaslar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Birinci Bölüm — Milletlerarası Özel Hukukun Genel Esasları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Birinci Bölüm — Milletlerarası Özel Hukukun Genel Esasları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#i-milletleraras-ozel-hukuk-kavram-ve-icerigi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I. “Milletlerarası Özel Hukuk” Kavramı ve İçeriği
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="I. “Milletlerarası Özel Hukuk” Kavramı ve İçeriği">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-genel-olarak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A- Genel Olarak
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-milletleraras-ozel-hukuk-alann-tanzim-eden-maddi-hukuk-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B- Milletlerarası Özel Hukuk Alanını Tanzim Eden Maddi Hukuk Kuralları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="B- Milletlerarası Özel Hukuk Alanını Tanzim Eden Maddi Hukuk Kuralları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-maddi-milletleraras-ozel-hukuk-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1) Maddi Milletlerarası Özel Hukuk Kuralları
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-dogrudan-uygulanan-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2) Doğrudan Uygulanan Kurallar
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-milletleraras-ticari-orf-adet-ve-teamul-milletleraras-ticaret-hukuku-lex-mercatoria" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3) Milletlerarası Ticari Örf-Âdet ve Teamül (Milletlerarası Ticaret Hukuku – Lex Mercatoria)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-milletleraras-sozlesmeler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4) Milletlerarası Sözleşmeler
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-milletleraras-ozel-hukuk-iliskilerine-uygulanacak-maddi-hukuku-gosteren-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C- Milletlerarası Özel Hukuk İlişkilerine Uygulanacak Maddi Hukuku Gösteren Kurallar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="C- Milletlerarası Özel Hukuk İlişkilerine Uygulanacak Maddi Hukuku Gösteren Kurallar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-genel-olarak" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1) Genel Olarak
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-milletleraras-ozel-hukukun-hakkaniyet-anlays-ve-gozettigi-menfaatler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2) Milletlerarası Özel Hukukun Hakkaniyet Anlayışı ve Gözettiği Menfaatler
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-kanunlar-ihtilaf-kurallarnn-unsurlar-baglama-konusu-baglama-noktas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3) Kanunlar İhtilâfı Kurallarının Unsurları: Bağlama Konusu – Bağlama Noktası
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3) Kanunlar İhtilâfı Kurallarının Unsurları: Bağlama Konusu – Bağlama Noktası">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-genel-olarak_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        a) Genel Olarak
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-milletleraras-ozel-hukuk-alannda-kullanlan-baslca-baglama-noktalar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        b) Milletlerarası Özel Hukuk Alanında Kullanılan Başlıca Bağlama Noktaları
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-baglama-noktalarnn-vasflandrlmas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        c) Bağlama Noktalarının Vasıflandırılması
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-baglama-noktalarnn-degistirilmesinden-kaynaklanan-meseleler-statu-degisikligi-conflit-mobile" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        d) Bağlama Noktalarının Değiştirilmesinden Kaynaklanan Meseleler: Statü Değişikliği (Conflit Mobile)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ii-metodolojik-olarak-kanunlar-ihtilaf-kurallarnn-isleyisi-ve-bu-isleyis-esnasnda-ortaya-ckan-sorunlar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Metodolojik Olarak Kanunlar İhtilâfı Kurallarının İşleyişi ve Bu İşleyiş Esnasında Ortaya Çıkan Sorunlar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="II. Metodolojik Olarak Kanunlar İhtilâfı Kurallarının İşleyişi ve Bu İşleyiş Esnasında Ortaya Çıkan Sorunlar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-vasflandrma-classification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A- Vasıflandırma (Classification)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-atf-renvoi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B- Atıf (Renvoi)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#c-yabanc-hukukun-tatbiki" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        C- Yabancı Hukukun Tatbiki
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#d-kamu-duzeni-public-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        D- Kamu Düzeni (Public Policy)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#e-onsorun-incidental-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        E- Önsorun (Incidental Question)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ikinci-bolum-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        İkinci Bölüm — Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="İkinci Bölüm — Kanunlar İhtilâfı Kuralları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#i-genel-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        I. Genel Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="I. Genel Kanunlar İhtilâfı Kuralları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-hukuki-islemlerin-sekli" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A- Hukuki İşlemlerin Şekli
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A- Hukuki İşlemlerin Şekli">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-genel-olarak_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1) Genel Olarak
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-hukuki-islemlerin-sekline-iliskin-genel-kanunlar-ihtilaf-kural" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2) Hukuki İşlemlerin Şekline İlişkin Genel Kanunlar İhtilâfı Kuralı
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-hukuki-islemlerin-sekline-iliskin-ozel-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3) Hukuki İşlemlerin Şekline İlişkin Özel Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-zamanasm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B- Zamanaşımı
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ii-ozel-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        II. Özel Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="II. Özel Kanunlar İhtilâfı Kuralları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-sahsn-hukukuna-iliskin-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        A- Şahsın Hukukuna İlişkin Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="A- Şahsın Hukukuna İlişkin Kanunlar İhtilâfı Kuralları">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-ehliyet" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1) Ehliyet
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1) Ehliyet">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#a-gercek-kisiler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        a) Gerçek Kişiler
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-tuzel-kisiler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        b) Tüzel Kişiler
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-gercek-kisilerin-ad-ve-soyadlar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2) Gerçek Kişilerin Ad ve Soyadları
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-cinsiyet-degisikligi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3) Cinsiyet Değişikliği
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#b-aile-hukukuna-iliskin-kanunlar-ihtilaf-kurallar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        B- Aile Hukukuna İlişkin Kanunlar İhtilâfı Kuralları
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div class="izu-tepe"><a class="izu-geri lg-press" href="/milletlerarasi-ozel-hukuk/"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M12 5 7 10l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dönem seçimi</span></a><a class="izu-pdf lg lg-press" href="/pdf/milletlerarasi-ozel-hukuk-vize-notlar.pdf" target="_blank" rel="noopener" aria-label="Ders notunu PDF olarak indir"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 3.5v9M6 9l4 4 4-4M4.5 16.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>PDF</span></a></div>
+
+<h1 id="milletleraras-ozel-hukuk-ders-notu">Milletlerarası Özel Hukuk — Ders Notu</h1>
+<div class="izu-ust">
+<nav class="izu-sekmeler lg" aria-label="Bölümler">
+<a class="lg-press" href="/milletlerarasi-ozel-hukuk/vize/" aria-current="page">Notlar</a>
+<a class="lg-press" href="/milletlerarasi-ozel-hukuk/vize/cikmislar/">Çıkmışlar</a>
+<a class="lg-press" href="/milletlerarasi-ozel-hukuk/vize/pratikler/">Pratikler</a>
+</nav>
+<nav class="izu-donem" aria-label="Dönem">
+<a class="lg-press" href="/milletlerarasi-ozel-hukuk/final/" data-bos="1">Final</a>
+<a class="lg-press" href="/milletlerarasi-ozel-hukuk/vize/" aria-current="page">Vize</a>
+</nav></div>
+
+<p><em>Kitaptaki başlık hiyerarşisine birebir paralel özet (yalnızca ana metin) · MÖHUK = 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun</em></p>
+<h2 id="birinci-bolum-milletleraras-ozel-hukukun-genel-esaslar">Birinci Bölüm — Milletlerarası Özel Hukukun Genel Esasları</h2>
+<h3 id="i-milletleraras-ozel-hukuk-kavram-ve-icerigi">I. “Milletlerarası Özel Hukuk” Kavramı ve İçeriği</h3>
+<h4 id="a-genel-olarak">A- Genel Olarak</h4>
+<p>Günümüzün küreselleşen dünyasında borçlar, aile, miras, eşya, iş ve fikri haklar gibi alanlarda her gün sayısız yabancılık unsuru taşıyan özel hukuk ilişkisi kurulmaktadır. Yabancı unsurlu özel hukuk ilişkisi, şahsi (örn. taraflardan biri yabancı), coğrafi (örn. işlem yurtdışında yapılmış) veya konu (örn. mal yurtdışında) itibariyle yabancı bir hukuk sistemiyle irtibatı olan ilişkidir. Milletlerarası Özel Hukuk (MÖH) de öncelikle bu ilişkileri yöneten maddi hukuk kurallarının bütünüdür.</p>
+<p>MÖH alanını düzenleyen maddi hukuk kuralları dört gruptur: (1) Maddi MÖH kuralları, (2) Doğrudan uygulanan kurallar, (3) Milletlerarası ticari örf-âdet ve teamül (Lex Mercatoria), (4) Milletlerarası sözleşmeler.</p>
+<p>Ne var ki devletler arasında gerçek anlamda bir Milletlerarası Borçlar, Ticaret veya Medeni Kanun yoktur. Bu yüzden ilişkilerin çok büyük bölümü için doğrudan uygulanacak maddi kural bulunmaz.</p>
+<p>Bu boşluğu doldurmak için kanunlar ihtilâfı kuralları geliştirilmiştir. Bu kurallar ilişkiyi kendisi çözmez; sadece hangi ülkenin hukukunun uygulanacağını gösterir. Bu yüzden bunlara gösterici kurallar denir.</p>
+<h4 id="b-milletleraras-ozel-hukuk-alann-tanzim-eden-maddi-hukuk-kurallar">B- Milletlerarası Özel Hukuk Alanını Tanzim Eden Maddi Hukuk Kuralları</h4>
+<h5 id="1-maddi-milletleraras-ozel-hukuk-kurallar">1) Maddi Milletlerarası Özel Hukuk Kuralları</h5>
+<p>Bazen kanun koyucu, iç hukuktaki genel düzenlemeden ayrılarak sadece yabancı unsurlu ilişkilere uygulanmak üzere ayrı bir kural koyar. Yani aynı konu iç ilişkilerde bir kurala, yabancı unsurlu ilişkilerde başka bir kurala tâbidir. Bu türden, münhasıran yabancı unsurlu ilişkileri düzenleyen kural veya içtihatlara maddi MÖH kuralları denir.</p>
+<ul>
+<li><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:20">MÖHUK m.20</a>(3):</strong> “Türkiye'de bulunan mirasçısız tereke devlete kalır.” Yabancı unsurlu miraslarda mirasçısız kalan mallar doğrudan Türk Devletine geçer.</li>
+<li><strong>Nüfus Hizmetleri K. m.22(2):</strong> Eşlerden biri yabancıysa evlendirmeye sadece belediye evlendirme memurları ve nüfus müdürleri yetkilidir. İç evlenmelerdeki genel yetki kuralından ayrılan özel bir kuraldır.</li>
+<li><strong>Fransız hukuku:</strong> Altın klozu ve devletin tahkime gitmesi yasak olduğu hâlde, Fransız Yüksek Mahkemesi bunları sadece yabancı unsurlu sözleşmelerde geçerli saymıştır.</li>
+</ul>
+<p>Bu kurallar yerel hukuklarda nadiren ve istisnaen bulunur; milletlerarası ilişkilerin çok azını düzenler.</p>
+<h5 id="2-dogrudan-uygulanan-kurallar">2) Doğrudan Uygulanan Kurallar</h5>
+<p>Devlet, kendi organizasyonunu düzenlemek veya mali, ekonomik ve sosyal politikalarını gerçekleştirmek için kurallar koyar. Bu kurallar uygulanmazsa devlet politikasını hayata geçiremez; bu yüzden işlemin yabancı unsurlu olup olmadığına ve hangi hukukun yetkili olduğuna bakılmaksızın doğrudan uygulanır ve kişilerin sözleşme özgürlüğünü sınırlar.</p>
+<p><strong>Örnekler:</strong> TPKK ve döviz kontrol kuralları sözleşmelere şekil, süre, konu bakımından sınırlar getirir. Tapu K. m.35 gereği yabancının Türkiye'de taşınmaz edinmesi koşullara bağlıdır; taraflar bu koşulları aramayan bir hukuku seçerek kuralı devre dışı bırakamaz. GSM şirketlerine ara bağlantı ve roaming sözleşmesi yapma zorunluluğu da bu türdendir.</p>
+<p>Bu müdahalenin yoğunluğu devletin yapısına bağlıdır: devlet liberalleştikçe azalır, merkeziyetçi/totaliter oldukça artar.</p>
+<p>Bir kuralın bu nitelikte olup olmadığı normun amaç ve gayesine bakılarak belirlenir. Devletin mali, siyasi, sosyal veya ekonomik amaçlarını gerçekleştirmek için çıkarılmışsa doğrudan uygulanır; değilse kanunlar ihtilâfı kurallarının gösterdiği hukuk uygulanır.</p>
+<p><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:6">MÖHUK m.6</a>:</strong> Yetkili yabancı hukuk uygulanırken, konu Türk hukukunun doğrudan uygulanan bir kuralının kapsamına giriyorsa o kural uygulanır. Yabancı hukuk tamamen dışlanmaz; sadece bu kuralın kapsadığı konuyla sınırlı olarak uygulanmaz.</p>
+<p>Bu kuralların gücü <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:6">m.6</a>'dan değil, kendi mahiyetlerinden gelir; MÖHUK yürürlüğe girmeden önce de uygulanıyorlardı.</p>
+<h5 id="3-milletleraras-ticari-orf-adet-ve-teamul-milletleraras-ticaret-hukuku-lex-mercatoria">3) Milletlerarası Ticari Örf-Âdet ve Teamül (Milletlerarası Ticaret Hukuku – Lex Mercatoria)</h5>
+<p>Milletlerarası ticaret camiası, ticaret hayatının ihtiyaçlarından doğan pek çok kod, genel şart, örf-âdet ve teamül geliştirmiştir. Bunlar maddi hukuk kurallarıdır ve uluslararası ticari sözleşmelerde yaygın şekilde uygulanır. Önemli bir kısmı ticari kuruluşlarca yazılı hâle getirilmiştir (kodifikasyon).</p>
+<p>Bu kurallar özellikle tahkimde doğrudan uygulanır. Çünkü hakemlerin, devlet hâkimleri gibi bağlı oldukları bir lex fori'leri ve uygulamak zorunda oldukları bir kanunlar ihtilâfı sistemleri yoktur. Ayrıca tahkim kuralları da buna izin verir (MTO Tahkim Kuralları m.21, MTK m.12(C): hakemler sözleşme hükümleriyle birlikte ticari örf-âdet ve teamülleri dikkate alır).</p>
+<ul>
+<li><strong>INCOTERMS:</strong> FOB, CIF gibi terimlerin anlamını belirler. Taraflar sadece terimi sözleşmeye yazarak malın teslim şeklini, riskin ve masrafların hangi andan itibaren kime ait olacağını kararlaştırmış olur.</li>
+<li><strong>Akreditif Kuralları:</strong> Alıcının bankasına, mal bedelinin belirli belgeler ibraz edilince satıcıya ödenmesi talimatı vermesi demek olan akreditif mekanizmasını ve bankaların sorumluluğunu düzenler.</li>
+</ul>
+<h5 id="4-milletleraras-sozlesmeler">4) Milletlerarası Sözleşmeler</h5>
+<p>Yabancı unsurlu ilişkilerin önemli bir kısmı, devletlerin taraf olduğu milletlerarası sözleşmelerdeki maddi kurallarla doğrudan düzenlenmiştir. Türkiye de bunların çoğuna taraftır.</p>
+<p><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2709&MevzuatTur=1&MevzuatTertip=5" data-a="anayasa:90">AY m.90</a>:</strong> Usulüne göre yürürlüğe konan milletlerarası anlaşmalar kanun hükmündedir; mahkemeler başta olmak üzere herkesçe doğrudan uygulanır. <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:1">MÖHUK m.1</a>(1) de Türkiye'nin taraf olduğu sözleşmeleri saklı tutar.</p>
+<p>Maddi hukuk sözleşmeleri ilişkiyi bizzat düzenler: CISG (milletlerarası mal satımı), Varşova / Montreal (hava taşıması), CMR (karayolu), COTIF (demiryolu) vb.</p>
+<p>Bazı sözleşmeler, kendilerinde hüküm bulunmayan konular için kanunlar ihtilâfı kuralı da içerir. Örn. Varşova Sözleşmesi müterafik kusur, zamanaşımının hesaplanması ve usul konularını davaya bakan mahkemenin hukukuna (lex fori) bırakmıştır.</p>
+<p>Bazı sözleşmeler ise hiç maddi kural içermez, sadece uygulanacak hukuku gösterir (örn. Nafaka Yükümlülüğüne Uygulanacak Kanuna Dair Anlaşma).</p>
+<p>Bu sözleşmeler sadece taraf devletlerde bağlayıcıdır; onaylayan devletin iç hukukunun parçası hâline gelir. Hakemler ise bunları, taraf olunup olunmadığına bakmadan milletlerarası ticaretin birincil kaynağı olarak uygulayabilir.</p>
+<h4 id="c-milletleraras-ozel-hukuk-iliskilerine-uygulanacak-maddi-hukuku-gosteren-kurallar">C- Milletlerarası Özel Hukuk İlişkilerine Uygulanacak Maddi Hukuku Gösteren Kurallar</h4>
+<h5 id="1-genel-olarak">1) Genel Olarak</h5>
+<p>Yukarıdaki maddi kurallar ancak çok sınırlı bir alanı (esasen uluslararası satım ve taşıma hukuku) düzenler ve çoğu sadece taraf devletler için geçerlidir. Ülkelerin hukuk kültür ve geleneklerindeki farklılıklar ortak bir medeni veya borçlar kanunu yapılmasına izin vermemektedir. Peki maddi kuralların düzenlemediği yabancı unsurlu ilişkiler hangi hukuka göre çözülecektir? İşte bu soruya kanunlar ihtilâfı kuralları cevap verir.</p>
+<p>Türk hukukunda bu kurallar <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:1">MÖHUK m.1</a>–39'da düzenlenmiştir; ayrıca MTK ve TTK'da da kanunlar ihtilâfı kuralları vardır.</p>
+<p><strong>Örnek – <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:19">MÖHUK m.19</a>:</strong> “Nafaka talepleri, nafaka alacaklısının mutad meskeni hukukuna tâbidir.” Kural nafakanın miktarını veya şartlarını söylemez; sadece hâkime “alacaklı hangi ülkede yaşıyorsa o ülkenin hukukunu uygula” der. Hâkime maddi çözümü değil, uygulanacak ülke hukukunu sunar.</p>
+<h5 id="2-milletleraras-ozel-hukukun-hakkaniyet-anlays-ve-gozettigi-menfaatler">2) Milletlerarası Özel Hukukun Hakkaniyet Anlayışı ve Gözettiği Menfaatler</h5>
+<p>Kanunlar ihtilâfı kurallarının temel amacı, uyuşmazlığa ve taraflara en sıkı ilişki içindeki hukukun uygulanmasını sağlamaktır. Buna Milletlerarası Özel Hukuk Hakkaniyeti denir. Burada önemli olan, en “mükemmel” maddi kurallara sahip hukuku değil, olayla en yakın bağı olan hukuku bulmaktır.</p>
+<p>Bunu yaparken, ilişkinin niteliğine göre farklı menfaatler öne çıkar:</p>
+<ul>
+<li><strong>Taraf menfaati:</strong> Özellikle aile ve şahsın hukukunda. Örnek: Türkiye'de yaşayan İranlı eşlerin boşanmasında İran hukuku en uygun hukuktur; eşler İran vatandaşıdır, nüfus kayıtları İran'dadır, o toplumun değerlerine daha yakındırlar ve verilen karar İran'da daha kolay tanınır. Bu yüzden <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:14">MÖHUK m.14</a>(1) eşlerin müşterek milli hukukunu uygular.</li>
+<li><strong>İşlem menfaati:</strong> İşlemin geçerli olarak ayakta tutulması (favor negotii). Örnek: İtalya'da yapılan bir evlenmenin şekline, Alman veya Fransız hukuku daha iyi kurallara sahip olsa bile, evlenmenin yapıldığı yer olarak İtalyan hukukunun uygulanması daha hakkaniyetlidir (bkz. <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:7">m.7</a>).</li>
+<li><strong>Devlet (otorite) menfaati:</strong> Doğrudan uygulanan kuralların gözettiği menfaattir.</li>
+<li><strong>Maddi hukuk hakkaniyeti:</strong> İstisnaen öne çıkar; yetkili yabancı hukuk kamu düzenine uymadığı için hâkim kendi hukukunu uygular.</li>
+</ul>
+<p>Uygulanan yabancı hukukun maddi çözümleri hâkime farklı veya tatmin edici gelmeyebilir; ancak kamu düzenine aykırı olmadıkça bu, kanunlar ihtilâfı hukukunun konusu değildir.</p>
+<h5 id="3-kanunlar-ihtilaf-kurallarnn-unsurlar-baglama-konusu-baglama-noktas">3) Kanunlar İhtilâfı Kurallarının Unsurları: Bağlama Konusu – Bağlama Noktası</h5>
+<h6 id="a-genel-olarak_1">a) Genel Olarak</h6>
+<p>Kanunlar ihtilâfı hukukunda özel hukuk alanları kategorilere ayrılmıştır ve her kategori için ayrı bir kural konmuştur. Her kanunlar ihtilâfı kuralı iki unsurdan oluşur:</p>
+<ul>
+<li><strong>Bağlama konusu:</strong> Kuralın düzenlediği soyut hukuki kategori (ehliyet, şekil, evlenme, boşanma, haksız fiil…).</li>
+<li><strong>Bağlama noktası:</strong> İlişkinin maddi veya hukuki bir unsurudur. Bağlama konusu bu unsur aracılığıyla belirli bir hukuka bağlanır (vatandaşlık, mutad mesken, haksız fiilin işlendiği yer…).</li>
+</ul>
+<p><strong>Örnek:</strong> <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:9">MÖHUK m.9</a>'a göre “Hak ve fiil ehliyeti ilgilinin milli hukukuna tâbidir.” Burada “hak ve fiil ehliyeti” bağlama konusu, “vatandaşlık” bağlama noktasıdır. Bir İtalyan'ın ehliyetli olup olmadığı İtalyan hukukuna göre belirlenir.</p>
+<p>Kanun koyucu bağlama noktasını rastgele seçmez; menfaatleri ve hukuk siyasetini dikkate alır. Örneğin Türkiye gibi çok sayıda vatandaşı yurtdışında yaşayan bir ülke, onlara kendi hukukunu uygulayabilmek için vatandaşlığı; çok yabancı barındıran ülkeler ise ikametgâh / mutad meskeni tercih edebilir.</p>
+<h6 id="b-milletleraras-ozel-hukuk-alannda-kullanlan-baslca-baglama-noktalar">b) Milletlerarası Özel Hukuk Alanında Kullanılan Başlıca Bağlama Noktaları</h6>
+<p><strong>(i) Vatandaşlık (Nationality)</strong></p>
+<p>Aile ve şahsın hukuku meselelerinde kural olarak kişinin vatandaşı olduğu devletin hukuku (lex patriae) uygulanır. Bunun sebebi, bu alanların ulusal kültür ve gelenekle çok yakından bağlantılı olmasıdır. Ayrıca vatandaşlığın tespiti, ikametgâh ve mutad meskene göre daha kolaydır ve vatandaşlık daha istikrarlı bir bağdır.</p>
+<p>MÖHUK'ta ehliyet, vesayet, gaiplik, nişanlanma, evlenme, boşanma ve evlât edinme konularında birinci sırada milli hukuk tercih edilmiştir (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:9">m.9</a>–18).</p>
+<p>Kişinin hangi devletin vatandaşı olduğu, vatandaşlığı iddia edilen devletin hukukuna göre belirlenir. Türk vatandaşlığı tartışmalıysa Türk hukukuna bakılır.</p>
+<ul>
+<li><strong>Vatansız veya mülteci ise (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:4">m.4</a>(a)):</strong> Milli hukuk tespit edilemeyeceğinden sırasıyla ikametgâh → mutad mesken → dava tarihinde bulunduğu ülke hukuku uygulanır.</li>
+<li><strong>Birden çok vatandaşlık varsa:</strong> Aralarında Türk vatandaşlığı varsa Türk hukuku (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:4">m.4</a>(b)); yoksa kişinin en sıkı ilişkide bulunduğu devletin hukuku uygulanır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:4">m.4</a>(c)). En sıkı ilişki tespit edilirken ikametgâh, mutad mesken ve işyeri gibi unsurlara bakılır.</li>
+</ul>
+<p><strong>(ii) İkametgâh (Yerleşim Yeri – Domicile/Residence)</strong></p>
+<p>İkametgâh, kişinin hayat faaliyetlerini yoğunlaştırdığı yerdir. Kişilerin sosyal ve kültürel olarak en sıkı bağlı oldukları yer çoğu zaman yaşadıkları ülke olduğundan, ikametgâh hukuku (lex domicilii) da çoğu durumda MÖH adaletini sağlar.</p>
+<p><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:19">TMK m.19</a>:</strong> İkametgâh, “kişinin sürekli kalma niyetiyle oturduğu yer”dir; kişinin aynı anda tek ikametgâhı olabilir.</p>
+<p>Sorun şudur: İkametgâh tamamen hukuki bir kavramdır ve her ülkede farklı anlaşılır (Kıta Avrupası ile Anglo-Amerikan domicile kavramı arasında ciddi fark vardır). Özellikle “oturma niyeti” unsuru, uygulanacak hukukun tespitini çok zorlaştırır.</p>
+<p>Bu nedenle yeni düzenlemeler ikametgâh yerine mutad meskeni tercih etmektedir. MÖHUK'ta da ikametgâh neredeyse terk edilmiş, sadece <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:4">m.4</a> ve <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:24">m.24</a>(4)'te kullanılmıştır.</p>
+<p>Tüzel kişilerde ise ikametgâh dolaylı önemini korur: tüzel kişilerin ehliyeti statüdeki idare merkezi, statü yoksa fiili idare merkezi hukukuna tâbidir (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:9">m.9</a>(4)-(5)).</p>
+<p><strong>(iii) Mutad Mesken (Habitual Residence)</strong></p>
+<p>Mutad mesken, kişinin fiilen yaşadığı ve hayatının merkezi olan yerdir. Kavram, La Haye Sözleşmeleri yoluyla yaygınlaşmıştır. Ortaya çıkışının sebebi bir uzlaşma ihtiyacıdır: Kıta Avrupası ülkeleri milli hukuku, Anglo-Amerikan ülkeleri ise yerleşim yerini kullanıyordu. Sözleşmelere daha çok devletin katılabilmesi için orta yol olarak mutad mesken benimsendi. Ayrıca yerleşim yerinin belirsizliği ve milli hukukun vatansız ve mültecilerde işe yaramaması da etkili olmuştur.</p>
+<p><strong>Unsurları:</strong> (1) Fiili bir oturma olmalıdır; (2) bu oturma, o yeri kişinin hayat ilişkilerinin merkezi yapacak kadar devamlılık göstermelidir. Mutad mesken hukuki bir kavram değil, fiili durumu yansıtan bir vakıadır.</p>
+<p>MÖHUK'ta aile hukukunda (vesayet, evlilik, boşanma, mal rejimi, soybağı, nafaka), sözleşmelerde (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:24">m.24</a> – karakteristik edim borçlusunun mutad meskeni) ve iş, tüketici, sigorta davalarında yetkili mahkemenin belirlenmesinde (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:44">m.44</a>–46) kullanılır.</p>
+<p>Çocuklar bakımından en önemli rolü 1980 La Haye Çocuk Kaçırma Sözleşmesi'ndedir. Sözleşmenin amacı, hukuka aykırı olarak götürülen çocuğun önceki mutad meskenine hemen iadesidir. Mutad mesken belirlenirken ebeveynlere değil çocuğun kendisine ve sosyal çevresine bakılır; yaşı ve olgunluğu önemlidir (3 aylık bebek annesine bağımlıdır, 15 yaşındaki çocuğun kendi çevresi olabilir). Sadece hangi ülkede daha çok gün geçirdiğine bakmak (“parmak hesabı”) doğru değildir.</p>
+<p><strong>(iv) Sair Bağlama Noktaları</strong></p>
+<p>Yukarıdakilerin dışında, ilişkinin niteliğine göre başka bağlama noktaları da kullanılır:</p>
+<ul>
+<li><strong>Eşya:</strong> Malın bulunduğu yer hukuku (lex rei sitae, <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:21">m.21</a>(1)); çünkü ayni haklarda aleniyet ancak böyle sağlanır. Taşınmakta olan mallarda varma yeri (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:21">m.21</a>(2)), uçak/gemi/tren gibi araçlarda sicil yeri (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:22">m.22</a>).</li>
+<li><strong>Sözleşmeler (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:24">m.24</a>):</strong> Önce tarafların seçtiği hukuk. Seçim yoksa sözleşmeyle en sıkı ilişkili hukuk uygulanır; bu da karineten karakteristik edim borçlusunun (örn. satımda satıcının) mutad meskeni, ticari faaliyette işyeri hukukudur.</li>
+<li><strong>Haksız fiil (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:34">m.34</a>):</strong> Fiilin işlendiği yer; zarar başka bir ülkede doğmuşsa zararın doğduğu yer; olay başka bir hukukla daha sıkı bağlantılıysa o hukuk.</li>
+<li><strong>Lex fori (davaya bakan hâkimin hukuku):</strong> Hâkimin en iyi bildiği hukuk olsa da sürekli ona başvurmak en uygun hukukun uygulanmasını engeller. Bu nedenle tali olarak kullanılır. Örnek: Yabancı hukuk tespit edilemezse (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:2">m.2</a>) veya boşanmada eşlerin ortak vatandaşlığı ve ortak mutad meskeni yoksa (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:14">m.14</a>) Türk hukuku uygulanır.</li>
+</ul>
+<h6 id="c-baglama-noktalarnn-vasflandrlmas">c) Bağlama Noktalarının Vasıflandırılması</h6>
+<p>İkametgâh, mutad mesken, ifa yeri gibi kavramlar her ülkede aynı anlama gelmez. Peki kural “ikametgâh hukuku uygulanır” diyorsa, ikametgâh hangi ülkenin anlayışına göre belirlenecektir? Buna bağlama noktasının vasıflandırılması sorunu denir.</p>
+<p><strong>Çözüm:</strong> Kavram, içinde yer aldığı (ait olduğu) hukuka göre yorumlanır. Türk kanunlar ihtilâfı kuralındaki kavram Türk hukukuna göre anlaşılır.</p>
+<p>Ancak yabancı hukuk kendi kanunlar ihtilâfı kuralıyla başka bir hukuka gönderiyorsa (atıf), oradaki kavram o yabancı hukuka göre yorumlanır. <strong>Örnek:</strong> Türkiye'de yaşayan İngiliz koca hakkında hacir davasında <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:10">MÖHUK m.10</a> gereği İngiliz hukukuna gidilir. İngiliz hukuku “ikamet edilen ülke hukuku uygulanır” der. Buradaki “ikametgâh” kavramı İngiliz hukukuna göre belirlenir.</p>
+<h6 id="d-baglama-noktalarnn-degistirilmesinden-kaynaklanan-meseleler-statu-degisikligi-conflit-mobile">d) Bağlama Noktalarının Değiştirilmesinden Kaynaklanan Meseleler: Statü Değişikliği (Conflit Mobile)</h6>
+<p>Kişiler vatandaşlıklarını, ikametgâhlarını, mutad meskenlerini değiştirebilir; taşınır mallar da başka ülkeye götürülebilir. Bağlama noktası değişince uygulanacak hukuk da değişebilir. Bu durumda hangi andaki bağlama noktasına bakılacağı sorununa statü değişikliği (conflit mobile) denir.</p>
+<ul>
+<li><strong>Genel kural – <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:3">m.3</a>:</strong> Vatandaşlık, ikametgâh veya mutad meskene göre belirlenen hallerde, aksine hüküm yoksa dava tarihindeki durum esas alınır.</li>
+<li><strong>İstisnalar (özel kurallar):</strong> Nişanlanma ve evlenme ehliyetinde nişanlanma/evlenme ânındaki (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:12">m.12</a>–13), soybağında çocuğun doğum ânındaki (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:16">m.16</a>) milli hukuk. Ayrıca <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:9">m.9</a>(3)'e göre milli hukuka göre kazanılmış erginlik, vatandaşlık değişse de kaybolmaz.</li>
+<li><strong>Diğer bağlama noktaları:</strong> Taşınır mallarda işlem ânındaki bulunma yeri esastır ve mal başka ülkeye götürülse de kazanılmış haklar korunur (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:21">m.21</a>). Sözleşmelerde karakteristik edim borçlusunun sözleşme kurulduğu andaki mutad meskeni esas alınır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:24">m.24</a>(4)).</li>
+</ul>
+<p>İşlemin yapıldığı yer veya haksız fiilin işlendiği yer gibi bağlama noktaları doğası gereği değişmez; bunlarda statü değişikliği sorunu doğmaz.</p>
+<h3 id="ii-metodolojik-olarak-kanunlar-ihtilaf-kurallarnn-isleyisi-ve-bu-isleyis-esnasnda-ortaya-ckan-sorunlar">II. Metodolojik Olarak Kanunlar İhtilâfı Kurallarının İşleyişi ve Bu İşleyiş Esnasında Ortaya Çıkan Sorunlar</h3>
+<h4 id="a-vasflandrma-classification">A- Vasıflandırma (Classification)</h4>
+<p>Kanunlar ihtilâfı kuralları “boşanma”, “nişanlanma”, “menkul miras”, “haksız fiil” gibi genel kavramlarla çalışır. Ancak bu kavramların içeriği her hukukta aynı değildir. Davaya bakan hâkimin hukuku (lex fori) ile esasa uygulanacak yabancı hukuk (lex causae) aynı ilişkiyi farklı kategorilere koyabilir. Bu durumda ilişkinin hangi hukuka göre nitelendirileceği sorunu ortaya çıkar. Buna vasıflandırma sorunu denir.</p>
+<p><strong>Örnek (zamanaşımı):</strong> Zamanaşımı Türk hukukunda maddi, İngiliz hukukunda usul kurumudur. Hangi nitelendirme esas alınırsa ona göre ya İngiliz ya da Türk zamanaşımı süresi uygulanır.</p>
+<p><strong>Örnek (nişan):</strong> İstanbul'da yaşayan Fransız nişanlılardan kadın, hakaret sebebiyle nişanın bozulduğunu ileri sürerek tazminat davası açar.</p>
+<ul>
+<li>Türk hukukuna göre nişanlanma aile hukuku konusudur → <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:12">MÖHUK m.12</a> → müşterek milli hukuk → Fransız hukuku uygulanır.</li>
+<li>Fransız hukukuna göre nişanın bozulması haksız fiildir → <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:34">m.34</a> → fiilin işlendiği yer → Türk hukuku uygulanır.</li>
+</ul>
+<p><strong>Çözüm yolları:</strong> Lex fori çözümü (hâkim kendi hukukuna göre nitelendirir) ve lex causae çözümü (esasa uygulanacak hukuka göre nitelendirilir). Uygulamada lex fori tercih edilir. Bu yöntemler kanunda yazılı değildir; hâkimin hakkaniyete uygun karar vermesine yardım eden doktriner yöntemlerdir.</p>
+<h4 id="b-atf-renvoi">B- Atıf (Renvoi)</h4>
+<p>Türk kanunlar ihtilâfı kuralı yabancı bir hukuku gösterdiğinde, “yabancı hukuk”tan ne anlaşılacaktır? Sadece o ülkenin maddi hukuku mu, yoksa o ülkenin kanunlar ihtilâfı kuralları da mı? Eğer yabancı ülkenin kanunlar ihtilâfı kuralları da dikkate alınırsa, bu kurallar meseleyi başka bir hukuka gönderebilir. Buna atıf sorunu denir.</p>
+<ul>
+<li><strong>Atıf:</strong> Türk kuralının yabancı hukuku yetkili kılması.</li>
+<li><strong>İade atıf:</strong> Yabancı hukukun kanunlar ihtilâfı kuralının meseleyi Türk hukukuna geri göndermesi.</li>
+<li><strong>Devam eden atıf:</strong> Yabancı hukukun meseleyi üçüncü bir devletin hukukuna göndermesi.</li>
+</ul>
+<p><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:2">MÖHUK m.2</a>(3):</strong> Atıf sadece kişinin hukuku ve aile hukuku ihtilaflarında dikkate alınır ve gönderilen hukukun maddi hükümleri uygulanır. Yani bu alanlarda hâkim önce yabancı ülkenin kanunlar ihtilâfı kurallarına bakmak zorundadır.</p>
+<p><strong>Örnek (iade atıf):</strong> Türkiye'de yaşayan İngiliz vatandaşı hakkında hacir davası açılır. <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:10">MÖHUK m.10</a> → İngiliz hukuku. İngiliz kanunlar ihtilâfı kuralı → ikametgâh hukuku → Türk hukuku. Hâkim Türk Medeni Kanunu'nu uygular. Kişi İspanya'da yaşasaydı İspanyol hukuku uygulanacaktı (devam eden atıf).</p>
+<p><strong>Örnek (Yargıtay):</strong> Türkiye'de yaşayan ABD vatandaşı eşlerin boşanmasında yerel mahkeme, ABD hukukunun Türk hukukuna atıf yapıp yapmadığını araştırmadan doğrudan Türk hukukunu uygulamıştır. Yargıtay bu kararı bozmuştur.</p>
+<p>Türk kuralı zaten Türk hukukunu gösteriyorsa atıf söz konusu olmaz; doğrudan Türk maddi hukuku uygulanır.</p>
+<p><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5" data-a="ttk:766">TTK m.766</a>:</strong> Kambiyo senedi ile borçlanma ehliyeti milli hukuka tâbidir; o hukuk başka bir hukuka gönderiyorsa o uygulanır. Burada da atıf kabul edilmiştir.</p>
+<p><strong>Atfın uygulanmadığı haller:</strong></p>
+<ul>
+<li><strong>Hukuk seçimi:</strong> Taraflar bir hukuku seçtiğinde o ülkenin maddi hukukunu düşünmüşlerdir. Aksi hâlde hiç seçmedikleri bir hukuk uygulanmış olur. Bu yüzden aksi açıkça kararlaştırılmadıkça seçilen hukukun maddi hükümleri uygulanır (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:2">m.2</a>(4), MTK m.12(C)).</li>
+<li><strong>Belirli sonucu amaçlayan kurallar:</strong> Örn. soybağına ilişkin kuralın amacı soybağını kuracak bir maddi hukuka ulaşmaktır. Böyle bir hukuka ulaşıldığında artık onun kanunlar ihtilâfı kurallarına bakılmaz.</li>
+<li><strong>Milletlerarası sözleşmeler:</strong> Aksi açıkça yazılmadıkça gösterilen hukuk maddi hukuk olarak anlaşılır.</li>
+</ul>
+<h4 id="c-yabanc-hukukun-tatbiki">C- Yabancı Hukukun Tatbiki</h4>
+<p>Türk mahkemelerinde aslolan Türk hukukunun uygulanmasıdır; yabancı hukukun uygulanması, MÖH kuralları sayesinde mümkün olan istisnai bir durumdur. Ancak bir kanunlar ihtilâfı kuralı yabancı hukuku gösteriyorsa, bu o davada yabancı hukukun uygulanmasının daha doğru ve adil olduğu anlamına gelir. Bu yüzden hâkimin doğrudan kendi hukukunu uygulaması, kanunlar ihtilâfı kurallarının açık ihlalidir.</p>
+<p><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:2">MÖHUK m.2</a>:</strong> “(1) Hâkim, Türk kanunlar ihtilâfı kurallarını ve bu kurallara göre yetkili olan yabancı hukuku re'sen uygular. Hâkim, yabancı hukukun muhtevasının tespitinde tarafların yardımını isteyebilir. (2) Yabancı hukuk tüm araştırmalara rağmen tespit edilemezse Türk hukuku uygulanır.”</p>
+<ul>
+<li><strong>Yabancı hukukun niteliği:</strong> Türk sisteminde yabancı hukuk bir hukuktur; Anglo-Amerikan sistemde olduğu gibi tarafın ispat etmesi gereken bir vakıa değildir. Bu yüzden tarafların talebine gerek olmadan hâkim tarafından uygulanır.</li>
+<li>Yabancı hukuk, ait olduğu ülkede nasıl anlaşılıyor ve uygulanıyorsa öyle uygulanır (yönetmelikleri, içtihatları ve doktriniyle birlikte). Hâkim o ülkenin hâkimi gibi davranır.</li>
+<li><strong>Bağlama vakıalarının ispatı:</strong> Yabancı hukuku uygulanabilir kılan vatandaşlık, mutad mesken, haksız fiilin işlendiği yer gibi olgular birer maddi vakıadır. Usul hukukumuzda hâkim vakıaları re'sen araştıramaz. Bu yüzden bunları yabancı hukukun uygulanmasını isteyen taraf ispatlar. Örnek: Mülkiyete yabancı hukukun uygulanmasını isteyen, malın işlem anında yabancı ülkede bulunduğunu ispatlamalıdır.</li>
+<li><strong>İstisna:</strong> Boşanma, nüfus, gaiplik gibi kamu düzenini ilgilendiren ve araştırma ilkesinin geçerli olduğu davalarda hâkim bu vakıaları da re'sen araştırır.</li>
+<li>“Hâkim hukuku bilir” (iura novit curia) kuralı sadece Türk hukuku için geçerlidir; hâkimin yabancı hukuku da bildiği varsayılamaz. Tarafların yardımı sadece yardımcı niteliktedir; yabancı hukuku bulma görevi hâkimdedir ve taraflar yardım etmese de devam eder.</li>
+<li><strong>Yabancı hukukun temini:</strong> Yabancı Hukuk Hakkında Bilgi Edinilmesine Dair Avrupa Sözleşmesi, Adalet ve Dışişleri Bakanlıkları, elçilik ve konsolosluklar, bilirkişi, hukuki mütalâa, hukuk fakülteleri.</li>
+<li><strong>Tespit edilemezse:</strong> Günümüz iletişim imkânlarıyla bu durum nadirdir; çoğu zaman hâkimin kullandığı yolların eksikliğinden kaynaklanır. Örn. diplomatik ilişkilerin kesilmesi hâlinde gerçekten imkânsız hâle gelebilir ve Türk hukuku uygulanır.</li>
+<li><strong>Bozma sebebi:</strong> Davanın yabancı unsuru göz ardı edilip doğrudan Türk hukukuyla karara bağlanması, MÖHUK'un uygulanmaması demektir ve bozma sebebidir (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5" data-a="hmk:371">HMK m.371</a>(1)(a)). Yazara göre yabancı hukukun yanlış veya eksik uygulanması da bozma sebebidir. Uygulama da bu yöndedir: Yargıtay, Yugoslav Medeni Kanunu'nun “terk” hükmünü yanlış uygulayan kararı bozmuştur.</li>
+</ul>
+<h4 id="d-kamu-duzeni-public-policy">D- Kamu Düzeni (Public Policy)</h4>
+<p>Kanunlar ihtilâfı kuralları soyut bağlama noktalarıyla çalıştığı için, hangi ülkenin hukukunun uygulanacağı önceden bilinmez. Uygulanacak hukuk hâkimin hukukundan çok daha gelişmiş olabileceği gibi, temel hakları ihlal eden ilkel bir hukuk da olabilir. Yani yabancı hukuk hâkim için çoğu zaman bir “sürpriz”dir. Bu yüzden yabancı hukuk her zaman hâkimin hukukundaki kamu düzeni süzgecinden geçirilir.</p>
+<p><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:5">MÖHUK m.5</a>:</strong> “Yetkili yabancı hukukun belirli bir olaya uygulanan hükmünün Türk kamu düzenine açıkça aykırı olması hâlinde, bu hüküm uygulanmaz; gerekli görülen hallerde, Türk hukuku uygulanır.”</p>
+<p><strong>Kamu düzeni neyi kapsar?</strong> Hukuk sisteminin temel prensipleri, anayasanın temel ilkeleri ve toplumun örf-âdet ve ahlâk anlayışı. Yabancı hukukun uygulanmasıyla ortaya çıkacak sonuç bu değerler karşısında tahammül edilemez ise yabancı hukuk uygulanmaz. Buna kamu düzeninin menfi (olumsuz) etkisi denir.</p>
+<ul>
+<li><strong>Örnek:</strong> Türkiye'de yaşayan bir ABD'li üvey kızıyla veya bir Alman yeğeniyle evlenmek ister. <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:13">MÖHUK m.13</a>'e göre milli hukukları uygulanır ve bu hukuklar evliliğe izin verir. Ancak sonuç Türk toplumunun ahlâk anlayışıyla açıkça çeliştiği için evlenme reddedilir.</li>
+<li><strong>Örnek:</strong> Apartheid döneminde İstanbul'da evlenen siyah-beyaz eşlerin evliliğinin Güney Afrika hukukuna göre geçersiz sayılması istenirse, bu hukuk ırk ayrımını yasaklayan <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2709&MevzuatTur=1&MevzuatTertip=5" data-a="anayasa:10">AY m.10</a>'a açıkça aykırı olduğundan uygulanmaz.</li>
+</ul>
+<p><strong>İstisnai karakter:</strong> MÖH'ün varlık sebebi zaten hukuklar arasındaki farklılıklardır. Farklı olmak, kamu düzenine aykırı olmak demek değildir; aksi hâlde bütün dünyanın hukukunun bizimkiyle aynı olmasını istemiş oluruz. Bakılacak olan, yabancı hukukun uygulanmasıyla ortaya çıkacak somut sonuçtur. Maddedeki “açıkça” kelimesi de müdahaleyi en aza indirmek içindir.</p>
+<p><strong>Türkiye ile bağlantı:</strong> İlişki Türkiye ile ne kadar bağlantılıysa (taraflardan biri Türk ise, işlem Türkiye'de yapılıyorsa) kamu düzeni müdahalesi ihtimali o kadar artar. Örnek: İran'da yapılmış çok eşli evlilikte, Türkiye'de ölen kocanın eşlerinin mirasçılık talebi reddedilemez; ama koca ikinci evliliğini Türkiye'de yapmak isteseydi buna izin verilmeyebilirdi. Ancak temel hak ve özgürlükler söz konusuysa bağlantıya bakılmaz.</p>
+<p><strong>Yargıtay'ın hatalı yaklaşımı:</strong> Yargıtay birçok kararında nafaka, velâyet, faiz, zamanaşımı gibi alanları, içeriğine bakmadan kategorik olarak kamu düzeninden saymıştır. Türk hükmünün sadece emredici olması yabancı hukuku dışlamak için yeterli değildir. Örnek: Boşanan eşlere müşterek velâyet veren yabancı hukuk uzun süre kamu düzenine aykırı sayıldı. Yargıtay 2017'de bu görüşünü terk etti.</p>
+<p><strong>Müspet (olumlu) etki:</strong> Yabancı hüküm dışlandığında yerine Türk hukukunun vazgeçilmez kuralları uygulanır. Bunlar özellikle zayıf tarafı koruyan kurallardır. Örnek: <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5" data-a="ttk:122">TTK m.122</a>(4)'e göre acente, denkleştirme tazminatından önceden feragat edemez. Bu feragati geçerli sayan yabancı hukuk kamu düzenine aykırıdır ve TTK hükmü uygulanır.</p>
+<p><strong>Kanuna karşı hile:</strong> Taraflar, sırf işlerine gelen hukukun uygulanması için bağlama noktasını değiştirebilir (örn. vatandaşlığını veya ikametgâhını değiştirmek, malı başka ülkeye götürmek). Bu konuda özel bir düzenleme yoktur. Hile tek başına kamu düzenini ihlal etmez; nihai sonucun tahammül edilemez olup olmadığına bakılır. Ayrıca vatandaşlık ve ikamet değişikliği kamu makamlarının iznine bağlı olduğundan hile pratikte zor ispatlanır.</p>
+<p><strong>Kamu düzeni ile doğrudan uygulanan kurallar arasındaki fark:</strong> İkisinde de sonuçta Türk hukuku uygulanabilir. Ancak kamu düzeni, yabancı hukuk uygulanırken devreye girip onu engeller. Doğrudan uygulanan kurallar ise kanunlar ihtilâfı kurallarının ve yabancı hukukun uygulanmasını baştan engeller.</p>
+<h4 id="e-onsorun-incidental-question">E- Önsorun (Incidental Question)</h4>
+<p>Bazen mahkeme asıl uyuşmazlığı çözmeden önce, ona bağlı başka bir yabancı unsurlu meseleyi çözmek zorunda kalır. Örneğin: Nafaka davasında babalık itiraz edilirse, nafaka (asıl sorun) için önce baba ile çocuk arasında nesep bağı olup olmadığı (önsorun) çözülmelidir. Miras davasında sağ kalan eşin mirasçı olup olmadığı da evliliğin geçerliliğine bağlıdır. Sorun, bu önsorunun hangi hukuka göre çözüleceğidir.</p>
+<ul>
+<li><strong>Lex fori yöntemi:</strong> Önsorun bağımsız bir mesele gibi ele alınır ve hâkimin kendi kanunlar ihtilâfı kurallarının gösterdiği hukuka göre çözülür. Basit bir yöntemdir.</li>
+<li><strong>Lex causae yöntemi:</strong> Önsorun asıl meselenin bir parçası sayılır ve asıl meseleye uygulanan yabancı hukukun kanunlar ihtilâfı kurallarının gösterdiği hukuka göre çözülür. Kararların uluslararası uyumunu hedefler.</li>
+</ul>
+<p><strong>Örnek:</strong> Türk kadınla evli ABD'li koca ölür. Mirasçı olduğunu iddia eden evlâtlığın ABD'de yapılan evlât edinmesinde eşin rızası alınmamıştır.</p>
+<ul>
+<li><strong>Lex fori:</strong> <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:18">MÖHUK m.18</a>(2) → eşlerin milli hukukları birlikte uygulanır → Türk hukuku eşin rızasını arar → evlât edinme geçersizdir, evlâtlık mirasçı olamaz.</li>
+<li><strong>Lex causae:</strong> Menkul miras → <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:20">m.20</a> → ABD hukuku. ABD'nin kanunlar ihtilâfı kuralı → ortak ikametgâh hukuku (ABD) → rıza aranmaz → evlâtlık mirasçıdır.</li>
+</ul>
+<p>İki yöntem aynı hukuku gösteriyorsa ortada bir önsorun ihtilâfı yoktur. Yazara göre mahkeme, işlemi ayakta tutacak ve hakkaniyete hizmet edecek yöntemi seçebilir.</p>
+<p>Nafaka Sözleşmesi önsorunu lex causae yöntemiyle çözer: kimden nafaka istenebileceği (ve nesep) nafakaya uygulanan hukuka göre belirlenir.</p>
+<ul>
+<li><strong>Önsorun hakkında yabancı mahkeme kararı varsa:</strong> Karar Türk mahkemesinde kesin delil olarak kullanılabilir (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:58">MÖHUK m.58</a>). Ya da ayrı bir tanıma davası açılır ve asıl dava bu davanın sonucunu bekler (HMK m.165).</li>
+<li><strong>Statü (yenilik doğurucu) kararları:</strong> Bu kararlar (örn. bir şirketin feshi) tanınmaya gerek olmadan geçerlidir; sadece ispat edilmeleri yeterlidir. Ancak bu kararla Türkiye'de nüfus veya sicil kaydı değiştirilmek isteniyorsa tanıma kararı veya ayrı bir dava gerekir. Örnek: Alman eşinden Almanya'da boşanan Türk kadın, bunu nüfusa tanıma kararıyla işletir.</li>
+<li><strong>Usul hukukunun sınırı:</strong> Önsorun başka bir mahkemenin görevindeyse (örn. sulh hukuk mahkemesindeki mirasçılık belgesi davasında soybağı sorunu aile mahkemesinin görevindedir), mahkeme bu konuda karar veremez ve bekletici mesele yapar. Bu durumda asıl meselenin hukuku henüz belirlenmediğinden lex causae yöntemi kullanılamaz.</li>
+</ul>
+<h2 id="ikinci-bolum-kanunlar-ihtilaf-kurallar">İkinci Bölüm — Kanunlar İhtilâfı Kuralları</h2>
+<h3 id="i-genel-kanunlar-ihtilaf-kurallar">I. Genel Kanunlar İhtilâfı Kuralları</h3>
+<h4 id="a-hukuki-islemlerin-sekli">A- Hukuki İşlemlerin Şekli</h4>
+<h5 id="1-genel-olarak_1">1) Genel Olarak</h5>
+<p>Hukuki işlemin şekli, irade beyanının dış görünüşüdür (yazılı olması, el yazısıyla yazılması vb.). Şekil kuralları iki türlü karşımıza çıkar:</p>
+<ul>
+<li><strong>Geçerlilik şekli (maddi hukuk):</strong> Şekle uyulmazsa işlem geçersizdir. Örn. kefalet sözleşmesinin yazılı yapılması ve miktar ile tarihin kefilin el yazısıyla yazılması (BK m.583).</li>
+<li><strong>İspat şekli (usul hukuku):</strong> Şekil sadece ispat için gereklidir. Örn. belirli bir miktarın üzerindeki işlemlerin senetle ispatı (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5" data-a="hmk:200">HMK m.200</a>).</li>
+</ul>
+<p>İspat şekli milletlerarası usul hukukunu ilgilendirir ve orada hâkimin hukuku (Türk hukuku) esastır. Bu nedenle MÖHUK'taki şekil kuralları, aksi belirtilmedikçe geçerlilik şekline ilişkindir.</p>
+<h5 id="2-hukuki-islemlerin-sekline-iliskin-genel-kanunlar-ihtilaf-kural">2) Hukuki İşlemlerin Şekline İlişkin Genel Kanunlar İhtilâfı Kuralı</h5>
+<p><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:7">MÖHUK m.7</a>:</strong> Hukuki işlemler, yapıldığı yer hukukunun (locus regit actum) veya işlemin esasına uygulanan hukukun (lex causae) şekil kurallarına uygun olarak yapılabilir.</p>
+<p>Bu iki bağlama noktası seçimlik (alternatif) uygulanır. Amaç, işlemin şekil yüzünden geçersiz olmasını önlemek ve onu ayakta tutmaktır (favor negotii). Yani işlem bu hukuklardan herhangi birine göre şeklen geçerliyse, diğerine göre geçersiz olsa bile Türk hukuku bakımından geçerlidir. Şekle uygulanacak hukukta atıf dikkate alınmaz (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:7">m.7</a>).</p>
+<p>Uygulanacak hukuk; işlemin bir şekle tâbi olup olmadığını, şekil şartlarını ve şekle uyulmamasının sonuçlarını belirler. Bir hususun şekle ilişkin olup olmadığı ise lex fori'ye göre vasıflandırılır.</p>
+<h5 id="3-hukuki-islemlerin-sekline-iliskin-ozel-kanunlar-ihtilaf-kurallar">3) Hukuki İşlemlerin Şekline İlişkin Özel Kanunlar İhtilâfı Kuralları</h5>
+<p>Genel kuralın yanında bazı işlemler için özel şekil kuralları vardır: evlenme (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:13">m.13</a>(2)), ölüme bağlı tasarruflar (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:20">m.20</a>(4)), taşınmazlar üzerindeki ayni haklar (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:21">m.21</a>(4)), tüketici sözleşmeleri (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:26">m.26</a>(3)) ve kambiyo senetleri (TTK).</p>
+<h4 id="b-zamanasm">B- Zamanaşımı</h4>
+<p>Zaman geçtikçe bir alacağı doğuran ilişki unutulur, deliller kaybolur. Yıllar sonra böyle bir alacağın istenmesi hukuk barışını ve güvenliğini bozar. Bu yüzden hukuk düzenleri, belli süre içinde harekete geçmeyen alacaklının alacağının zamanaşımına uğrayacağını öngörür. Türk hukukunda zamanaşımı alacağı sona erdirmez; borçluya def'i imkânı verir. Süreler ülkeden ülkeye farklıdır (Türk hukukunda genel süre 10 yıl, Alman hukukunda 3 yıl).</p>
+<p>Bazı hukuk sistemleri zamanaşımını usul kurumu sayıp lex fori'ye bağlar. Türk hukukunda ise zamanaşımı bir maddi hukuk meselesidir.</p>
+<p><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:8">MÖHUK m.8</a>:</strong> Zamanaşımı, hukuki işlem veya ilişkinin esasına uygulanan hukuka (lex causae) tâbidir. Örn. sözleşmeden doğan alacak sözleşmeye uygulanan hukuka, haksız fiilden doğan alacak haksız fiile uygulanan hukuka göre zamanaşımına uğrar.</p>
+<p>Bu hukuk zamanaşımının süresini, başlangıcını, kesilmesini, durmasını ve sona ermesini belirler.</p>
+<ul>
+<li><strong>TTK:</strong> Kambiyo senetlerinde başvurma hakkı için süreler keşide yeri hukukuna, çekin ibraz süresi ise ödeneceği ülke hukukuna tâbidir.</li>
+<li><strong>Kamu düzeni:</strong> Yabancı hukuktaki sürenin Türk hukukundan farklı olması tek başına aykırılık değildir. Ancak hiç süre öngörmeyen veya aşırı uzun süre öngören bir hukuk aykırı olabilir. Örnek: Yargıtay, ödünç ilişkisine uygulanacak Alman hukukundaki 30 yıllık süreyi kamu düzenine aykırı bulmuş ve Türk hukukundaki 10 yıllık süreyi uygulamıştır.</li>
+<li><strong>Karıştırılmaması gerekenler:</strong> Tenfiz edilmiş bir yabancı ilâmın icrası ilâm zamanaşımına (10 yıl) tâbidir, <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:8">m.8</a>'e değil. Kazandırıcı zamanaşımı ise ayni hakkın kazanılmasıyla ilgili olduğundan ayni hak statüsüne (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:21">m.21</a>) tâbidir.</li>
+</ul>
+<h3 id="ii-ozel-kanunlar-ihtilaf-kurallar">II. Özel Kanunlar İhtilâfı Kuralları</h3>
+<h4 id="a-sahsn-hukukuna-iliskin-kanunlar-ihtilaf-kurallar">A- Şahsın Hukukuna İlişkin Kanunlar İhtilâfı Kuralları</h4>
+<h5 id="1-ehliyet">1) Ehliyet</h5>
+<p>Yabancı unsurlu işlemlerde hukuki güvenlik, farklı ülkelerden olan tarafların ehliyetli olup olmadıklarının bilinmesine bağlıdır. Bu yüzden ehliyet konusu büyük önem taşır. MÖHUK'ta hak ve fiil ehliyeti <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:9">m.9</a>'da, vesayet ve kısıtlılık <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:10">m.10</a>'da, gaiplik ve ölmüş sayılma <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:11">m.11</a>'de düzenlenmiştir. Ehliyet bakımından gerçek kişiler ile tüzel kişiler ayrı ele alınmıştır.</p>
+<h6 id="a-gercek-kisiler">a) Gerçek Kişiler</h6>
+<p><strong>(i) Kural</strong></p>
+<p>Gerçek kişilerin hak ehliyeti de fiil ehliyeti de ilgilinin milli hukukuna tâbidir (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:9">m.9</a>(1)). Yani bir yabancının ehliyetine ilişkin uyuşmazlıkta hâkim, o kişinin vatandaşı olduğu devletin hukukunu uygular.</p>
+<p><strong>(ii) Kuralın Uygulanma Alanı</strong></p>
+<p><strong><em>(aa) Hak Ehliyeti</em></strong></p>
+<p>Hak ehliyeti, kişinin hak ve borçlara sahip olabilme ehliyetidir. Başlangıcı, içeriği, sınırlandırılması ve sona ermesi milli hukuka tâbidir.</p>
+<p>Bunun pratik önemi büyüktür. <strong>Örnek:</strong> Türk hukukunda kişi, tam ve sağ doğmak şartıyla ana rahmine düştüğü andan itibaren hak ehliyetine sahiptir. İspanyol hukukunda ise doğumdan sonra 24 saat yaşaması gerekir. Anne karnındayken babası ölen ve doğduktan 10 saat sonra ölen çocuk, Türk hukukuna göre babasına mirasçı olur, İspanyol hukukuna göre olamaz.</p>
+<p>Taraf ehliyeti usul hukukuna ait bir kavram olsa da hak ehliyetine bağlı olduğu için (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5" data-a="hmk:50">HMK m.50</a>) aynı hukuka tâbidir.</p>
+<p>Cinsiyet, ırk, din veya esaret gibi nedenlerle hak ehliyetini sınırlayan bir yabancı hukuk, kamu düzeni (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:5">m.5</a>) engeline takılır.</p>
+<p><strong>Gaiplik ve ölmüş sayılma (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:11">m.11</a>):</strong> Hak ehliyetini sona erdirdiği için öncelikle milli hukuka tâbidir. Milli hukuka göre karar verilemiyorsa ve kişinin malları Türkiye'de ise ya da eşi veya mirasçılarından biri Türk ise Türk hukuku uygulanır. Kişinin yabancı olması Türk mahkemesinin gaiplik kararı vermesine engel değildir.</p>
+<p><strong><em>(bb) Fiil Ehliyeti</em></strong></p>
+<p>Fiil ehliyeti, kişinin kendi fiilleriyle hak edinip borç altına girebilme ehliyetidir. Başlangıcı, dereceleri, içeriği ve kısıtlanması milli hukuka tâbidir. Örn. Türk hukukunda fiil ehliyeti için ergin olmak, ayırt etme gücüne sahip olmak ve kısıtlı olmamak gerekir (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5" data-a="tmk:10">TMK m.10</a>).</p>
+<p>Dava ehliyeti de fiil ehliyetine bağlı olduğundan (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5" data-a="hmk:51">HMK m.51</a>) aynı hukuka tâbidir.</p>
+<p><strong>Vesayet ve kısıtlılık (<a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:10">m.10</a>):</strong> Fiil ehliyetini sınırladığı için kişinin hacir altına alınma veya bundan kurtulma sebepleri öncelikle milli hukuka tâbidir. Milli hukuka göre karar verilemiyorsa ve kişinin mutad meskeni Türkiye'de ise ya da kişi hapis, tedavi gibi sebeplerle zorunlu olarak Türkiye'de bulunuyorsa Türk hukuku uygulanır. Vesayetin yürütülmesine ilişkin diğer bütün konular (vesayetin yönetimi: kısıtlının bakımı, temsili, mallarının yönetimi) ve kayyımlık ise doğrudan Türk hukukuna tâbidir.</p>
+<p>Bir işlem için fiil ehliyetinin gerekip gerekmediğini ise o işlemin esasına uygulanan hukuk belirler. Nişanlanma, evlenme ve evlât edinme ehliyeti için özel kurallar vardır. <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5" data-a="ttk:766">TTK m.766</a>'ya göre kambiyo senedi ile borçlanma ehliyeti de milli hukuka tâbidir.</p>
+<p><strong>(iii) İşlem Güvenliği Prensibi</strong></p>
+<p>Milli hukuk kuralı bazen karşı tarafı mağdur edebilir; çünkü kişi bir başka ülkede işlem yaparken karşı taraf onun milli hukukunu bilemez. İşlem güvenliği prensibi bu sorunu çözer.</p>
+<p><strong>Lizardi kararı (1861):</strong> 21 yaşındaki Meksikalı Lizardi Paris'te mücevher almış, sonra Meksika hukukunda ergin olma yaşının 25 olduğunu ileri sürmüştür. Fransız Yüksek Mahkemesi, Fransız hukukunda ergin olma yaşının 21 olduğunu ve satıcının iyiniyetli olduğunu dikkate alarak sözleşmeyi geçerli saymıştır.</p>
+<p><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:9">MÖHUK m.9</a>(2):</strong> Milli hukukuna göre ehliyetsiz olan kişi, işlemi yaptığı ülkenin hukukuna göre ehil ise yaptığı işlemle bağlıdır.</p>
+<ul>
+<li><strong>İstisnalar:</strong> Aile hukuku, miras hukuku ve yabancı ülkedeki taşınmazlar üzerindeki ayni haklara ilişkin işlemlerde bu kural uygulanmaz.</li>
+<li>Kural sadece Türkiye'de yapılan işlemleri değil, hangi ülkede yapılırsa yapılsın tüm işlemleri korur.</li>
+<li>Kuralın uygulanması için karşı tarafın iyiniyetli olması gerekir; yani kişinin milli hukukuna göre ehliyetsiz olduğunu bilmemeli ve bilecek durumda olmamalıdır.</li>
+</ul>
+<p><strong>(iv) Statü Değişikliklerinin Etkisi</strong></p>
+<p><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:9">m.9</a>(3):</strong> Kişinin milli hukukuna göre kazandığı erginlik, vatandaşlığı değişse de sona ermez. Örnek: 18 yaşını doldurmuş bir Türk, erginlik yaşının 21 olduğu bir ülkenin vatandaşlığına geçse de ergin sayılmaya devam eder.</p>
+<p>Kural sadece kazanılmış erginliği korur; yeni vatandaşlığın kişiyi ergin yapmasına engel değildir. Erginlik yaşının 21 olduğu bir ülkenin 19 yaşındaki vatandaşı Türk vatandaşlığını kazanırsa Türk hukukuna göre ergin olur.</p>
+<h6 id="b-tuzel-kisiler">b) Tüzel Kişiler</h6>
+<p>Tüzel kişilerin gerçek kişiler gibi bir vatandaşlığı olmadığından, ehliyetlerinde milli hukuk bağlama noktası kullanılamaz.</p>
+<ul>
+<li><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:9">m.9</a>(4):</strong> Tüzel kişilerin hak ve fiil ehliyeti, statülerinde (dernek tüzüğü, vakıf senedi, şirket ana sözleşmesi) gösterilen idare merkezinin bulunduğu ülkenin hukukuna tâbidir. Ancak fiili idare merkezi Türkiye'de ise hâkim Türk hukukunu uygulayabilir. Tüzel kişiliği olmayan kişi veya mal toplulukları da statüdeki idare merkezine göre değerlendirilir.</li>
+<li><strong><a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:9">m.9</a>(5):</strong> Statüsü bulunmayan tüzel kişiler ile adi şirket, konsorsiyum, joint-venture, trust gibi ne statüsü ne tüzel kişiliği olan topluluklar fiili idare merkezi hukukuna tâbidir.</li>
+</ul>
+<p>Bu hukuk tüzel kişinin hangi haklardan yararlanacağını, kuruluşunu, sona ermesini ve tasfiyesini, organlarını, kimin temsil edeceğini, dava ehliyetini ve tüzel kişilik perdesinin kaldırılmasını belirler.</p>
+<p><strong>İşlem güvenliği tüzel kişilere uygulanır mı?</strong> <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:9">m.9</a>(2)'nin lafzı gerçek kişileri hedefler. Ancak maddenin amacına ve ruhuna göre yorumlandığında tüzel kişilere de uygulanmalıdır. Yazar ve Yargıtay da bu görüştedir. Yani kendi hukukuna göre ehliyetsiz olan yabancı tüzel kişi, işlemin yapıldığı ülke hukukuna göre ehilse işlemle bağlıdır.</p>
+<p><strong>Şirketler topluluğu:</strong> <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5" data-a="ttk:195">TTK m.195</a>(1)'e göre topluluğu oluşturan şirketlerden en az birinin merkezi Türkiye'de ise, diğerleri yurtdışında olsa bile TTK'nın şirketler topluluğu hükümleri uygulanır.</p>
+<h5 id="2-gercek-kisilerin-ad-ve-soyadlar">2) Gerçek Kişilerin Ad ve Soyadları</h5>
+<p>Türk hukukunda ad ve soyadına uygulanacak hukuk için özel bir hüküm yoktur. Ancak bu bir kanun boşluğu değildir. Çünkü kişi adını ve soyadını genellikle bir aile hukuku olayıyla kazanır veya kaybeder: doğum (soybağı), evlât edinme, evlenme ve boşanma. Bu yüzden ad ve soyadı, o aile hukuku olayına uygulanan hukuka göre belirlenir.</p>
+<p>Bu yaklaşım Türk Medeni Kanunu'yla da uyumludur; TMK da ad/soyad sonuçlarını soybağı, evlât edinme, evlenme ve boşanma hükümleri içinde düzenler. MÖHUK'taki karşılıkları <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:13">m.13</a> (evlenme), <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:14">m.14</a> (boşanma), <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:16">m.16</a>–17 (soybağı) ve <a class="izu-madde" href="https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5" data-a="mohuk:18">m.18</a> (evlât edinme) hükümleridir.</p>
+<p>Bunların dışındaki hallerde (örn. ad değiştirme davası) bazı yazarlar ve Yargıtay milli hukukun uygulanması gerektiğini kabul eder. Türkiye'de yaşayan yabancıların ad değiştirme davalarında Türk hukukunun uygulanması gerektiği görüşü de savunulmaktadır.</p>
+<h5 id="3-cinsiyet-degisikligi">3) Cinsiyet Değişikliği</h5>
+<p>Cinsiyet değişikliği hukuki sonuçlar da doğurur. Bu değişikliğin koşulları ve sonuçları, kişinin şahsi statüsünü oluşturan milli hukukuna tâbidir. Yargıtay da bir kararında aynı görüşü benimsemiştir.</p>
+<h4 id="b-aile-hukukuna-iliskin-kanunlar-ihtilaf-kurallar">B- Aile Hukukuna İlişkin Kanunlar İhtilâfı Kuralları</h4>
+<p>MÖHUK'ta aile hukuku geniş biçimde düzenlenmiştir: nişanlanma, evlenme, boşanma, evlilik mal rejimleri, soybağı ve nafaka ayrı kanunlar ihtilâfı kurallarına tâbi kılınmıştır.</p>
+<script type="application/json" class="izu-veri">{"maddeler":{"mohuk:20":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"20","baslik":"Miras","fikralar":["(1) Miras ölenin millî hukukuna tâbidir. Türkiye'de bulunan taşınmazlar hakkında Türk hukuku uygulanır.","(2) Mirasın açılması sebeplerine, iktisabına ve taksimine ilişkin hükümler terekenin bulunduğu ülke hukukuna tâbidir.","(3) Türkiye'de bulunan mirasçısız tereke Devlete kalır.","(4) Ölüme bağlı tasarrufun şekline 7 nci madde hükmü uygulanır. Ölenin millî hukukuna uygun şekilde yapılan ölüme bağlı tasarruflar da geçerlidir.","(5) Ölüme bağlı tasarruf ehliyeti, tasarrufta bulunanın, tasarrufun yapıldığı andaki millî hukukuna tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:6":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"6","baslik":"Türk hukukunun doğrudan uygulanan kuralları","fikralar":["(1) Yetkili yabancı hukukun uygulandığı durumlarda, düzenleme amacı ve uygulama alanı bakımından Türk hukukunun doğrudan uygulanan kurallarının kapsamına giren hâllerde o kural uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"anayasa:90":{"kanun":"Türkiye Cumhuriyeti Anayasası","kisa":"AY","madde":"90","baslik":"D. Milletlerarası andlaşmaları uygun bulma","fikralar":["Türkiye Cumhuriyeti adına yabancı devletlerle ve milletlerarası kuruluşlarla yapılacak andlaşmaların onaylanması, Türkiye Büyük Millet Meclisinin onaylamayı bir kanunla uygun bulmasına bağlıdır.","Ekonomik, ticari veya teknik ilişkileri düzenleyen ve süresi bir yılı aşmayan andlaşmalar, Devlet Maliyesi bakımından bir yüklenme getirmemek, kişi hallerine ve Türklerin yabancı memleketlerdeki mülkiyet haklarına dokunmamak şartıyla, yayımlanma ile yürürlüğe konabilir. Bu takdirde bu andlaşmalar, yayımlarından başlayarak iki ay içinde Türkiye Büyük Millet Meclisinin bilgisine sunulur.","Milletlerarası bir andlaşmaya dayanan uygulama andlaşmaları ile kanunun verdiği yetkiye dayanılarak yapılan ekonomik, ticari, teknik veya idari andlaşmaların Türkiye Büyük Millet Meclisince uygun bulunması zorunluğu yoktur; ancak, bu fıkraya göre yapılan ekonomik, ticari veya özel kişilerin haklarını ilgilendiren andlaşmalar, yayımlanmadan yürürlüğe konulamaz.","Türk kanunlarına değişiklik getiren her türlü andlaşmaların yapılmasında birinci fıkra hükmü uygulanır.","Usulüne göre yürürlüğe konulmuş Milletlerarası andlaşmalar kanun hükmündedir. Bunlar hakkında Anayasaya aykırılık iddiası ile Anayasa Mahkemesine başvurulamaz. (Ek cümle: 7/5/2004-5170/7 md.) Usulüne göre yürürlüğe konulmuş temel hak ve özgürlüklere ilişkin milletlerarası andlaşmalarla kanunların aynı konuda farklı hükümler içermesi nedeniyle çıkabilecek uyuşmazlıklarda milletlerarası andlaşma hükümleri esas alınır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2709&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"mohuk:1":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"1","baslik":"Kapsam","fikralar":["(1) Yabancılık unsuru taşıyan özel hukuka ilişkin işlem ve ilişkilerde uygulanacak hukuk, Türk mahkemelerinin milletlerarası yetkisi, yabancı kararların tanınması ve tenfizi bu Kanunla düzenlenmiştir.","(2) Türkiye Cumhuriyetinin taraf olduğu milletlerarası sözleşme hükümleri saklıdır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:19":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"19","baslik":"Nafaka","fikralar":["(1) Nafaka talepleri, nafaka alacaklısının mutad meskeni hukukuna tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:14":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"14","baslik":"Boşanma ve ayrılık","fikralar":["(1) Boşanma ve ayrılık sebepleri ve hükümleri, eşlerin müşterek millî hukukuna tâbidir. Tarafların ayrı vatandaşlıkta olmaları hâlinde müşterek mutad mesken hukuku, bulunmadığı takdirde Türk hukuku uygulanır.","(2) Boşanmış eşler arasındaki nafaka talepleri hakkında birinci fıkra hükmü uygulanır. Bu hüküm ayrılık ve evlenmenin butlanı hâlinde de geçerlidir.","(3) Boşanmada velâyet ve velâyete ilişkin sorunlar da birinci fıkra hükmüne tâbidir.","(4) Geçici tedbir taleplerine Türk hukuku uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:7":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"7","baslik":"Hukukî işlemlerde şekil","fikralar":["(1) Hukukî işlemler, yapıldıkları ülke hukukunun veya o hukukî işlemin esası hakkında yetkili olan hukukun maddî hukuk hükümlerinin öngördüğü şekle uygun olarak yapılabilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:9":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"9","baslik":"Ehliyet","fikralar":["(1) Hak ve fiil ehliyeti ilgilinin millî hukukuna tâbidir.","(2) Millî hukukuna göre ehliyetsiz olan bir kişi, işlemin yapıldığı ülke hukukuna göre ehil ise yaptığı hukukî işlemle bağlıdır. Aile ve miras hukuku ile başka bir ülkedeki taşınmazlar üzerindeki aynî haklara ilişkin işlemler bu hükmün dışındadır.","(3) Kişinin millî hukukuna göre kazandığı erginlik, vatandaşlığının değişmesi ile sona ermez.","(4) Tüzel kişilerin veya kişi veya mal topluluklarının hak ve fiil ehliyetleri, statülerindeki idare merkezi hukukuna tâbidir. Ancak fiilî idare merkezinin Türkiye'de olması hâlinde Türk hukuku uygulanabilir.","(5) Statüsü bulunmayan tüzel kişiler ile tüzel kişiliği bulunmayan kişi veya mal topluluklarının ehliyeti, fiilî idare merkezi hukukuna tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:4":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"4","baslik":"Vatandaşlık esasına göre yetkili hukuk","fikralar":["(1) Bu Kanun hükümleri uyarınca yetkili olan hukukun vatandaşlık esasına göre tayin edildiği hâllerde, bu Kanunda aksi öngörülmedikçe;","a) Vatansızlar ve mülteciler hakkında yerleşim yeri, bulunmadığı hâllerde mutad mesken, o da yok ise dava tarihinde bulunduğu ülke hukuku,","b) Birden fazla devlet vatandaşlığına sahip olanlar hakkında, bunların aynı zamanda Türk vatandaşı olmaları hâlinde Türk hukuku,","c) Birden fazla devlet vatandaşlığına sahip olup, aynı zamanda Türk vatandaşı olmayanlar hakkında, daha sıkı ilişki hâlinde bulundukları devlet hukuku,","uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"tmk:19":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"19","baslik":"1. Tanım","fikralar":["Yerleşim yeri bir kimsenin sürekli kalma niyetiyle oturduğu yerdir.","Bir kimsenin aynı zamanda birden çok yerleşim yeri olamaz.","Bu kural ticarî ve sınaî kuruluşlar hakkında uygulanmaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"mohuk:24":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"24","baslik":"Sözleşmeden doğan borç ilişkilerinde uygulanacak hukuk","fikralar":["(1) Sözleşmeden doğan borç ilişkileri tarafların açık olarak seçtikleri hukuka tâbidir. Sözleşme hükümlerinden veya hâlin şartlarından tereddüde yer vermeyecek biçimde anlaşılabilen hukuk seçimi de geçerlidir.","(2) Taraflar, seçilen hukukun sözleşmenin tamamına veya bir kısmına uygulanacağını kararlaştırabilirler.","(3) Hukuk seçimi taraflarca her zaman yapılabilir veya değiştirilebilir. Sözleşmenin kurulmasından sonraki hukuk seçimi, üçüncü kişilerin hakları saklı kalmak kaydıyla, geriye etkili olarak geçerlidir.","(4) Tarafların hukuk seçimi yapmamış olmaları hâlinde sözleşmeden doğan ilişkiye, o sözleşmeyle en sıkı ilişkili olan hukuk uygulanır. Bu hukuk, karakteristik edim borçlusunun, sözleşmenin kuruluşu sırasındaki mutad meskeni hukuku, ticarî veya meslekî faaliyetler gereği kurulan sözleşmelerde karakteristik edim borçlusunun işyeri, bulunmadığı takdirde yerleşim yeri hukuku, karakteristik edim borçlusunun birden çok işyeri varsa söz konusu sözleşmeyle en sıkı ilişki içinde bulunan işyeri hukuku olarak kabul edilir. Ancak hâlin bütün şartlarına göre sözleşmeyle daha sıkı ilişkili bir hukukun bulunması hâlinde sözleşme, bu hukuka tâbi olur."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:44":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"44","baslik":"İş sözleşmesi ve iş ilişkisi davaları","fikralar":["(1) Bireysel iş sözleşmesinden veya iş ilişkisinden doğan uyuşmazlıklarda işçinin işini mutaden yaptığı işyerinin Türkiye’de bulunduğu yer mahkemesi yetkilidir. İşçinin, işverene karşı açtığı davalarda işverenin yerleşim yeri, işçinin yerleşim yeri veya mutad meskeninin bulunduğu Türk mahkemeleri de yetkilidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:21":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"21","baslik":"Aynî haklar","fikralar":["(1) Taşınırlar ve taşınmazlar üzerindeki mülkiyet hakkı ve diğer aynî haklar, işlem anında malların bulunduğu ülke hukukuna tâbidir.","(2) Taşınmakta olan mallar üzerindeki aynî haklara varma yeri hukuku uygulanır.","(3) Yer değişikliği hâlinde henüz kazanılmamış aynî haklar malın son bulunduğu ülke hukukuna tâbidir.","(4) Taşınmazlar üzerindeki aynî haklara ilişkin hukukî işlemlere şekil yönünden bu malların bulundukları ülke hukuku uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:22":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"22","baslik":"Taşıma araçları","fikralar":["(1) Hava, deniz ve raylı taşıma araçları üzerindeki aynî haklar, menşe ülke hukukuna tâbidir.","(2) Menşe ülke, hava ve deniz taşıma araçlarında aynî hakların tescil edildiği sicil yeri, deniz taşıma araçlarında bu sicil yeri yoksa bağlama limanı, raylı taşıma araçlarında ruhsat yeridir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:34":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"34","baslik":"Haksız fiiller","fikralar":["(1) Haksız fiilden doğan borçlar haksız fiilin işlendiği ülke hukukuna tâbidir.","(2) Haksız fiilin işlendiği yer ile zararın meydana geldiği yerin farklı ülkelerde olması hâlinde, zararın meydana geldiği ülke hukuku uygulanır.","(3) Haksız fiilden doğan borç ilişkisinin başka bir ülke ile daha sıkı ilişkili olması hâlinde bu ülke hukuku uygulanır.","(4) Haksız fiile veya sigorta sözleşmesine uygulanan hukuk imkân veriyorsa, zarar gören, talebini doğrudan doğruya sorumlunun sigortacısına karşı ileri sürebilir.","(5) Taraflar, haksız fiilin meydana gelmesinden sonra uygulanacak hukuku açık olarak seçebilirler."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:2":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"2","baslik":"Yabancı hukukun uygulanması","fikralar":["(1) Hâkim, Türk kanunlar ihtilâfı kurallarını ve bu kurallara göre yetkili olan yabancı hukuku re’sen uygular. Hâkim, yetkili yabancı hukukun muhtevasının tespitinde tarafların yardımını isteyebilir.","(2) Yabancı hukukun olaya ilişkin hükümlerinin tüm araştırmalara rağmen tespit edilememesi hâlinde, Türk hukuku uygulanır.","(3) Uygulanacak yabancı hukukun kanunlar ihtilâfı kurallarının başka bir hukuku yetkili kılması, sadece kişinin hukuku ve aile hukukuna ilişkin ihtilâflarda dikkate alınır ve bu hukukun maddî hukuk hükümleri uygulanır.","(4) Uygulanacak hukuku seçme imkânı verilen hâllerde, taraflarca aksi açıkça kararlaştırılmadıkça seçilen hukukun maddî hukuk hükümleri uygulanır.","(5) Hukuku uygulanacak devlet iki veya daha çok bölgesel birime ve bu birimler de değişik hukuk düzenlerine sahipse, hangi bölge hukukunun uygulanacağı o devletin hukukuna göre belirlenir. O devlet hukukunda belirleyici bir hükmün yokluğu hâlinde ihtilâfla en sıkı ilişkili bölge hukuku uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:10":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"10","baslik":"Vesâyet, kısıtlılık ve kayyımlık","fikralar":["(1) Vesâyet veya kısıtlılık kararı verilmesi veya sona erdirilmesi sebepleri, hakkında vesâyet veya kısıtlılık kararının verilmesi veya sona erdirilmesi istenen kişinin millî hukukuna tâbidir.","(2) Yabancının millî hukukuna göre vesâyet veya kısıtlılık kararı verilmesi mümkün olmayan hâllerde bu kişinin mutad meskeni Türkiye'de ise Türk hukukuna göre vesâyet veya kısıtlılık kararı verilebilir veya kaldırılabilir. Kişinin zorunlu olarak Türkiye’de bulunduğu hâllerde de Türk hukuku uygulanır.","(3) Vesâyet veya kısıtlılık kararı verilmesi veya sona erdirilmesi sebepleri dışında kalan bütün kısıtlılık veya vesâyete ilişkin hususlar ve kayyımlık Türk hukukuna tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:3":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"3","baslik":"Değişken ihtilâflar","fikralar":["(1) Yetkili hukukun vatandaşlık, yerleşim yeri veya mutad mesken esaslarına göre tayin edildiği hâllerde, aksine hüküm olmadıkça, dava tarihindeki vatandaşlık, yerleşim yeri veya mutad mesken esas alınır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:12":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"12","baslik":"Nişanlılık","fikralar":["(1) Nişanlanma ehliyeti ve şartları taraflardan her birinin nişanlanma anındaki millî hukukuna tâbidir.","(2) Nişanlılığın hükümlerine ve sonuçlarına müşterek millî hukuk, taraflar ayrı vatandaşlıkta iseler Türk hukuku uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:16":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"16","baslik":"Soybağının kurulması","fikralar":["(1) Soybağının kuruluşu, çocuğun doğum anındaki millî hukukuna, kurulamaması hâlinde çocuğun mutad meskeni hukukuna tâbidir. Soybağı bu hukuklara göre kurulamıyorsa, ananın veya babanın, çocuğun doğumu anındaki millî hukuklarına, bunlara göre kurulamaması hâlinde ana ve babanın, çocuğun doğumu anındaki müşterek mutad mesken hukukuna, buna göre de kurulamıyorsa çocuğun doğum yeri hukukuna tâbi olarak kurulur.","(2) Soybağı hangi hukuka göre kurulmuşsa iptali de o hukuka tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ttk:766":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"766","baslik":"A) Ehliyet","fikralar":["(1) Bir kişinin poliçe ile borçlanması için gereken ehliyet tabi bulunduğu devletin hukukuna göre belirlenir. Bu hukuk diğer bir ülkenin hukukuna göndermede bulunuyorsa, o hukuk uygulanır.","(2) Birinci fıkrada öngörülen hukuk gereğince ehliyete sahip olmayan kişi, hukuku bakımından kendisini ehil sayan bir ülkede imza koymuşsa, orada olduğu gibi geçerli şekilde borçlanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"hmk:371":{"kanun":"Hukuk Muhakemeleri Kanunu","kisa":"HMK","madde":"371","baslik":"Bozma sebepleri","fikralar":["(1) Yargıtay, aşağıda belirtilen sebeplerden dolayı gerekçe göstererek temyiz olunan kararı kısmen veya tamamen bozar:","a) Hukukun veya taraflar arasındaki sözleşmenin yanlış uygulanmış olması.","b) Dava şartlarına aykırılık bulunması.","c) Taraflardan birinin davasını ispat için dayandığı delillerin kanuni bir sebep olmaksızın kabul edilmemesi.","ç) Karara etki eden yargılama hatası veya eksiklikleri bulunması."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"mohuk:5":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"5","baslik":"Kamu düzenine aykırılık","fikralar":["(1) Yetkili yabancı hukukun belirli bir olaya uygulanan hükmünün Türk kamu düzenine açıkça aykırı olması hâlinde, bu hüküm uygulanmaz; gerekli görülen hâllerde, Türk hukuku uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:13":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"13","baslik":"Evlilik ve genel hükümleri","fikralar":["(1) Evlenme ehliyeti ve şartları, taraflardan her birinin evlenme anındaki millî hukukuna tâbidir.","(2) Evliliğin şekline yapıldığı ülke hukuku uygulanır.","(3) Evliliğin genel hükümleri, eşlerin müşterek millî hukukuna tâbidir. Tarafların ayrı vatandaşlıkta olmaları hâlinde müşterek mutad mesken hukuku, bulunmadığı takdirde Türk hukuku uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"anayasa:10":{"kanun":"Türkiye Cumhuriyeti Anayasası","kisa":"AY","madde":"10","baslik":"X. Kanun önünde eşitlik","fikralar":["Herkes, dil, ırk, renk, cinsiyet, siyasi düşünce, felsefi inanç, din, mezhep ve benzeri sebeplerle ayırım gözetilmeksizin kanun önünde eşittir.","(Ek fıkra: 7/5/2004-5170/1 md.) Kadınlar ve erkekler eşit haklara sahiptir. Devlet, bu eşitliğin yaşama geçmesini sağlamakla yükümlüdür. (Ek cümle: 7/5/2010-5982/1 md.) Bu maksatla alınacak tedbirler eşitlik ilkesine aykırı olarak yorumlanamaz.","(Ek fıkra: 7/5/2010-5982/1 md.) Çocuklar, yaşlılar, özürlüler, harp ve vazife şehitlerinin dul ve yetimleri ile malul ve gaziler için alınacak tedbirler eşitlik ilkesine aykırı sayılmaz.","Hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz.","Devlet organları ve idare makamları bütün işlemlerinde (…) kanun önünde eşitlik ilkesine uygun olarak hareket etmek zorundadırlar."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2709&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:122":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"122","baslik":"II - Denkleştirme istemi","fikralar":["(1) Sözleşme ilişkisinin sona ermesinden sonra;","a) Müvekkil, acentenin bulduğu yeni müşteriler sayesinde, sözleşme ilişkisinin sona ermesinden sonra da önemli menfaatler elde ediyorsa,","b) Acente, sözleşme ilişkisinin sona ermesinin sonucu olarak, onun tarafından işletmeye kazandırılmış müşterilerle yapılmış veya kısa bir süre içinde yapılacak olan işler dolayısıyla sözleşme ilişkisi devam etmiş olsaydı elde edeceği ücret isteme hakkını kaybediyorsa ve","c) Somut olayın özellik ve şartları değerlendirildiğinde, ödenmesi hakkaniyete uygun düşüyorsa,","acente müvekkilden uygun bir tazminat isteyebilir.","(2) Tazminat, acentenin son beş yıllık faaliyeti sonucu aldığı yıllık komisyon veya diğer ödemelerin ortalamasını aşamaz. Sözleşme ilişkisi daha kısa bir süre devam etmişse, faaliyetin devamı sırasındaki ortalama esas alınır.","(3) Müvekkilin, feshi haklı gösterecek bir eylemi olmadan, acente sözleşmeyi feshetmişse veya acentenin kusuru sebebiyle sözleşme müvekkil tarafından haklı sebeplerle feshedilmişse, acente denkleştirme isteminde bulunamaz.","(4) Denkleştirme isteminden önceden vazgeçilemez. Denkleştirme istem hakkının sözleşme ilişkisinin sona ermesinden itibaren bir yıl içinde ileri sürülmesi gerekir.","(5) Bu hüküm, hakkaniyete aykırı düşmedikçe, tek satıcılık ile benzeri diğer tekel hakkı veren sürekli sözleşme ilişkilerinin sona ermesi hâlinde de uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"mohuk:18":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"18","baslik":"Evlât edinme","fikralar":["(1) Evlât edinme ehliyeti ve şartları, taraflardan her birinin evlât edinme anındaki millî hukukuna tâbidir.","(2) Evlât edinmeye ve edinilmeye diğer eşin rızası konusunda eşlerin millî hukukları birlikte uygulanır.","(3) Evlât edinmenin hükümleri evlât edinenin millî hukukuna, eşlerin birlikte evlât edinmesi hâlinde ise evlenmenin genel hükümlerini düzenleyen hukuka tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:58":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"58","baslik":"Tanıma","fikralar":["(1) Yabancı mahkeme ilâmının kesin delil veya kesin hüküm olarak kabul edilebilmesi yabancı ilâmın tenfiz şartlarını taşıdığının mahkemece tespitine bağlıdır. Tanımada 54 üncü maddenin birinci fıkrasının (a) bendi uygulanmaz.","(2) İhtilâfsız kaza kararlarının tanınması da aynı hükme tâbidir.","(3) Yabancı mahkeme ilâmına dayanılarak Türkiye'de idarî bir işlemin yapılmasında da aynı usul uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"hmk:200":{"kanun":"Hukuk Muhakemeleri Kanunu","kisa":"HMK","madde":"200","baslik":"Senetle ispat zorunluluğu","fikralar":["(1) Bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin, yapıldıkları zamanki miktar veya değerleri ikibinbeşyüz Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir. Bu hukuki işlemlerin miktar veya değeri ödeme veya borçtan kurtarma gibi bir nedenle ikibinbeşyüz Türk Lirasından aşağı düşse bile senetsiz ispat olunamaz.","(2) Bu madde uyarınca senetle ispatı gereken hususlarda birinci fıkradaki düzenleme hatırlatılarak karşı tarafın açık muvafakati hâlinde tanık dinlenebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"mohuk:26":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"26","baslik":"Tüketici sözleşmeleri","fikralar":["(1) Meslekî veya ticarî olmayan amaçla mal veya hizmet ya da kredi sağlanmasına yönelik tüketici sözleşmeleri, tüketicinin mutad meskeni hukukunun emredici hükümleri uyarınca sahip olacağı asgarî koruma saklı kalmak kaydıyla, tarafların seçtikleri hukuka tâbidir.","(2) Tarafların hukuk seçimi yapmamış olması hâlinde, tüketicinin mutad meskeni hukuku uygulanır. Tüketicinin mutad meskeni hukukunun uygulanabilmesi için;","a) Sözleşme, tüketicinin mutad meskeninin bulunduğu ülkede, ona gönderilen özel bir davet üzerine veya ilân sonucunda kurulmuş ve sözleşmenin kurulması için tüketici tarafından yapılması gerekli hukukî fiiller bu ülkede yapılmış veya","b) Diğer taraf veya onun temsilcisi, tüketicinin siparişini bu ülkede almış veya","c) İlişkinin bir satım sözleşmesi olması hâlinde, satıcı tüketiciyi satın almaya ikna etmek amacıyla bir gezi düzenlemiş ve tüketici de bu gezi ile bulunduğu ülkeden başka ülkeye gidip siparişini orada vermiş,","olmalıdır.","(3) İkinci fıkradaki şartlar altında yapılan tüketici sözleşmelerinin şekline, tüketicinin mutad meskeni hukuku uygulanır.","(4) Bu madde, paket turlar hariç, taşıma sözleşmeleri ve tüketiciye hizmetin onun mutad meskeninin bulunduğu ülkeden başka bir ülkede sağlanması zorunlu olan sözleşmelere uygulanmaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:8":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"8","baslik":"Zamanaşımı","fikralar":["(1) Zamanaşımı, hukukî işlem ve ilişkinin esasına uygulanan hukuka tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:11":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"11","baslik":"Gaiplik veya ölmüş sayılma","fikralar":["(1) Gaiplik veya ölmüş sayılma kararı, hakkında karar verilecek kişinin millî hukukuna tâbidir. Millî hukukuna göre hakkında gaiplik veya ölmüş sayılma kararı verilemeyen kişinin mallarının Türkiye'de bulunması veya eşinin veya mirasçılardan birinin Türk vatandaşı olması hâlinde, Türk hukukuna göre gaiplik veya ölmüş sayılma kararı verilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"hmk:50":{"kanun":"Hukuk Muhakemeleri Kanunu","kisa":"HMK","madde":"50","baslik":"Taraf ehliyeti","fikralar":["(1) Medenî haklardan yararlanma ehliyetine sahip olan, davada taraf ehliyetine de sahiptir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"tmk:10":{"kanun":"Türk Medeni Kanunu","kisa":"TMK","madde":"10","baslik":"a. Genel olarak","fikralar":["Ayırt etme gücüne sahip ve kısıtlı olmayan her ergin kişinin fiil ehliyeti vardır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4721&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"hmk:51":{"kanun":"Hukuk Muhakemeleri Kanunu","kisa":"HMK","madde":"51","baslik":"Dava ehliyeti","fikralar":["(1) Dava ehliyeti, medenî hakları kullanma ehliyetine göre belirlenir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6100&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:195":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"195","baslik":"I - Hâkim ve bağlı şirket","fikralar":["(1) a) Bir ticaret şirketi, diğer bir ticaret şirketinin, doğrudan veya dolaylı olarak;","1. Oy haklarının çoğunluğuna sahipse veya","2. Şirket sözleşmesi uyarınca, yönetim organında karar alabilecek çoğunluğu oluşturan sayıda üyenin seçimini sağlayabilmek hakkını haizse veya","3. Kendi oy hakları yanında, bir sözleşmeye dayanarak, tek başına veya diğer pay sahipleri ya da ortaklarla birlikte, oy haklarının çoğunluğunu oluşturuyorsa,","b) Bir ticaret şirketi, diğer bir ticaret şirketini, bir sözleşme gereğince veya başka bir yolla hâkimiyeti altında tutabiliyorsa,","birinci şirket hâkim, diğeri bağlı şirkettir. Bu şirketlerden en az birinin merkezi Türkiye’de ise, bu Kanundaki şirketler topluluğuna ilişkin hükümler uygulanır.","(2) Birinci fıkrada öngörülen hâller dışında, bir ticaret şirketinin başka bir ticaret şirketinin paylarının çoğunluğuna veya onu yönetebilecek kararları alabilecek miktarda paylarına sahip bulunması, birinci şirketin hâkimiyetinin varlığına karinedir.","(3) Bir hâkim şirketin, bir veya birkaç bağlı şirket aracılığıyla bir diğer şirkete hâkim olması, dolaylı hâkimiyettir.","(4) Hâkim şirkete doğrudan veya dolaylı olarak bağlı bulunan şirketler, onunla birlikte şirketler topluluğunu oluşturur. Hâkim şirketler ana, bağlı şirketler yavru şirket konumundadır.","(5) Şirketler topluluğunun hâkiminin, merkezi veya yerleşim yeri yurt içinde veya dışında bulunan, bir teşebbüs olması hâlinde de, 195 ilâ 209 uncu maddeler ile bu Kanundaki şirketler topluluğuna ilişkin hükümler uygulanır. Hâkim teşebbüs tacir sayılır. Konsolide tablolar hakkındaki hükümler saklıdır.","(6) Şirketler topluluğuna ilişkin hükümlerin uygulanmasında “yönetim kurulu” terimi limited şirketlerde müdürleri, sermayesi paylara bölünmüş komandit şirketler ile şahıs şirketlerinde yöneticileri, diğer tüzel kişilerde yönetim organını ve gerçek kişilerde gerçek kişinin kendisini ifade eder."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"}},"rozetler":{},"sorular":null,"tablolar":{}}</script>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Başa dön
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Öğrenci notlarıdır; İZÜ ile resmi bir bağı yoktur.
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Kopyaland\u0131", "clipboard.copy": "Kopyala", "search.result.more.one": "Bu sayfada 1 tane daha", "search.result.more.other": "Bu sayfada # tane daha", "search.result.none": "E\u015fle\u015fen dok\u00fcman bulunamad\u0131", "search.result.one": "1 dok\u00fcman bulundu", "search.result.other": "# dok\u00fcman bulundu", "search.result.placeholder": "Aramaya ba\u015flamak i\u00e7in yaz\u0131n", "search.result.term.missing": "Eksik", "select.version": "Versiyon se\u00e7"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../assets/intro.js?v=1b2e2dc564"></script>
+      
+        <script src="../../assets/cam.js?v=1adaf0ee1d"></script>
+      
+        <script src="../../assets/izu.js?v=944b51e26c"></script>
+      
+    
+  </body>
+</html>

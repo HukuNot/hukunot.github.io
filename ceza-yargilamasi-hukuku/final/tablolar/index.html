@@ -1,0 +1,3326 @@
+
+<!doctype html>
+<html lang="tr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Öğrenci ders notları (resmi değildir)">
+      
+      
+      
+      
+        <link rel="prev" href="../pratikler/">
+      
+      
+        <link rel="next" href="../../vize/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Tablolar - İZÜ Hukuk Sınav Notları</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/tokens.css?v=472c6cc952">
+    
+      <link rel="stylesheet" href="../../../assets/glass.css?v=bef40b4d74">
+    
+      <link rel="stylesheet" href="../../../assets/intro.css?v=9597cba6d6">
+    
+      <link rel="stylesheet" href="../../../assets/izu.css?v=8ad5b6bf4b">
+    
+      <link rel="stylesheet" href="../../../assets/yilbasi.css?v=9f7943a7f2">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="robots" content="noindex, nofollow">
+  <script>
+    /* Arama dizini (~420 KB) her sayfada arka planda inip işleniyordu (telefonu yoruyordu, 2026-12-19).
+       Material'in search_index.json isteği (XMLHttpRequest), kullanıcı aramayı açana (ya da / s f tuşuna basana) kadar bekletilir. */
+    (function () {
+      var X = XMLHttpRequest.prototype, acik = X.open, gonder = X.send, bekleyen = [], birak = false;
+      X.open = function (yontem, adres) { this.__izuAra = /search_index\.json(\?|$)/.test(String(adres)); return acik.apply(this, arguments); };
+      X.send = function () {
+        if (this.__izuAra && !birak) { bekleyen.push([this, arguments]); return; }
+        return gonder.apply(this, arguments);
+      };
+      function ac() { if (birak) return; birak = true; bekleyen.splice(0).forEach(function (b) { gonder.apply(b[0], b[1]); }); }
+      document.addEventListener("change", function (e) { if (e.target && e.target.id === "__search") ac(); }, true);
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) ac(); }, true);
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) ac(); }, true);
+      document.addEventListener("keydown", function (e) { if (/^[/sf]$/.test(e.key) && !/INPUT|TEXTAREA/.test((e.target || {}).tagName || "")) ac(); }, true);
+    })();
+  </script>
+  <script>
+    /* Yılbaşı görünümü (yilbasi.css|js): sayfa çizilmeden <html data-yilbasi>. localStorage "izu-yilbasi" "0" ise kapalı.
+       Görünüm koyu çamla açılır; kullanıcının önceki açık/koyu tercihi "izu-yilbasi-once"de durur, kapatınca geri gelir. */
+    (function () {
+      var kok = document.documentElement, D = null;
+      try { D = window.localStorage; } catch (e) {}
+      var PALET = __md_scope.pathname + ".__palette", ONCE = "izu-yilbasi-once";
+      function girdi(sema) { return document.querySelector('input[name="__palette"][data-md-color-scheme="' + sema + '"]'); }
+      function sec(sema) { var g = girdi(sema); if (g && document.body.getAttribute("data-md-color-scheme") !== sema) { g.checked = true; g.dispatchEvent(new Event("change", { bubbles: true })); } }
+      function sakla() {   // önceki tercihi bir kez kaydet, koyuya geç
+        if (!D || D.getItem(ONCE) !== null) return;
+        D.setItem(ONCE, D.getItem(PALET) || "yok");
+        __md_set("__palette", { index: 1, color: { media: "(prefers-color-scheme: dark)", scheme: "slate", primary: "custom", accent: "indigo" } });
+      }
+      function acik() { try { return !D || D.getItem("izu-yilbasi") !== "0"; } catch (e) { return true; } }
+      function uygula() { kok.toggleAttribute("data-yilbasi", acik()); }
+      try { if (acik()) sakla(); } catch (e) {}
+      uygula();
+      window.izuYilbasi = function (ac) {
+        try {
+          D.setItem("izu-yilbasi", ac ? "1" : "0");
+          if (ac) { sakla(); sec("slate"); }
+          else {
+            var eski = D.getItem(ONCE); D.removeItem(ONCE);
+            var p = eski && eski !== "yok" ? JSON.parse(eski) : null;
+            sec(p && p.color ? p.color.scheme : matchMedia("(prefers-color-scheme: dark)").matches ? "slate" : "default");
+            if (p) D.setItem(PALET, eski); else if (eski) D.removeItem(PALET);
+          }
+        } catch (e) {}
+        kok.toggleAttribute("data-yilbasi", ac);
+      };
+      addEventListener("pageshow", uygula);
+      addEventListener("storage", function (e) { if (!e.key || e.key === "izu-yilbasi") uygula(); });
+    })();
+  </script>
+  <script>
+    /* Tema: Material'in seçimini <html data-mode> olarak yansıt (renk değişkenleri buna bağlı) */
+    (function () {
+      var kok = document.documentElement;
+      function uygula(sema) { kok.dataset.mode = sema === "slate" ? "dark" : "light"; }
+      try {
+        var p = __md_get("__palette");
+        if (p && p.color && p.color.scheme) uygula(p.color.scheme);
+        else uygula(matchMedia("(prefers-color-scheme: dark)").matches ? "slate" : "default");
+      } catch (e) {}
+      new MutationObserver(function (_, gozcu) {
+        if (!document.body) return;
+        gozcu.disconnect();
+        var izle = function () { var s = document.body.getAttribute("data-md-color-scheme"); if (s) uygula(s); };
+        izle();
+        new MutationObserver(izle).observe(document.body, { attributes: true, attributeFilter: ["data-md-color-scheme"] });
+      }).observe(kok, { childList: true });
+    })();
+    /* Tarayıcının geri tuşu sayfayı önbellekten (bfcache) getirince eski tema görünmesin;
+       başka sekmede tema değişirse bu sekme de uysun. Seçim Material'in "__palette" kaydında. */
+    (function () {
+      function esitle() {
+        try {
+          var p = __md_get("__palette");
+          if (!p || !p.color || !document.body) return;
+          if (document.body.getAttribute("data-md-color-scheme") === p.color.scheme) return;
+          var girdi = document.querySelector('input[name="__palette"][data-md-color-scheme="' + p.color.scheme + '"]');
+          if (girdi) { girdi.checked = true; girdi.dispatchEvent(new Event("change", { bubbles: true })); }
+          else document.body.setAttribute("data-md-color-scheme", p.color.scheme);
+        } catch (e) {}
+      }
+      addEventListener("pageshow", esitle);
+      addEventListener("storage", function (e) { if (!e.key || /__palette$/.test(e.key)) esitle(); });
+      document.addEventListener("visibilitychange", function () { if (!document.hidden) esitle(); });
+    })();
+    /* Okuma ayarları: sayfa çizilmeden önce */
+    (function () {
+      var kok = document.documentElement;
+      try {
+        if (localStorage.getItem("izu-toc") === "kapali") kok.classList.add("izu-toc-kapali");
+      } catch (e) {}
+      /* Okuma modu (göz düğmesi): okuma paleti ve yazı düzeni */
+      function goz() {
+        try {
+          if (localStorage.getItem("izu-goz") === "1") kok.setAttribute("data-okuma", "");
+          else kok.removeAttribute("data-okuma");
+        } catch (e) {}
+      }
+      goz();
+      addEventListener("pageshow", goz);
+      addEventListener("storage", function (e) { if (!e.key || e.key === "izu-goz") goz(); });
+      try {
+        var a = JSON.parse(localStorage.getItem("izu-okuma") || "null");
+        if (a) {
+          if (a.boy) kok.style.setProperty("--izu-olcek", a.boy / 100);
+          if (a.satir) kok.style.setProperty("--izu-satir", a.satir);
+        }
+      } catch (e) {}
+    })();
+    /* Açılış animasyonu: oturumda bir kez (sekme kapanana dek). Sitede geri gelince tekrar oynamaz;
+       sayfa yenilenirse yeniden oynar. */
+    if (false) (function () {
+      var yenile = false, gorulmus = false;
+      try {
+        var n = performance.getEntriesByType("navigation")[0];
+        yenile = !!n && n.type === "reload";
+        gorulmus = sessionStorage.getItem("izu-intro") === "1";
+        sessionStorage.setItem("izu-intro", "1");
+      } catch (e) {}
+      if (yenile || !gorulmus) {
+        var kok = document.documentElement;
+        kok.classList.add("izu-intro-on");
+        /* Güvenlik: intro.js yüklenemez ya da hata verirse sayfa boş ekranda kalmasın */
+        setTimeout(function () {
+          if (kok.classList.contains("izu-hazir")) return;
+          kok.classList.remove("izu-intro-on");
+          var ov = document.getElementById("izu-intro");
+          if (ov) ov.hidden = true;
+        }, 4000);
+      }
+    })();
+  </script>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#tablolar" class="md-skip">
+          Ana içeriğe geç
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Başlık">
+    <a href="../../.." title="İZÜ Hukuk Sınav Notları" class="md-header__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            İZÜ Hukuk Sınav Notları
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Tablolar
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Karanlık mod"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Karanlık mod" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Aydınlık mod"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Aydınlık mod" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Ara" placeholder="Ara" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Ara">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Temizle" aria-label="Temizle" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Arama başlatılıyor
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasyon" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="İZÜ Hukuk Sınav Notları" class="md-nav__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    İZÜ Hukuk Sınav Notları
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ana sayfa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Miras Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İş Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kıymetli Evrak Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İdare Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Milletlerarası Özel Hukuk
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_3" id="__nav_6_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../milletlerarasi-ozel-hukuk/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Ceza Yargılaması Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_7_2" id="__nav_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_3" id="__nav_7_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İcra ve İflas Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_2" id="__nav_8_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/soru-bankasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soru Bankası
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_3" id="__nav_8_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/soru-bankasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soru Bankası
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="İçindekiler">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+  
+
+
+
+
+<div class="izu-tepe"><a class="izu-geri lg-press" href="/ceza-yargilamasi-hukuku/"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M12 5 7 10l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dönem seçimi</span></a><details class="izu-pdf-menu"><summary class="izu-pdf lg-press" aria-label="PDF indir"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 3.5v9M6 9l4 4 4-4M4.5 16.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>PDF</span></summary><div class="izu-pdf-liste"><a href="/pdf/ceza-yargilamasi-hukuku-final-notlar.pdf" target="_blank" rel="noopener">Ders notu</a><a href="/pdf/ceza-yargilamasi-hukuku-final-tablolar.pdf" target="_blank" rel="noopener">Tablolar</a></div></details></div>
+
+<h1 id="tablolar">Tablolar</h1>
+<div class="izu-ust">
+<nav class="izu-sekmeler" aria-label="Bölümler">
+<a class="lg-press" href="/ceza-yargilamasi-hukuku/final/">Notlar</a>
+<a class="lg-press" href="/ceza-yargilamasi-hukuku/final/cikmislar/">Çıkmışlar <span class="izu-sayi">50</span></a>
+<a class="lg-press" href="/ceza-yargilamasi-hukuku/final/pratikler/">Pratikler <span class="izu-sayi">8</span></a>
+<a class="lg-press" href="/ceza-yargilamasi-hukuku/final/tablolar/" aria-current="page">Tablolar <span class="izu-sayi">9</span></a>
+</nav>
+<nav class="izu-donem" aria-label="Dönem">
+<a class="lg-press" href="/ceza-yargilamasi-hukuku/final/" aria-current="page">Final</a>
+<a class="lg-press" href="/ceza-yargilamasi-hukuku/vize/">Vize</a>
+</nav></div>
+
+<div class="izu-tablo-ekran"><p class="izu-bos">Tablolar yükleniyor</p></div>
+
+<script type="application/json" class="izu-veri">{"maddeler":{"cmk:45":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"45","baslik":"Tanıklıktan çekinme","fikralar":["(1) Aşağıdaki kimseler tanıklıktan çekinebilir:","a) Şüpheli veya sanığın nişanlısı.","b) Evlilik bağı kalmasa bile şüpheli veya sanığın eşi.","c) Şüpheli veya sanığın kan hısımlığından veya kayın hısımlığından üstsoy veya altsoyu.","d) Şüpheli veya sanığın üçüncü derece dahil kan veya ikinci derece dahil kayın hısımları.","e) Şüpheli veya sanıkla aralarında evlâtlık bağı bulunanlar.","(2) Yaş küçüklüğü, akıl hastalığı veya akıl zayıflığı nedeniyle tanıklıktan çekinmenin önemini anlayabilecek durumda olmayanlar, kanunî temsilcilerinin rızalarıyla tanık olarak dinlenebilirler. Kanunî temsilci şüpheli veya sanık ise, bu kişilerin çekinmeleri konusunda karar veremez.","(3) Tanıklıktan çekinebilecek olan kimselere, dinlenmeden önce tanıklıktan çekinebilecekleri bildirilir. Bu kimseler, dinlenirken de her zaman tanıklıktan çekinebilirler."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:46":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"46","baslik":"Meslek ve sürekli uğraşıları sebebiyle tanıklıktan çekinme","fikralar":["(1) Meslekleri ve sürekli uğraşıları sebebiyle tanıklıktan çekinebilecekler ile çekinme konu ve koşulları şunlardır:","a) Avukatlar veya stajyerleri veya yardımcılarının, bu sıfatları dolayısıyla veya yüklendikleri yargı görevi sebebiyle öğrendikleri bilgiler.","b) Hekimler, diş hekimleri, eczacılar, ebeler ve bunların yardımcıları ve diğer bütün tıp meslek veya sanatları mensuplarının, bu sıfatları dolayısıyla hastaları ve bunların yakınları hakkında öğrendikleri bilgiler.","c) Malî işlerde görevlendirilmiş müşavirler ve noterlerin bu sıfatları dolayısıyla hizmet verdikleri kişiler hakkında öğrendikleri bilgiler.","(2) Yukarıdaki fıkranın (a) bendinde belirtilenler dışında kalan kişiler, ilgilinin rızasının varlığı halinde, tanıklıktan çekinemez."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:47":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"47","baslik":"Devlet sırrı niteliğindeki bilgilerle ilgili tanıklık","fikralar":["(1) Bir suç olgusuna ilişkin bilgiler, Devlet sırrı olarak mahkemeye karşı gizli tutulamaz. Açıklanması, Devletin dış ilişkilerine, milli savunmasına ve milli güvenliğine zarar verebilecek; anayasal düzeni ve dış ilişkilerinde tehlike yaratabilecek nitelikteki bilgiler, Devlet sırrı sayılır.","(2) Tanıklık konusu bilgilerin Devlet sırrı niteliğini taşıması halinde; tanık, sadece mahkeme hâkimi veya heyeti tarafından zâbıt kâtibi dahi olmaksızın dinlenir. Hâkim veya mahkeme başkanı, daha sonra, bu tanık açıklamalarından, sadece yüklenen suçu açıklığa kavuşturabilecek nitelikte olan bilgileri tutanağa kaydettirir.","(3) Bu madde hükmü, hapis cezasının alt sınırı beş yıl veya daha fazla olan suçlarla ilgili olarak uygulanır.","(4) Cumhurbaşkanının tanıklığı söz konusu olduğunda sırrın niteliğini ve mahkemeye bildirilmesi hususunu kendisi takdir eder."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:48":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"48","baslik":"Kendisi veya yakınları aleyhine tanıklıktan çekinme","fikralar":["(1) Tanık, kendisini veya 45 inci maddenin birinci fıkrasında gösterilen kişileri ceza kovuşturmasına uğratabilecek nitelikte olan sorulara cevap vermekten çekinebilir. Tanığa cevap vermekten çekinebileceği önceden bildirilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:210":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"210","baslik":"Duruşmada okunmayacak belgeler","fikralar":["(1) Olayın delili, bir tanığın açıklamalarından ibaret ise, bu tanık duruşmada mutlaka dinlenir. Daha önce yapılan dinleme sırasında düzenlenmiş tutanağın veya yazılı bir açıklamanın okunması dinleme yerine geçemez.","(2) Tanıklıktan çekinebilecek olan kişi, duruşmada tanıklıktan çekindiğinde, önceki ifadesine ilişkin tutanak okunamaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:150":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"150","baslik":"Müdafiin görevlendirilmesi","fikralar":["(Değişik: 6/12/2006 – 5560/21 md.)","(1) Şüpheli veya sanıktan kendisine bir müdafi seçmesi istenir. Şüpheli veya sanık, müdafi seçebilecek durumda olmadığını beyan ederse, istemi halinde bir müdafi görevlendirilir.","(2) Müdafii bulunmayan şüpheli veya sanık; çocuk, kendisini savunamayacak derecede malul veya sağır ve dilsiz ise, istemi aranmaksızın bir müdafi görevlendirilir.","(3) Alt sınırı beş yıldan fazla hapis cezasını gerektiren suçlardan dolayı yapılan soruşturma ve kovuşturmada ikinci fıkra hükmü uygulanır.","(4) Zorunlu müdafilikle ilgili diğer hususlar, Türkiye Barolar Birliğinin görüşü alınarak çıkarılacak yönetmelikle düzenlenir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:101":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"101","baslik":"Tutuklama kararı","fikralar":["(1) Soruşturma evresinde şüphelinin tutuklanmasına Cumhuriyet savcısının istemi üzerine sulh ceza hâkimi tarafından, kovuşturma evresinde sanığın tutuklanmasına Cumhuriyet savcısının istemi üzerine veya re'sen mahkemece karar verilir. Bu istemlerde mutlaka gerekçe gösterilir ve adlî kontrol uygulamasının yetersiz kalacağını belirten hukukî ve fiilî nedenlere yer verilir.","(2) (Değişik: 2/7/2012-6352/97 md.) Tutuklamaya, tutuklamanın devamına veya bu husustaki bir tahliye isteminin reddine ilişkin kararlarda;","a) Kuvvetli suç şüphesini,","b) Tutuklama nedenlerinin varlığını,","c) Tutuklama tedbirinin ölçülü olduğunu,","d) (Ek:8/7/2021-7331/14 md.) Adli kontrol uygulamasının yetersiz kalacağını,","gösteren deliller somut olgularla gerekçelendirilerek açıkça gösterilir. Kararın içeriği şüpheli veya sanığa sözlü olarak bildirilir, ayrıca bir örneği yazılmak suretiyle kendilerine verilir ve bu husus kararda belirtilir.","(3) Tutuklama istenildiğinde, şüpheli veya sanık, kendisinin seçeceği veya baro tarafından görevlendirilecek bir müdafiin yardımından yararlanır.","(4) Tutuklama kararı verilmezse, şüpheli veya sanık derhâl serbest bırakılır.","(5) Bu madde ile 100 üncü madde gereğince verilen kararlara itiraz edilebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:74":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"74","baslik":"Gözlem altına alınma","fikralar":["(1) Fiili işlediği yolunda kuvvetli şüpheler bulunan şüpheli veya sanığın akıl hastası olup olmadığını, akıl hastası ise ne zamandan beri hasta olduğunu ve bunun, kişinin davranışları üzerindeki etkilerini saptamak için; uzman hekimin önerisi üzerine, Cumhuriyet savcısının ve müdafiin dinlenmesinden sonra resmî bir sağlık kurumunda gözlem altına alınmasına, soruşturma evresinde sulh ceza hâkimi, kovuşturma evresinde mahkeme tarafından karar verilebilir.","(2) Şüpheli veya sanığın müdafii yoksa hâkim veya mahkemenin istemi üzerine, baro tarafından bir müdafi görevlendirilir.","(3) Gözlem süresi üç haftayı geçemez. Bu sürenin yetmeyeceği anlaşılırsa resmî sağlık kurumunun istemi üzerine, her seferinde üç haftayı geçmemek üzere ek süreler verilebilir; ancak sürelerin toplamı üç ayı geçemez.","(4) Gözlem altına alınma kararına karşı itiraz yoluna gidilebilir; itiraz, kararın yerine getirilmesini durdurur.","(5) Bu madde hükmü, 223 üncü maddenin sekizinci fıkrası gereğince yargılamanın durması kararı verilmesi gereken hâllerde de uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:149":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"149","baslik":"Şüphelinin veya sanığın müdafi seçimi","fikralar":["(1) Şüpheli veya sanık, soruşturma ve kovuşturmanın her aşamasında bir veya birden fazla müdafiin yardımından yararlanabilir; kanunî temsilcisi varsa, o da şüpheliye veya sanığa müdafi seçebilir.","(2) Soruşturma evresinde, ifade almada en çok üç avukat hazır bulunabilir. (Ek cümle: 3/10/2016-KHK-676/1 md.; Aynen kabul: 1/2/2018-7070/1 md.) Örgüt faaliyeti çerçevesinde işlenen suçlar bakımından yürütülen kovuşturmalarda, duruşmada en çok üç avukat hazır bulunabilir.","(3) Soruşturma ve kovuşturma evrelerinin her aşamasında avukatın, şüpheli veya sanıkla görüşme, ifade alma veya sorgu süresince yanında olma ve hukukî yardımda bulunma hakkı engellenemez, kısıtlanamaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:154":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"154","baslik":"Müdafi ile görüşme","fikralar":["(1) Şüpheli veya sanık, vekâletname aranmaksızın müdafii ile her zaman ve konuşulanları başkalarının duyamayacağı bir ortamda görüşebilir. Bu kişilerin müdafii ile yazışmaları denetime tâbi tutulamaz.","(2) (Ek: 3/10/2016-KHK-676/3 md.; Aynen kabul: 1/2/2018-7070/3 md.) Türk Ceza Kanununun İkinci Kitap Dördüncü Kısım Dördüncü, Beşinci, Altıncı ve Yedinci Bölümlerinde tanımlanan suçlar ve Terörle Mücadele Kanunu kapsamına giren suçlar ile örgüt faaliyeti çerçevesinde işlenen uyuşturucu ve uyarıcı madde imâl ve ticareti suçları bakımından gözaltındaki şüphelinin müdafi ile görüşme hakkı Cumhuriyet savcısının istemi üzerine, hâkim kararıyla yirmidört saat süreyle kısıtlanabilir; bu zaman zarfında ifade alınamaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:148":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"148","baslik":"İfade alma ve sorguda yasak usuller","fikralar":["(1) Şüphelinin ve sanığın beyanı özgür iradesine dayanmalıdır. Bunu engelleyici nitelikte kötü davranma, işkence, ilâç verme, yorma, aldatma, cebir veya tehditte bulunma, bazı araçları kullanma gibi bedensel veya ruhsal müdahaleler yapılamaz.","(2) Kanuna aykırı bir yarar vaat edilemez.","(3) Yasak usullerle elde edilen ifadeler rıza ile verilmiş olsa da delil olarak değerlendirilemez.","(4) Müdafi hazır bulunmaksızın kollukça alınan ifade, hâkim veya mahkeme huzurunda şüpheli veya sanık tarafından doğrulanmadıkça hükme esas alınamaz.","(5) Şüphelinin aynı olayla ilgili olarak yeniden ifadesinin alınması ihtiyacı ortaya çıktığında, bu işlem ancak Cumhuriyet savcısı tarafından yapılabilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"pvsk:4/A":{"kanun":"Polis Vazife ve Salâhiyet Kanunu","kisa":"PVSK","madde":"4/A","baslik":"Durdurma ve kimlik sorma","fikralar":["(Ek: 2/6/2007-5681/1 md.)","Polis, kişileri ve araçları;","a) Bir suç veya kabahatin işlenmesini önlemek,","b) Suç işlendikten sonra kaçan faillerin yakalanmasını sağlamak, işlenen suç veya kabahatlerin faillerinin kimliklerini tespit etmek,","c) Hakkında yakalama emri ya da zorla getirme kararı verilmiş olan kişileri tespit etmek,","ç) Kişilerin hayatı, vücut bütünlüğü veya malvarlığı bakımından ya da topluma yönelik mevcut veya muhtemel bir tehlikeyi önlemek,","amacıyla durdurabilir.","Durdurma yetkisinin kullanılabilmesi için polisin tecrübesine ve içinde bulunulan durumdan edindiği izlenime dayanan makul bir sebebin bulunması gerekir. Süreklilik arz edecek, fiilî durum ve keyfilik oluşturacak şekilde durdurma işlemi yapılamaz.","Polis, durdurduğu kişiye durdurma sebebini bildirir ve durdurma sebebine ilişkin sorular sorabilir; kimliğini veya bulundurulması gerekli diğer belgelerin ibraz edilmesini isteyebilir.","Durdurma süresi, durdurma sebebine esas teşkil eden işlemin gerçekleştirilmesi için zorunlu olan süreden fazla olamaz.","Durdurma sebebinin ortadan kalkması halinde kişilerin ve araçların ayrılmalarına izin verilir.","Polis, durdurduğu kişi üzerinde veya aracında silah veya tehlike oluşturan diğer bir eşyanın bulunduğu hususunda yeterli şüphenin varlığı halinde, kendisine veya başkalarına zarar verilmesini önlemek amacına yönelik gerekli tedbirleri alabilir. Bu amaçla kişinin üzerindeki elbisenin çıkarılması veya aracın, dışarıdan bakıldığında içerisi görünmeyen bölümlerinin açılması istenemez. (Ek cümleler: 27/3/2015-6638/1 md.) Ancak, el ile dıştan kontrol hariç, (İptal ibare: Anayasa Mahkemesinin 4/5/2017 tarihli ve E.: 2015/41, K.: 2017/98 sayılı Kararı ile) (…) Kolluk amirinin kararı yirmi dört saat içinde görevli hâkimin onayına sunulur. Bu fıkra kapsamında yapılan araç aramalarına ilişkin olarak kişiye, arama gerekçesini de içeren bir belge verilir.","Bu Kanun ve diğer kanunların verdiği görevlerin yerine getirilmesi sırasında, polis tarafından gerekli işlemler için durdurulan kişiler ve araçlarla ilgili hükümler saklıdır.","Polis, görevini yerine getirirken, kendisinin polis olduğunu belirleyen belgeyi gösterdikten sonra, kişilere kimliğini sorabilir. Bu kişilere kimliğini ispatlamaları hususunda gerekli kolaylık gösterilir.","Belgesinin bulunmaması, açıklamada bulunmaktan kaçınması veya gerçeğe aykırı beyanda bulunması dolayısıyla ya da sair surette kimliği belirlenemeyen kişi tutularak durumdan derhal Cumhuriyet savcısı haberdar edilir. Bu kişi, kimliği açık bir şekilde anlaşılıncaya kadar gözaltına alınır ve gerekirse tutuklanır. Gözaltına ve tutuklamaya karar verme yetkisi ve usûlü bakımından 5271 sayılı Ceza Muhakemesi Kanunu hükümleri uygulanır.","Kimliğinin tespiti amacıyla tutulan kişiye, kimliği tespit edildikten sonra ve talepte bulunması halinde, bu amaçla tutulduğuna ve tutulma süresine dair bir belge verilir. Kişinin kimliğinin belirlenmesi durumunda, bu nedenle gözaltına alınma veya tutuklanma haline derhal son verilir.","Nüfusa kayıtlı olmadığı için kimliği tespit edilemeyen kişilerin nüfusa kayıtlarının temini için gerekli işlemler yapıldıktan sonra, 5 inci maddeye göre fotoğraf ve parmak izi tespit edilerek kayda alınır.","Kimliği tespit edilemeyen kişinin yabancı olduğunun anlaşılması halinde, 5682 sayılı Pasaport Kanunu ve 5683 sayılı Yabancıların Türkiye’de İkamet ve Seyahatleri Hakkında Kanun hükümlerine göre işlem yapılır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2559&MevzuatTur=1&MevzuatTertip=3","indirilme":"2026-12-27"},"cmk:9":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"9","baslik":"Davaların birleştirilerek açılması","fikralar":["(1) Bağlantılı suçlardan her biri değişik mahkemelerin görevine giriyorsa, bunlar hakkında birleştirilmek suretiyle yüksek görevli mahkemede dava açılabilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:90":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"90","baslik":"Yakalama ve yakalanan kişi hakkında yapılacak işlemler","fikralar":["(1) Aşağıda belirtilen hâllerde, herkes tarafından geçici olarak yakalama yapılabilir:","a) Kişiye suçu işlerken rastlanması.","b) Suçüstü bir fiilden dolayı izlenen kişinin kaçması olasılığının bulunması veya hemen kimliğini belirleme olanağının bulunmaması.","(2) Kolluk görevlileri, tutuklama kararı veya yakalama emri düzenlenmesini gerektiren ve gecikmesinde sakınca bulunan hâllerde; Cumhuriyet savcısına veya âmirlerine derhâl başvurma olanağı bulunmadığı takdirde, yakalama yetkisine sahiptirler.","(3) Soruşturma ve kovuşturması şikâyete bağlı olmakla birlikte, çocuklara, beden veya akıl hastalığı, malûllük veya güçsüzlükleri nedeniyle kendilerini idareden aciz bulunanlara karşı işlenen suçüstü hallerinde kişinin yakalanması şikâyete bağlı değildir.","(4) (Değişik: 25/5/2005 – 5353/7 md.) Kolluk, yakalandığı sırada kaçmasını, kendisine veya başkalarına zarar vermesini önleyecek tedbirleri aldıktan sonra, yakalanan kişiye kanunî haklarını derhal bildirir.","(5) (Değişik: 25/5/2005 – 5353/7 md.) Birinci fıkraya göre yakalanıp kolluğa teslim edilen veya ikinci fıkra uyarınca görevlilerce yakalanan kişi ve olay hakkında Cumhuriyet savcısına hemen bilgi verilerek, emri doğrultusunda işlem yapılır.","(6) Yakalama emrine konu işlemin yerine getirilmesi nedeniyle yakalama emrinin çıkarılma amacının ortadan kalkması durumunda mahkeme, hâkim veya Cumhuriyet savcısı tarafından yakalama emrinin derhâl iadesi istenir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:160":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"160","baslik":"Bir suçun işlendiğini öğrenen Cumhuriyet savcısının görevi","fikralar":["(1) Cumhuriyet savcısı, ihbar veya başka bir suretle bir suçun işlendiği izlenimini veren bir hâli öğrenir öğrenmez kamu davasını açmaya yer olup olmadığına karar vermek üzere hemen işin gerçeğini araştırmaya başlar.","(2) Cumhuriyet savcısı, maddî gerçeğin araştırılması ve adil bir yargılamanın yapılabilmesi için, emrindeki adlî kolluk görevlileri marifetiyle, şüphelinin lehine ve aleyhine olan delilleri toplayarak muhafaza altına almakla ve şüphelinin haklarını korumakla yükümlüdür."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:116":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"116","baslik":"Şüpheli veya sanıkla ilgili arama","fikralar":["(1) Yakalanabileceği veya suç delillerinin elde edilebileceği hususunda makul şüphe varsa; şüphelinin veya sanığın üstü, eşyası, konutu, işyeri veya ona ait diğer yerler aranabilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:170":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"170","baslik":"Kamu davasını açma görevi","fikralar":["(1) Kamu davasını açma görevi, Cumhuriyet savcısı tarafından yerine getirilir.","(2) Soruşturma evresi sonunda toplanan deliller, suçun işlendiği hususunda yeterli şüphe oluşturuyorsa; Cumhuriyet savcısı, bir iddianame düzenler.","(3) Görevli ve yetkili mahkemeye hitaben düzenlenen iddianamede;","a) Şüphelinin kimliği,","b) Müdafii,","c) Maktul, mağdur veya suçtan zarar görenin kimliği,","d) Mağdurun veya suçtan zarar görenin vekili veya kanunî temsilcisi,","e) Açıklanmasında sakınca bulunmaması halinde ihbarda bulunan kişinin kimliği,","f) Şikâyette bulunan kişinin kimliği,","g) Şikâyetin yapıldığı tarih,","h) Yüklenen suç ve uygulanması gereken kanun maddeleri,","i) Yüklenen suçun işlendiği yer, tarih ve zaman dilimi,","j) Suçun delilleri,","k) Şüphelinin tutuklu olup olmadığı; tutuklanmış ise, gözaltına alma ve tutuklama tarihleri ile bunların süreleri,","Gösterilir.","(4) İddianamede, yüklenen suçu oluşturan olaylar, mevcut delillerle ilişkilendirilerek açıklanır; yüklenen suçu oluşturan olaylar ve suçun delilleriyle ilgisi bulunmayan bilgilere yer verilmez.","(5) İddianamenin sonuç kısmında, şüphelinin sadece aleyhine olan hususlar değil, lehine olan hususlar da ileri sürülür.","(6) İddianamenin sonuç kısmında, işlenen suç dolayısıyla ilgili kanunda öngörülen ceza ve güvenlik tedbirlerinden hangilerine hükmedilmesinin istendiği; suçun tüzel kişinin faaliyeti çerçevesinde işlenmesi halinde, ilgili tüzel kişi hakkında uygulanabilecek olan güvenlik tedbiri açıkça belirtilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"internet:8":{"kanun":"İnternet Ortamında Yapılan Yayınların Düzenlenmesi ve Bu Yayınlar Yoluyla İşlenen Suçlarla Mücadele Edilmesi Hakkında Kanun","kisa":"5651","madde":"8","baslik":"İçeriğin çıkarılması ve erişimin engellenmesi kararları ile yerine getirilmesi","fikralar":["(1) İnternet ortamında yapılan ve içeriği aşağıdaki suçları oluşturduğu hususunda yeterli şüphe sebebi bulunan yayınlarla ilgili olarak içeriğin çıkarılmasına ve/veya erişimin engellenmesine karar verilir:","a) 26/9/2004 tarihli ve 5237 sayılı Türk Ceza Kanununda yer alan;","1) İntihara yönlendirme (madde 84),","2) Çocukların cinsel istismarı (madde 103, birinci fıkra),","3) Uyuşturucu veya uyarıcı madde kullanılmasını kolaylaştırma (madde 190),","4) Sağlık için tehlikeli madde temini (madde 194),","5) Müstehcenlik (madde 226),","6) Fuhuş (madde 227),","7) Kumar oynanması için yer ve imkân sağlama (madde 228),","suçları.","b) 25/7/1951 tarihli ve 5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanunda yer alan suçlar.","c) (Ek:25/3/2020-7226/32 md.) 29/4/1959 tarihli ve 7258 sayılı Futbol ve Diğer Spor Müsabakalarında Bahis ve Şans Oyunları Düzenlenmesi Hakkında Kanunda yer alan suçlar.","ç) (Ek:13/10/2022-7418/32 md.) 1/11/1983 tarihli ve 2937 sayılı Devlet İstihbarat Hizmetleri ve Milli İstihbarat Teşkilatı Kanununun 27 nci maddesinin birinci ve ikinci fıkrasında yer alan suçlar.","(2) İçeriğin çıkarılması ve/veya erişimin engellenmesi kararı, soruşturma evresinde hâkim, kovuşturma evresinde ise mahkeme tarafından verilir. Soruşturma evresinde, gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısı tarafından da içeriğin çıkarılmasına ve/veya erişimin engellenmesine karar verilebilir. Bu durumda Cumhuriyet savcısı kararını yirmidört saat içinde hâkimin onayına sunar ve hâkim, kararını en geç yirmidört saat içinde verir. Bu süre içinde kararın onaylanmaması halinde tedbir, Cumhuriyet savcısı tarafından derhal kaldırılır. (Ek cümle: 6/2/2014-6518/92 md.) Erişimin engellenmesi kararı, amacı gerçekleştirecek nitelikte görülürse belirli bir süreyle sınırlı olarak da verilebilir. Koruma tedbiri olarak verilen içeriğin çıkarılmasına ve/veya erişimin engellenmesine ilişkin karara 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu hükümlerine göre itiraz edilebilir.","(3) Hâkim, mahkeme veya Cumhuriyet savcısı tarafından verilen içeriğin çıkarılması ve/veya erişimin engellenmesi kararının birer örneği, gereği yapılmak üzere Başkanlığa gönderilir.","(4) İçeriği birinci fıkrada belirtilen suçları oluşturan yayınlara ilişkin olarak (…) erişimin engellenmesi kararı re’sen Başkan tarafından verilir. (Değişik cümle:29/7/2020-7253/4 md.) Bu karar, ilgili içerik ve yer sağlayıcılar ile erişim sağlayıcısına bildirilerek gereğinin yerine getirilmesi istenir.","(5) İçeriğin çıkarılması ve/veya erişimin engellenmesi kararının gereği, derhal ve en geç kararın bildirilmesi anından itibaren dört saat içinde yerine getirilir.","(6) Başkan tarafından verilen içeriğin çıkarılması ve/veya erişimin engellenmesi kararının konusunu oluşturan yayını yapanların kimliklerinin belirlenmesi halinde, Başkan tarafından, Cumhuriyet başsavcılığına suç duyurusunda bulunulur.","(7) Soruşturma sonucunda kovuşturmaya yer olmadığı kararı verilmesi halinde, içeriğin çıkarılması ve/veya erişimin engellenmesi kararı kendiliğinden hükümsüz kalır. Bu durumda Cumhuriyet savcısı, hükümsüz kalan içeriğin çıkarılması ve/veya erişimin engellenmesi kararına konu internet adresini belirtmek suretiyle, kovuşturmaya yer olmadığı kararının bir örneğini Başkanlığa gönderir.","(8) Kovuşturma evresinde beraat kararı verilmesi halinde, içeriğin çıkarılması ve/veya erişimin engellenmesi kararı kendiliğinden hükümsüz kalır. Bu durumda mahkemece hükümsüz kalan içeriğin çıkarılması ve/veya erişimin engellenmesi kararına konu internet adresini belirtmek suretiyle, beraat kararının bir örneği Başkanlığa gönderilir.","(9) Konusu birinci fıkrada sayılan suçları oluşturan içeriğin yayından çıkarılması halinde; erişimin engellenmesi kararı, soruşturma evresinde Cumhuriyet savcısı, kovuşturma evresinde mahkeme tarafından kaldırılır.","(10) Koruma tedbiri olarak verilen içeriğin çıkarılması ve/veya erişimin engellenmesi kararının gereğini yerine getirmeyen içerik, yer veya erişim sağlayıcılarının sorumluları, fiil daha ağır cezayı gerektiren başka bir suç oluşturmadığı takdirde, beş yüz günden üç bin güne kadar adli para cezası ile cezalandırılır.","(11) İdarî tedbir olarak verilen içeriğin çıkarılması ve/veya erişimin engellenmesi kararının yerine getirilmemesi halinde, Başkan tarafından (…) onbin Yeni Türk Lirasından yüzbin Yeni Türk Lirasına kadar idarî para cezası verilir. İdarî para cezasının verildiği andan itibaren yirmidört saat içinde erişim sağlayıcı tarafından kararın yerine getirilmemesi halinde Başkanlığın talebi üzerine (…) Kurum tarafından yetkilendirmenin iptaline karar verilebilir.","(12) Bu Kanunda tanımlanan kabahatler dolayısıyla (…) Başkanlık tarafından verilen idarî para cezalarına ilişkin kararlara karşı, 6/1/1982 tarihli ve 2577 sayılı İdarî Yargılama Usulü Kanunu hükümlerine göre kanun yoluna başvurulabilir.","(13) (Ek: 5/11/2008-5809/67 md.) İşlemlerin yürütülmesi için Başkanlığa gönderilen hakim ve mahkeme kararlarına 4/12/2004 tarihli ve 5271 sayılı Ceza Muhakemesi Kanunu hükümlerine göre Başkanlık tarafından itiraz edilebilir.","(14) (Ek: 12/7/2013-6495/47 md.) 14/3/2007 tarihli ve 5602 sayılı Şans Oyunları Hasılatından Alınan Vergi, Fon ve Payların Düzenlenmesi Hakkında Kanunun 3 üncü maddesinin birinci fıkrasının (ç) bendinde tanımlanan kurum ve kuruluşlar, kendi görev alanına giren suçların internet ortamında işlendiğini tespit etmeleri hâlinde, bu yayınlarla ilgili olarak erişimin engellenmesi kararı alabilirler. Erişimin engellenmesi kararları uygulanmak üzere Başkanlığa gönderilir.","(15) (Ek: 26/2/2014-6527/17 md.) Bu maddeye göre soruşturma aşamasında verilen hâkim kararı ile 9 uncu ve 9/A maddesine göre verilen hâkim kararı birden fazla sulh ceza mahkemesi bulunan yerlerde Hâkimler ve Savcılar Yüksek Kurulu tarafından belirlenen sulh ceza mahkemeleri tarafından verilir.","(16) (Ek: 10/9/2014-6552/127 md.; İptal: Anayasa Mahkemesinin 2/10/2014 tarihli ve E.: 2014/149, K.: 2014/151 sayılı Kararı ile.)","(17) (Ek:17/10/2019-7188/36 md.) Bu maddenin ikinci, dördüncü ve ondördüncü fıkraları kapsamında verilen erişimin engellenmesi kararları, ihlalin gerçekleştiği yayın, kısım, bölüm ile ilgili olarak (URL vb. şeklinde) içeriğe erişimin engellenmesi yöntemiyle verilir. Ancak, teknik olarak ihlale ilişkin içeriğe erişimin engellenmesi yapılamadığı veya ilgili içeriğe erişimin engellenmesi yoluyla ihlalin önlenemediği durumlarda, internet sitesinin tümüne yönelik olarak erişimin engellenmesi kararı verilebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5651&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-27"},"cmk:100":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"100","baslik":"Tutuklama nedenleri","fikralar":["(1) Kuvvetli suç şüphesinin varlığını gösteren somut delillerin ve bir tutuklama nedeninin bulunması halinde, şüpheli veya sanık hakkında tutuklama kararı verilebilir. İşin önemi, verilmesi beklenen ceza veya güvenlik tedbiri ile ölçülü olmaması halinde, tutuklama kararı verilemez.","(2) Aşağıdaki hallerde bir tutuklama nedeni var sayılabilir:","a) Şüpheli veya sanığın kaçması, saklanması veya kaçacağı şüphesini uyandıran somut olgular varsa.","b) Şüpheli veya sanığın davranışları;","1. Delilleri yok etme, gizleme veya değiştirme,","2. Tanık, mağdur veya başkaları üzerinde baskı yapılması girişiminde bulunma,","Hususlarında kuvvetli şüphe oluşturuyorsa.","(3) Aşağıdaki suçların işlendiği hususunda somut delillere dayanan kuvvetli şüphe sebeplerinin varlığı halinde, tutuklama nedeni var sayılabilir:","a) 26.9.2004 tarihli ve 5237 sayılı Türk Ceza Kanununda yer alan;","1. Soykırım ve insanlığa karşı suçlar (madde 76, 77, 78),","2. (Ek:6/12/2019-7196/58 md.) Göçmen kaçakçılığı ve insan ticareti (madde 79, 80)","3. Kasten öldürme (madde 81, 82, 83),","4.(Ek: 6/12/2006 – 5560/17 md.) Kasten yaralama (madde 86, fıkra 3, bent b, e ve f) ve neticesi sebebiyle ağırlaşmış kasten yaralama (madde 87),","5. İşkence (madde 94, 95)","6. Cinsel saldırı (birinci fıkra hariç, madde 102),","7. Çocukların cinsel istismarı (madde 103),","8.(Ek: 6/12/2006 – 5560/17 md.) Hırsızlık (madde 141, 142) ve yağma (madde 148, 149),","9. Uyuşturucu veya uyarıcı madde imal ve ticareti (madde 188),","10. Suç işlemek amacıyla örgüt kurma (iki, yedi ve sekizinci fıkralar hariç, madde 220),","11. Devletin Güvenliğine Karşı Suçlar (madde 302, 303, 304, 307, 308),","12. Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar (madde 309, 310, 311, 312, 313, 314, 315),","b) 10.7.1953 tarihli ve 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanunda tanımlanan silah kaçakçılığı (madde 12) suçları.","c) 18.6.1999 tarihli ve 4389 sayılı Bankalar Kanununun 22 nci maddesinin (3) ve (4) numaralı fıkralarında tanımlanan zimmet suçu.","d) 10.7.2003 tarihli ve 4926 sayılı Kaçakçılıkla Mücadele Kanununda tanımlanan ve hapis cezasını gerektiren suçlar.","e) 21.7.1983 tarihli ve 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanununun 68 ve 74 üncü maddelerinde tanımlanan suçlar.","f) 31.8.1956 tarihli ve 6831 sayılı Orman Kanununun 110 uncu maddesinin dört ve beşinci fıkralarında tanımlanan kasten orman yakma suçları.","g) (Ek: 27/3/2015-6638/14 md.) 6/10/1983 tarihli ve 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanununun 33 üncü maddesinde sayılan suçlar.","h) (Ek: 27/3/2015-6638/14 md.) 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanununun 7 nci maddesinin üçüncü fıkrasında belirtilen suçlar.","i) (Ek:12/5/2022-7406/9 md.) Kadına karşı işlenen kasten yaralama suçu.","j) (Ek:12/5/2022-7406/9 md.) Sağlık kurum ve kuruluşlarında görev yapan personele karşı görevleri sırasında veya görevleri dolayısıyla işlenen kasten yaralama suçu.","k) (Ek:10/10/2024-7528/35 md.) Millî Eğitim Bakanlığına bağlı resmî eğitim kurumlarında yönetici, öğretmen, usta öğretici, yabancı uyruklu öğrencilerin eğitimine yönelik Millî Eğitim Bakanlığı tarafından yürütülen projelerde öğretici/öğretmen veya rehber danışman; özel öğretim kurumlarında yönetici, öğretmen, uzman öğretici ve usta öğretici olarak görev yapanlar ile Millî Eğitim Bakanlığına bağlı resmî eğitim kurumları ve özel öğretim kurumlarında ders ücreti karşılığı ders okutanlara ve diğer kamu kurum ve kuruluşlarında görev yapan öğretmenlere karşı görevleri sırasında veya görevleri sebebiyle işlenen kasten yaralama suçu.","(4) (Değişik: 2/7/2012-6352/96 md.) Sadece adlî para cezasını gerektiren suçlarda veya vücut dokunulmazlığına karşı kasten işlenenler hariç olmak üzere hapis cezasının üst sınırı iki yıldan fazla olmayan suçlarda tutuklama kararı verilemez."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:109":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"109","baslik":"Adlî kontrol","fikralar":["(1) (Değişik: 2/7/2012-6352/98 md.) Bir suç sebebiyle yürütülen soruşturmada, 100 üncü maddede belirtilen tutuklama sebeplerinin varlığı halinde, şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir.","(2) Kanunda tutuklama yasağı öngörülen hallerde de, adlî kontrole ilişkin hükümler uygulanabilir.","(3) Adlî kontrol, şüphelinin aşağıda gösterilen bir veya birden fazla yükümlülüğe tabi tutulmasını içerir:","a) Yurt dışına çıkamamak.","b) Hâkim tarafından belirlenen yerlere, belirtilen süreler içinde düzenli olarak başvurmak.","c) Hâkimin belirttiği merci veya kişilerin çağrılarına ve gerektiğinde meslekî uğraşlarına ilişkin veya eğitime devam konularındaki kontrol tedbirlerine uymak.","d) Her türlü taşıtları veya bunlardan bazılarını kullanamamak ve gerektiğinde kaleme, makbuz karşılığında sürücü belgesini teslim etmek.","e) Özellikle uyuşturucu, uyarıcı veya uçucu maddeler ile alkol bağımlılığından arınmak amacıyla, hastaneye yatmak dahil, tedavi veya muayene tedbirlerine tâbi olmak ve bunları kabul etmek.","f) Şüphelinin parasal durumu göz önünde bulundurularak, miktarı ve bir defada veya birden çok taksitlerle ödeme süreleri, Cumhuriyet savcısının isteği üzerine hâkimce belirlenecek bir güvence miktarını yatırmak.","g) Silâh bulunduramamak veya taşıyamamak, gerektiğinde sahip olunan silâhları makbuz karşılığında adlî emanete teslim etmek.","h) Cumhuriyet savcısının istemi üzerine hâkim tarafından miktarı ve ödeme süresi belirlenecek parayı suç mağdurunun haklarını güvence altına almak üzere aynî veya kişisel güvenceye bağlamak.","i) Aile yükümlülüklerini yerine getireceğine ve adlî kararlar gereğince ödemeye mahkûm edildiği nafakayı düzenli olarak ödeyeceğine dair güvence vermek.","j) (Ek: 2/7/2012-6352/98 md.) Konutunu terk etmemek.","k) (Ek: 2/7/2012-6352/98 md.) Belirli bir yerleşim bölgesini terk etmemek.","l) (Ek: 2/7/2012-6352/98 md.) Belirlenen yer veya bölgelere gitmemek.","(4) (Ek: 25/5/2005 – 5353/14 md.) (Mülga: 2/7/2012-6352/98 md.) (Yeniden Düzenleme:14/4/2020-7242/15 md.) Maruz kaldığı ağır bir hastalık veya engellilik nedeniyle ceza infaz kurumu koşullarında hayatını yalnız idame ettiremediği 13/12/2004 tarihli ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 16 ncı maddesinin üçüncü fıkrası uyarınca tespit edilen şüpheli ile gebe olan veya doğurduğu tarihten itibaren altı ay geçmemiş bulunan kadın şüphelinin tutuklanması yerine adlî kontrol altına alınmasına karar verilebilir. Hakkında mahkûmiyet hükmü verilmiş ve bu hükümle ilgili olarak istinaf veya temyiz kanun yoluna başvurulmuş olması hâlinde, UYAP kayıtlarını incelemek suretiyle hükmü veren ilk derece mahkemesi de adlî kontrol kararı verebilir.","(5) Hâkim veya Cumhuriyet savcısı (d) bendinde belirtilen yükümlülüğün uygulamasında şüphelinin meslekî uğraşılarında araç kullanmasına sürekli veya geçici olarak izin verebilir.","(6) Adlî kontrol altında geçen süre, şahsî hürriyeti sınırlama sebebi sayılarak cezadan mahsup edilemez. Bu hüküm, maddenin üçüncü fıkrasının (e) ve (j) bentlerinde belirtilen hallerde uygulanmaz. (Ek cümle:8/7/2021-7331/15 md.) Ancak, (j) bendinde belirtilen konutunu terk etmemek yükümlülüğü altında geçen her iki gün, cezanın mahsubunda bir gün olarak dikkate alınır.","(7) (Ek: 6/12/2006 – 5560/19 md.) Kanunlarda öngörülen tutukluluk sürelerinin dolması nedeniyle salıverilenler hakkında adlî kontrole ilişkin hükümler uygulanabilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:135":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"135","baslik":"İletişimin tespiti, dinlenmesi ve kayda alınması","fikralar":["(1) (Değişik: 21/2/2014–6526/12 md.) Bir suç dolayısıyla yapılan soruşturma ve kovuşturmada, suç işlendiğine ilişkin somut delillere dayanan kuvvetli şüphe sebeplerinin varlığı ve başka suretle delil elde edilmesi imkânının bulunmaması durumunda, hâkim veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısının kararıyla şüpheli veya sanığın telekomünikasyon yoluyla iletişimi dinlenebilir, kayda alınabilir ve sinyal bilgileri değerlendirilebilir. Cumhuriyet savcısı kararını derhâl hâkimin onayına sunar ve hâkim, kararını en geç yirmi dört saat içinde verir. Sürenin dolması veya hâkim tarafından aksine karar verilmesi hâlinde tedbir Cumhuriyet savcısı tarafından derhâl kaldırılır. (Mülga son iki cümle: 24/11/2016-6763/26 md.)","(2) (Ek: 21/2/2014–6526/12 md.) Talepte bulunulurken hakkında bu madde uyarınca tedbir kararı verilecek hattın veya iletişim aracının sahibini ve biliniyorsa kullanıcısını gösterir belge veya rapor eklenir.","(3) Şüpheli veya sanığın tanıklıktan çekinebilecek kişilerle arasındaki iletişimi kayda alınamaz. Kayda alma gerçekleştikten sonra bu durumun anlaşılması hâlinde, alınan kayıtlar derhâl yok edilir.","(4) Birinci fıkra hükmüne göre verilen kararda, yüklenen suçun türü, hakkında tedbir uygulanacak kişinin kimliği, iletişim aracının türü, telefon numarası veya iletişim bağlantısını tespite imkân veren kodu, tedbirin türü, kapsamı ve süresi belirtilir. Tedbir kararı en çok iki ay için verilebilir; bu süre, bir ay daha uzatılabilir. (Ek cümle: 25/5/2005 – 5353/17 md.) Ancak, örgütün faaliyeti çerçevesinde işlenen suçlarla ilgili olarak gerekli görülmesi halinde, hâkim yukarıdaki sürelere ek olarak her defasında bir aydan fazla olmamak ve toplam üç ayı geçmemek üzere uzatılmasına karar verebilir.","(5) Şüpheli veya sanığın yakalanabilmesi için, mobil telefonun yeri, hâkim veya gecikmesinde sakınca bulunan hallerde Cumhuriyet savcısının kararına istinaden tespit edilebilir. Bu hususa ilişkin olarak verilen kararda, mobil telefon numarası ve tespit işleminin süresi belirtilir. Tespit işlemi en çok iki ay için yapılabilir; bu süre, bir ay daha uzatılabilir.","(6) (Ek: 2/12/2014-6572/42 md.) Şüpheli ve sanığın telekomünikasyon yoluyla iletişiminin tespiti, soruşturma aşamasında hâkim veya gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısı, kovuşturma aşamasında mahkeme kararına istinaden yapılır. Kararda, yüklenen suçun türü, hakkında tedbir uygulanacak kişinin kimliği, iletişim aracının türü, telefon numarası veya iletişim bağlantısını tespite imkân veren kodu ve tedbirin süresi belirtilir. (Ek cümleler: 24/11/2016-6763/26 md.) Cumhuriyet savcısı kararını yirmi dört saat içinde hâkimin onayına sunar ve hâkim, kararını en geç yirmi dört saat içinde verir. Sürenin dolması veya hâkim tarafından aksine karar verilmesi hâlinde kayıtlar derhâl imha edilir.","(7) Bu madde hükümlerine göre alınan karar ve yapılan işlemler, tedbir süresince gizli tutulur.","(8) Bu madde kapsamında dinleme, kayda alma ve sinyal bilgilerinin değerlendirilmesine ilişkin hükümler ancak aşağıda sayılan suçlarla ilgili olarak uygulanabilir:","a) Türk Ceza Kanununda yer alan;","1. Göçmen kaçakçılığı ve insan ticareti (madde 79, 80) ile organ veya doku ticareti (madde 91),","2. Kasten öldürme (madde 81, 82, 83),","3. İşkence (madde 94, 95),","4. Cinsel saldırı (birinci fıkra hariç, madde 102),","5. Çocukların cinsel istismarı (madde 103),","6. (Ek: 21/2/2014 – 6526/12 md.) Nitelikli hırsızlık (madde 142) ve yağma (madde 148, 149) ile nitelikli dolandırıcılık (madde 158),","7. Uyuşturucu veya uyarıcı madde imal ve ticareti (madde 188),","8. Parada sahtecilik (madde 197),","9. (Mülga: 21/2/2014 – 6526/12 md.; Yeniden düzenleme: 24/11/2016-6763/26 md.) Suç işlemek amacıyla örgüt kurma (madde 220, fıkra üç),","10. (Ek: 25/5/2005 – 5353/17 md.) Fuhuş (madde 227),","11. İhaleye fesat karıştırma (madde 235),","12. (Ek: 24/11/2016-6763/26 md.) Tefecilik (madde 241),","13. Rüşvet (madde 252),","14. Suçtan kaynaklanan malvarlığı değerlerini aklama (madde 282),","15. (Değişik: 2/12/2014-6572/42 md.) Devletin birliğini ve ülke bütünlüğünü bozmak (madde 302) ,","16. (Ek: 2/12/2014-6572/42 md.) Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar (madde 309, 311, 312, 313, 314, 315, 316),","17. Devlet Sırlarına Karşı Suçlar ve Casusluk (madde 328, 329, 330, 331, 333, 334, 335, 336, 337) suçları.","b) Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanunda tanımlanan silah kaçakçılığı (madde 12) suçları.","c) (Ek: 25/5/2005 – 5353/17 md.) Bankalar Kanununun 22 nci maddesinin (3) ve (4) numaralı fıkralarında tanımlanan zimmet suçu,","d) Kaçakçılıkla Mücadele Kanununda tanımlanan ve hapis cezasını gerektiren suçlar.","e) Kültür ve Tabiat Varlıklarını Koruma Kanununun 68 ve 74 üncü maddelerinde tanımlanan suçlar.","(9) Bu maddede belirlenen esas ve usuller dışında hiç kimse, bir başkasının telekomünikasyon yoluyla iletişimini dinleyemez ve kayda alamaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:140":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"140","baslik":"Teknik araçlarla izleme","fikralar":["(1) Aşağıdaki suçların işlendiği hususunda somut delillere dayanan kuvvetli şüphe sebepleri bulunması ve başka suretle delil elde edilememesi hâlinde, şüpheli veya sanığın kamuya açık yerlerdeki faaliyetleri ve işyeri teknik araçlarla izlenebilir, ses veya görüntü kaydı alınabilir:","a) Türk Ceza Kanununda yer alan;","1. Göçmen kaçakçılığı ve insan ticareti (madde 79, 80) ile organ veya doku ticareti (madde 91),","2. Kasten öldürme (madde 81, 82, 83),","3. (Ek:21/2/2014–6526/14 md.) Nitelikli hırsızlık (madde 142) ve yağma (madde 148, 149) ile nitelikli dolandırıcılık (madde 158),","4. Uyuşturucu veya uyarıcı madde imal ve ticareti (madde 188),","5. Parada sahtecilik (madde 197),","6. (Mülga:21/2/2014–6526/14 md.; Yeniden düzenleme: 24/11/2016-6763/28 md.) Suç işlemek amacıyla örgüt kurma (madde 220, fıkra üç),","7. (Ek: 25/5/2005 – 5353/19 md.) Fuhuş (madde 227)","8. İhaleye fesat karıştırma (madde 235),","9. (Ek: 24/11/2016-6763/28 md.) Tefecilik (madde 241),","10. Rüşvet (madde 252),","11. Suçtan kaynaklanan malvarlığı değerlerini aklama (madde 282),","12. (Değişik: 2/12/2014-6572/43 md.) Devletin birliğini ve ülke bütünlüğünü bozmak (madde 302),","13. (Ek: 2/12/2014-6572/43 md.) Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar (madde 309, 311, 312, 313, 314, 315, 316),","14. Devlet Sırlarına Karşı Suçlar ve Casusluk (madde 328, 329, 330, 331, 333, 334, 335, 336, 337),","Suçları.","b) Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanunda tanımlanan silah kaçakçılığı (madde 12) suçları.","c) Kaçakçılıkla Mücadele Kanununda tanımlanan ve hapis cezasını gerektiren suçlar.","d) Kültür ve Tabiat Varlıklarını Koruma Kanununun 68 ve 74 üncü maddelerinde tanımlanan suçlar.","(2) (Değişik: 24/11/2016-6763/28 md.) Teknik araçlarla izlemeye hâkim, gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısı tarafından karar verilir. Cumhuriyet savcısı tarafından verilen kararlar yirmi dört saat içinde hâkim onayına sunulur. Hâkim kararını en geç yirmi dört saat içinde verir. Sürenin dolması veya hâkim tarafından aksine karar verilmesi hâlinde kayıtlar derhâl imha edilir.","(3) (Değişik:21/2/2014–6526/14 md.) Teknik araçlarla izleme kararı en çok üç haftalık süre için verilebilir. Bu süre gerektiğinde bir hafta daha uzatılabilir. Ancak, örgütün faaliyeti çerçevesinde işlenen suçlarla ilgili olarak gerekli görülmesi hâlinde, hâkim yukarıdaki sürelere ek olarak her defasında bir haftadan fazla olmamak ve toplam dört haftayı geçmemek üzere uzatılmasına karar verebilir. (Ek cümle: 15/8/2017-KHK-694/143 md.; Aynen kabul: 1/2/2018-7078/138 md.) Teknik araçlarla izleme tedbiri ile birlikte gizli soruşturmacı görevlendirilmesi halinde bu fıkrada belirtilen süreler bir kat artırılarak uygulanır.","(4) Elde edilen deliller, yukarıda sayılan suçlarla ilgili soruşturma ve kovuşturma dışında kullanılamaz; ceza kovuşturması bakımından gerekli olmadığı taktirde Cumhuriyet savcısının gözetiminde derhâl yok edilir.","(5) Bu madde hükümleri, kişinin konutunda uygulanamaz."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:217":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"217","baslik":"Delilleri takdir yetkisi","fikralar":["(1) Hâkim, kararını ancak duruşmaya getirilmiş ve huzurunda tartışılmış delillere dayandırabilir. Bu deliller hâkimin vicdanî kanaatiyle serbestçe takdir edilir.","(2) Yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:102":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"102","baslik":"Tutuklulukta geçecek süre","fikralar":["(1) (Değişik: 6/12/2006 – 5560/18 md.) Ağır ceza mahkemesinin görevine girmeyen işlerde tutukluluk süresi en çok bir yıldır. Ancak bu süre, zorunlu hallerde gerekçeleri gösterilerek altı ay daha uzatılabilir.","(2) Ağır ceza mahkemesinin görevine giren işlerde, tutukluluk süresi en çok iki yıldır. Bu süre, zorunlu hallerde, gerekçesi gösterilerek uzatılabilir; uzatma süresi toplam üç yılı, 5237 sayılı Türk Ceza Kanununun İkinci Kitap Dördüncü Kısım Dördüncü, Beşinci, Altıncı ve Yedinci Bölümünde tanımlanan suçlar ile 12/4/1991 tarihli ve 3713 sayılı Terörle Mücadele Kanunu kapsamına giren suçlarda beş yılı geçemez.","(3) Bu maddede öngörülen uzatma kararları, Cumhuriyet savcısının, şüpheli veya sanık ile müdafiinin görüşleri alındıktan sonra verilir.","(4) (Ek:17/10/2019-7188/18 md.) Soruşturma evresinde tutukluluk süresi, ağır ceza mahkemesinin görevine girmeyen işler bakımından altı ayı, ağır ceza mahkemesinin görevine giren işler bakımından ise bir yılı geçemez. Ancak, Türk Ceza Kanununun İkinci Kitap Dördüncü Kısım Dördüncü, Beşinci, Altıncı ve Yedinci Bölümünde tanımlanan suçlar, Terörle Mücadele Kanunu kapsamına giren suçlar ve toplu olarak işlenen suçlar bakımından bu süre en çok bir yıl altı ay olup, gerekçesi gösterilerek altı ay daha uzatılabilir.","(5) (Ek:17/10/2019-7188/18 md.) Bu maddede öngörülen tutukluluk süreleri, fiili işlediği sırada on beş yaşını doldurmamış çocuklar bakımından yarı oranında, on sekiz yaşını doldurmamış çocuklar bakımından ise dörtte üç oranında uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:108":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"108","baslik":"Tutukluluğun incelenmesi","fikralar":["(1) Soruşturma evresinde şüphelinin tutukevinde bulunduğu süre içinde ve en geç otuzar günlük süreler itibarıyla tutukluluk hâlinin devamının gerekip gerekmeyeceği hususunda, Cumhuriyet savcısının istemi üzerine sulh ceza hâkimi tarafından 100 üncü madde hükümleri göz önünde bulundurularak, şüpheli veya müdafii dinlenilmek suretiyle karar verilir.","(2) Tutukluluk durumunun incelenmesi, yukarıdaki fıkrada öngörülen süre içinde şüpheli tarafından da istenebilir.","(3) Hâkim veya mahkeme, tutukevinde bulunan sanığın tutukluluk hâlinin devamının gerekip gerekmeyeceğine her oturumda veya koşullar gerektirdiğinde oturumlar arasında ya da birinci fıkrada öngörülen süre içinde de re'sen karar verir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:110/A":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"110/A","baslik":"Adli kontrol altında geçecek süre","fikralar":["(Ek:8/7/2021-7331/17 md.)","(1) Ağır ceza mahkemesinin görevine girmeyen işlerde adli kontrol süresi en çok iki yıldır. Ancak bu süre, zorunlu hâllerde gerekçesi gösterilerek bir yıl daha uzatılabilir.","(2) Ağır ceza mahkemesinin görevine giren işlerde, adli kontrol süresi en çok üç yıldır. Bu süre, zorunlu hâllerde, gerekçesi gösterilerek uzatılabilir; uzatma süresi toplam üç yılı, Türk Ceza Kanununun İkinci Kitap Dördüncü Kısım Dördüncü, Beşinci, Altıncı ve Yedinci Bölümünde tanımlanan suçlar ile Terörle Mücadele Kanunu kapsamına giren suçlarda dört yılı geçemez.","(3) Bu maddede öngörülen adli kontrol süreleri, çocuklar bakımından yarı oranında uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"cmk:110":{"kanun":"Ceza Muhakemesi Kanunu","kisa":"CMK","madde":"110","baslik":"Adlî kontrol kararı ve hükmedecek merciler","fikralar":["(1) Şüpheli, Cumhuriyet savcısının istemi ve sulh ceza hâkiminin kararı ile soruşturma evresinin her aşamasında adlî kontrol altına alınabilir.","(2) Hâkim, Cumhuriyet savcısının istemiyle, adlî kontrol uygulamasında şüpheliyi bir veya birden çok yeni yükümlülük altına koyabilir; kontrolun içeriğini oluşturan yükümlülükleri bütünüyle veya kısmen kaldırabilir, değiştirebilir veya şüpheliyi bunlardan bazılarına uymaktan geçici olarak muaf tutabilir.","(3) 109 uncu madde ile bu maddenin birinci ve ikinci fıkra hükümleri, gerekli görüldüğünde, görevli ve yetkili diğer yargı mercileri tarafından da, kovuşturma evresinin her aşamasında uygulanır.","(4) (Ek:8/7/2021-7331/16 md.) Şüpheli veya sanığın adli kontrol yükümlülüğünün devamının gerekip gerekmeyeceği hususunda en geç dört aylık aralıklarla; soruşturma evresinde Cumhuriyet savcısının istemi üzerine sulh ceza hâkimi, kovuşturma evresinde ise resen mahkeme tarafından 109 uncu madde hükümleri göz önünde bulundurularak karar verilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"pvsk:9":{"kanun":"Polis Vazife ve Salâhiyet Kanunu","kisa":"PVSK","madde":"9","baslik":"Önleme araması","fikralar":["(Değişik: 2/6/2007-5681/3 md.)","Polis, tehlikenin veya suç işlenmesinin önlenmesi amacıyla usûlüne göre verilmiş sulh ceza hâkiminin kararı veya bu sebeplere bağlı olarak gecikmesinde sakınca bulunan hâllerde mülkî âmirin vereceği yazılı emirle; kişilerin üstlerini, araçlarını, özel kâğıtlarını ve eşyasını arar; alınması gereken tedbirleri alır, suç delillerini koruma altına alarak 5271 sayılı Ceza Muhakemesi Kanunu hükümlerine göre gerekli işlemleri yapar.","Arama talep yazısında, arama için makul sebeplerin oluştuğunun gerekçeleriyle birlikte gösterilmesi gerekir.","Arama kararında veya emrinde;","a) Aramanın sebebi,","b) Aramanın konusu ve kapsamı,","c) Aramanın yapılacağı yer,","ç) Aramanın yapılacağı zaman ve geçerli olacağı süre,","belirtilir.","Önleme araması aşağıdaki yerlerde yapılabilir:","a) 2911 sayılı Toplantı ve Gösteri Yürüyüşleri Kanunu kapsamına giren toplantı ve gösteri yürüyüşlerinin yapıldığı yerde veya yakın çevresinde.","b) Özel hukuk tüzel kişileri ile kamu kurumu niteliğindeki meslek kuruluşları veya sendikaların genel kurul toplantılarının yapıldığı yerin yakın çevresinde.","c) Halkın topluca bulunduğu veya toplanabileceği yerlerde.","ç) Eğitim ve öğretim özgürlüğünün sağlanması için her derecede eğitim ve öğretim kurumlarının idarecilerinin talebiyle ve 20 nci maddenin ikinci fıkrasının (A) bendindeki koşula uygun olarak girilecek yüksek öğretim kurumlarının içinde, bunların yakın çevreleri ile giriş ve çıkışlarında.","d) Umumî veya umuma açık yerlerde.","e) Her türlü toplu taşıma araçlarında, seyreden taşıtlarda.","Konutta, yerleşim yerinde ve kamuya açık olmayan işyerlerinde ve eklentilerinde önleme araması yapılamaz.","Spor karşılaşması, miting, konser, festival, toplantı ve gösteri yürüyüşünün düzenlendiği veya aniden toplulukların oluştuğu hallerde gecikmesinde sakınca bulunan hal var sayılır.","Polis, tehlikenin önlenmesi veya bertaraf edilmesi amacıyla güvenliğini sağladığı bina ve tesislere gelenlerin; herhangi bir emir veya karar olmasına bakılmaksızın, üstünü, aracını ve eşyasını teknik cihazlarla, gerektiğinde el ile kontrol etmeye ve aramaya yetkilidir. Bu yerlere girmek isteyenler kimliklerini sorulmaksızın ibraz etmek zorundadırlar. Milletlerarası anlaşmalar hükümleri saklıdır.","Önleme aramasının sonucu, arama kararı veya emri veren merci veya makama bir tutanakla bildirilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2559&MevzuatTur=1&MevzuatTertip=3","indirilme":"2026-12-27"}},"rozetler":{},"sorular":null,"tablo_liste":[{"id":"t-cekinme","ad":"Tanıklıktan çekinme hâlleri","grup":"Deliller","html":"<table>\n<thead>\n<tr>\n<th>Dayanak<\/th>\n<th>Kim, neden<\/th>\n<th>Kapsam<\/th>\n<th>Not<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:45\">m. 45<\/a><\/td>\n<td>Nişanlı, eş (evlilik bitse de), üstsoy-altsoy, 3. derece kan ve 2. derece kayın hısmı, evlatlık<\/td>\n<td>Tanıklığın tamamı<\/td>\n<td>Dinlenmeden önce bildirilir; her an çekinebilir<\/td>\n<\/tr>\n<tr>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:46\" data-f=\"1\">m. 46/1<\/a>-a<\/td>\n<td>Avukat, stajyer, yardımcı<\/td>\n<td>Meslek sırrı<\/td>\n<td>İlgilinin rızası olsa da çekinebilir<\/td>\n<\/tr>\n<tr>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:46\" data-f=\"1\">m. 46/1<\/a>-b, c<\/td>\n<td>Hekim ve sağlık mensubu; mali müşavir, noter<\/td>\n<td>Meslek sırrı<\/td>\n<td>İlgili rıza gösterirse çekinemez<\/td>\n<\/tr>\n<tr>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:47\">m. 47<\/a><\/td>\n<td>Devlet sırrı<\/td>\n<td>Alt sınır 5 yıl ve üstü suçta yalnız hâkim dinler<\/td>\n<td>Daha hafif suçta sır anlatılmaz<\/td>\n<\/tr>\n<tr>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:48\">m. 48<\/a><\/td>\n<td>Herkes (kendisi veya <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:45\" data-f=\"1\">m. 45/1<\/a>'deki yakını)<\/td>\n<td>Yalnız suçlayabilecek soru<\/td>\n<td>Önceden bildirilir<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<table>\n<thead>\n<tr>\n<th>Sonuç<\/th>\n<th>Kural<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Hatırlatmadan alınan beyan<\/td>\n<td>Hukuka aykırı delil, hükme esas alınamaz<\/td>\n<\/tr>\n<tr>\n<td>Duruşmada çekinme<\/td>\n<td>Önceki ifade okunamaz (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:210\" data-f=\"2\">m. 210/2<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Yemin (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:45\">m. 45<\/a>'teki kişi)<\/td>\n<td>Verip vermemek hâkimde; tanık yemin etmeyebilir<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-mudafilik","ad":"Müdafilik","grup":"Deliller","html":"<table>\n<thead>\n<tr>\n<th>Hâl<\/th>\n<th>Kural<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Zorunlu müdafilik<\/td>\n<td>Çocuk, malul, sağır ve dilsiz; alt sınırı 5 yıldan fazla hapis (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:150\" data-f=\"2\">m. 150/2<\/a>-3)<\/td>\n<\/tr>\n<tr>\n<td>Tutuklama istenmesi<\/td>\n<td>Cezaya bakılmaz, müdafi zorunlu (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:101\" data-f=\"3\">m. 101/3<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Gözlem altına alma<\/td>\n<td>Müdafi zorunlu (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:74\">m. 74<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>İhtiyari müdafilik<\/td>\n<td>Kişi isterse (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:150\" data-f=\"1\">m. 150/1<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Avukat sayısı<\/td>\n<td>İfade almada en çok 3; örgüt suçu duruşmasında en çok 3 (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:149\" data-f=\"2\">m. 149/2<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>24 saat kısıtlama<\/td>\n<td>Sayılan suçlarda hâkim kararıyla; bu sürede ifade alınamaz (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:154\" data-f=\"2\">m. 154/2<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Müdafisiz kolluk ifadesi<\/td>\n<td>Mahkemede doğrulanmadıkça hükme esas alınamaz (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:148\" data-f=\"4\">m. 148/4<\/a>)<\/td>\n<\/tr>\n<tr>\n<td>Yeniden ifade<\/td>\n<td>Yalnız savcı alır (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:148\" data-f=\"5\">m. 148/5<\/a>)<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-onleme-koruma","ad":"Önleme tedbiri ve koruma tedbiri","grup":"Genel","html":"<table>\n<thead>\n<tr>\n<th>Ölçüt<\/th>\n<th>Önleme tedbiri<\/th>\n<th>Koruma tedbiri<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Zaman<\/td>\n<td>Suçtan önce<\/td>\n<td>Soruşturma ve kovuşturma<\/td>\n<\/tr>\n<tr>\n<td>Amaç<\/td>\n<td>Suçu ve tehlikeyi önlemek<\/td>\n<td>Delil, hazır bulundurma, infaz<\/td>\n<\/tr>\n<tr>\n<td>Nitelik<\/td>\n<td>İdari<\/td>\n<td>Adli<\/td>\n<\/tr>\n<tr>\n<td>Dayanak<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2559&MevzuatTur=1&MevzuatTertip=3\" data-a=\"pvsk:4/A\">PVSK m. 4/A<\/a>, <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:9\">m. 9<\/a>; PVSK ek m. 7<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:90\">CMK m. 90<\/a> ve sonrası<\/td>\n<\/tr>\n<tr>\n<td>Şüphe<\/td>\n<td>Makul sebep, tehlike<\/td>\n<td>Tedbire göre makul veya kuvvetli şüphe<\/td>\n<\/tr>\n<tr>\n<td>Savcı<\/td>\n<td>Yetkisi yok<\/td>\n<td>Soruşturmayı yürütür<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-suphe","ad":"Şüphe dereceleri","grup":"Genel","html":"<table>\n<thead>\n<tr>\n<th>Şüphe<\/th>\n<th>Ne için<\/th>\n<th>Madde<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Makul sebep<\/td>\n<td>Durdurma, önleme<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2559&MevzuatTur=1&MevzuatTertip=3\" data-a=\"pvsk:4/A\">PVSK m. 4/A<\/a><\/td>\n<\/tr>\n<tr>\n<td>Başlangıç şüphesi<\/td>\n<td>Soruşturmaya başlama<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:160\">m. 160<\/a><\/td>\n<\/tr>\n<tr>\n<td>Makul şüphe<\/td>\n<td>Adli arama<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:116\">m. 116<\/a><\/td>\n<\/tr>\n<tr>\n<td>Yeterli şüphe<\/td>\n<td>İddianame; internette erişimin engellenmesi<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:170\" data-f=\"2\">m. 170/2<\/a>; <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5651&MevzuatTur=1&MevzuatTertip=5\" data-a=\"internet:8\">5651 m. 8<\/a><\/td>\n<\/tr>\n<tr>\n<td>Kuvvetli şüphe<\/td>\n<td>Tutuklama, adli kontrol, gözlem altına alma, iletişimin denetlenmesi, teknik izleme<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:100\">m. 100<\/a>, <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:109\">m. 109<\/a>, <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:74\">m. 74<\/a>, <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:135\">m. 135<\/a>, <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:140\">m. 140<\/a><\/td>\n<\/tr>\n<tr>\n<td>Vicdani kanaat<\/td>\n<td>Mahkûmiyet<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:217\">m. 217<\/a><\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-karar","ad":"Kim karar verir?","grup":"Karar ve süre","html":"<table>\n<thead>\n<tr>\n<th>Tedbir<\/th>\n<th>Kural<\/th>\n<th>Gecikmede sakınca<\/th>\n<th>Onay<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Yakalama emri<\/td>\n<td>Sulh ceza hâkimi; kovuşturmada mahkeme<\/td>\n<td>Kaçan için savcı ve kolluk<\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>Gözaltı<\/td>\n<td>Savcı<\/td>\n<td>Sayılan suçlarda suçüstünde kolluk amiri<\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>Tutuklama<\/td>\n<td>Sulh ceza hâkimi; mahkeme<\/td>\n<td>Yok<\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>Adli kontrol<\/td>\n<td>Sulh ceza hâkimi; mahkeme<\/td>\n<td>Yok<\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>Adli arama<\/td>\n<td>Hâkim<\/td>\n<td>Savcı; ulaşılamazsa kolluk amiri (konut ve kapalı yerde kolluk amiri olamaz)<\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>Önleme araması<\/td>\n<td>Sulh ceza hâkimi<\/td>\n<td>Mülki amir<\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>İletişimin denetlenmesi<\/td>\n<td>Hâkim<\/td>\n<td>Savcı<\/td>\n<td>Derhâl sunulur, 24 saatte karar<\/td>\n<\/tr>\n<tr>\n<td>Teknik araçlarla izleme<\/td>\n<td>Hâkim<\/td>\n<td>Savcı<\/td>\n<td>24 saatte sunulur, 24 saatte karar<\/td>\n<\/tr>\n<tr>\n<td>Erişimin engellenmesi<\/td>\n<td>Hâkim; kovuşturmada mahkeme<\/td>\n<td>Savcı<\/td>\n<td>24 saatte sunulur, 24 saatte karar<\/td>\n<\/tr>\n<tr>\n<td>Beden muayenesi (iç)<\/td>\n<td>Hâkim veya mahkeme<\/td>\n<td>Savcı<\/td>\n<td>24 saatte sunulur, 24 saatte karar<\/td>\n<\/tr>\n<tr>\n<td>Moleküler genetik inceleme<\/td>\n<td>Yalnız hâkim<\/td>\n<td>Yok<\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>Fizik kimliğin tespiti<\/td>\n<td>Savcı<\/td>\n<td><\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>Gözlem altına alma<\/td>\n<td>Sulh ceza hâkimi; mahkeme<\/td>\n<td>Yok<\/td>\n<td><\/td>\n<\/tr>\n<tr>\n<td>Tanığa disiplin hapsi<\/td>\n<td>Mahkeme; soruşturmada sulh ceza hâkimi<\/td>\n<td><\/td>\n<td><\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-sureler","ad":"Yakalama ve gözaltı süreleri","grup":"Karar ve süre","html":"<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Süre<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Gözaltı (bireysel suç)<\/td>\n<td>Yakalama anından 24 saat<\/td>\n<\/tr>\n<tr>\n<td>Yol süresi<\/td>\n<td>En çok 12 saat, süreye eklenir<\/td>\n<\/tr>\n<tr>\n<td>Toplu suçta uzatma<\/td>\n<td>Her defasında 1 gün, en çok 3 gün<\/td>\n<\/tr>\n<tr>\n<td>Kolluk amiri gözaltısı<\/td>\n<td>24 saat; toplumsal olay ve toplu suçta 48 saat<\/td>\n<\/tr>\n<tr>\n<td>Yakalama emriyle yakalanan<\/td>\n<td>24 saatte yetkili hâkim önüne, yoksa SEGBİS<\/td>\n<\/tr>\n<tr>\n<td>Zorla getirilen<\/td>\n<td>24 saat içinde makam önüne<\/td>\n<\/tr>\n<tr>\n<td>Başvuruyu inceleme<\/td>\n<td>Sulh ceza hâkimi 24 saatte karar verir<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-tutukluluk","ad":"Azami tutukluluk süreleri","grup":"Karar ve süre","html":"<table>\n<thead>\n<tr>\n<th>İş<\/th>\n<th>Soruşturmada en çok<\/th>\n<th>Toplam (uzatmayla)<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Ağır ceza dışı<\/td>\n<td>6 ay<\/td>\n<td>1 yıl + 6 ay<\/td>\n<\/tr>\n<tr>\n<td>Ağır ceza<\/td>\n<td>1 yıl<\/td>\n<td>2 yıl; uzatma toplam 3 yıl<\/td>\n<\/tr>\n<tr>\n<td>Devlet güvenliği, anayasal düzen, terör<\/td>\n<td>1 yıl 6 ay + 6 ay (toplu suçlarda da)<\/td>\n<td>2 yıl; uzatma toplam 5 yıl<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Çocuklarda 15 yaş altı yarı, 18 yaş altı dörtte üç (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:102\">m. 102<\/a>). İnceleme en geç 30 günde bir (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:108\">m. 108<\/a>).<\/p>"},{"id":"t-adli-kontrol","ad":"Adli kontrol süreleri","grup":"Karar ve süre","html":"<table>\n<thead>\n<tr>\n<th>İş<\/th>\n<th>En çok<\/th>\n<th>Uzatma<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Ağır ceza dışı<\/td>\n<td>2 yıl<\/td>\n<td>1 yıl<\/td>\n<\/tr>\n<tr>\n<td>Ağır ceza<\/td>\n<td>3 yıl<\/td>\n<td>Toplam 3 yıl; devlet güvenliği, anayasal düzen ve terör suçlarında 4 yıl<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Çocuklarda yarısı (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:110/A\">m. 110/A<\/a>). Devamı en geç 4 ayda bir denetlenir (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:110\" data-f=\"4\">m. 110/4<\/a>).<\/p>"},{"id":"t-arama","ad":"Kontrol, önleme araması, adli arama","grup":"Karar ve süre","html":"<table>\n<thead>\n<tr>\n<th><\/th>\n<th>Kontrol (yoklama)<\/th>\n<th>Önleme araması<\/th>\n<th>Adli arama<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Dayanak<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2559&MevzuatTur=1&MevzuatTertip=3\" data-a=\"pvsk:4/A\">PVSK m. 4/A<\/a><\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2559&MevzuatTur=1&MevzuatTertip=3\" data-a=\"pvsk:9\">PVSK m. 9<\/a><\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5271&MevzuatTur=1&MevzuatTertip=5\" data-a=\"cmk:116\">CMK m. 116<\/a>-119<\/td>\n<\/tr>\n<tr>\n<td>Zaman<\/td>\n<td>Durdurmada<\/td>\n<td>Suçtan önce<\/td>\n<td>Suçtan sonra<\/td>\n<\/tr>\n<tr>\n<td>Şüphe<\/td>\n<td>Yeterli şüphe (silah, tehlikeli eşya)<\/td>\n<td>Makul sebep<\/td>\n<td>Makul şüphe<\/td>\n<\/tr>\n<tr>\n<td>Karar<\/td>\n<td>Gerekmez<\/td>\n<td>Hâkim; mülki amir<\/td>\n<td>Hâkim; savcı; kolluk amiri<\/td>\n<\/tr>\n<tr>\n<td>Konut<\/td>\n<td>Yapılmaz<\/td>\n<td>Yapılamaz<\/td>\n<td>Hâkim veya savcı kararıyla<\/td>\n<\/tr>\n<tr>\n<td>İşlem tanığı<\/td>\n<td><\/td>\n<td><\/td>\n<td>Savcı yoksa iki kişi<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"}]}</script>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Başa dön
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Öğrenci notlarıdır; İZÜ ile resmi bir bağı yoktur.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Kopyaland\u0131", "clipboard.copy": "Kopyala", "search.result.more.one": "Bu sayfada 1 tane daha", "search.result.more.other": "Bu sayfada # tane daha", "search.result.none": "E\u015fle\u015fen dok\u00fcman bulunamad\u0131", "search.result.one": "1 dok\u00fcman bulundu", "search.result.other": "# dok\u00fcman bulundu", "search.result.placeholder": "Aramaya ba\u015flamak i\u00e7in yaz\u0131n", "search.result.term.missing": "Eksik", "select.version": "Versiyon se\u00e7"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../assets/intro.js?v=1b2e2dc564"></script>
+      
+        <script src="../../../assets/cam.js?v=2aadcef2a2"></script>
+      
+        <script src="../../../assets/izu.js?v=7849011374"></script>
+      
+        <script src="../../../assets/yilbasi.js?v=f78da08fb7"></script>
+      
+    
+  </body>
+</html>

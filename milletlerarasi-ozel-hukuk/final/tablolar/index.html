@@ -1,0 +1,3326 @@
+
+<!doctype html>
+<html lang="tr" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Öğrenci ders notları (resmi değildir)">
+      
+      
+      
+      
+        <link rel="prev" href="../pratikler/">
+      
+      
+        <link rel="next" href="../../vize/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Tablolar - İZÜ Hukuk Sınav Notları</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/tokens.css?v=472c6cc952">
+    
+      <link rel="stylesheet" href="../../../assets/glass.css?v=bef40b4d74">
+    
+      <link rel="stylesheet" href="../../../assets/intro.css?v=9597cba6d6">
+    
+      <link rel="stylesheet" href="../../../assets/izu.css?v=8ad5b6bf4b">
+    
+      <link rel="stylesheet" href="../../../assets/yilbasi.css?v=9f7943a7f2">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  
+  <meta name="robots" content="noindex, nofollow">
+  <script>
+    /* Arama dizini (~420 KB) her sayfada arka planda inip işleniyordu (telefonu yoruyordu, 2026-12-19).
+       Material'in search_index.json isteği (XMLHttpRequest), kullanıcı aramayı açana (ya da / s f tuşuna basana) kadar bekletilir. */
+    (function () {
+      var X = XMLHttpRequest.prototype, acik = X.open, gonder = X.send, bekleyen = [], birak = false;
+      X.open = function (yontem, adres) { this.__izuAra = /search_index\.json(\?|$)/.test(String(adres)); return acik.apply(this, arguments); };
+      X.send = function () {
+        if (this.__izuAra && !birak) { bekleyen.push([this, arguments]); return; }
+        return gonder.apply(this, arguments);
+      };
+      function ac() { if (birak) return; birak = true; bekleyen.splice(0).forEach(function (b) { gonder.apply(b[0], b[1]); }); }
+      document.addEventListener("change", function (e) { if (e.target && e.target.id === "__search") ac(); }, true);
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) ac(); }, true);
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) ac(); }, true);
+      document.addEventListener("keydown", function (e) { if (/^[/sf]$/.test(e.key) && !/INPUT|TEXTAREA/.test((e.target || {}).tagName || "")) ac(); }, true);
+    })();
+  </script>
+  <script>
+    /* Yılbaşı görünümü (yilbasi.css|js): sayfa çizilmeden <html data-yilbasi>. localStorage "izu-yilbasi" "0" ise kapalı.
+       Görünüm koyu çamla açılır; kullanıcının önceki açık/koyu tercihi "izu-yilbasi-once"de durur, kapatınca geri gelir. */
+    (function () {
+      var kok = document.documentElement, D = null;
+      try { D = window.localStorage; } catch (e) {}
+      var PALET = __md_scope.pathname + ".__palette", ONCE = "izu-yilbasi-once";
+      function girdi(sema) { return document.querySelector('input[name="__palette"][data-md-color-scheme="' + sema + '"]'); }
+      function sec(sema) { var g = girdi(sema); if (g && document.body.getAttribute("data-md-color-scheme") !== sema) { g.checked = true; g.dispatchEvent(new Event("change", { bubbles: true })); } }
+      function sakla() {   // önceki tercihi bir kez kaydet, koyuya geç
+        if (!D || D.getItem(ONCE) !== null) return;
+        D.setItem(ONCE, D.getItem(PALET) || "yok");
+        __md_set("__palette", { index: 1, color: { media: "(prefers-color-scheme: dark)", scheme: "slate", primary: "custom", accent: "indigo" } });
+      }
+      function acik() { try { return !D || D.getItem("izu-yilbasi") !== "0"; } catch (e) { return true; } }
+      function uygula() { kok.toggleAttribute("data-yilbasi", acik()); }
+      try { if (acik()) sakla(); } catch (e) {}
+      uygula();
+      window.izuYilbasi = function (ac) {
+        try {
+          D.setItem("izu-yilbasi", ac ? "1" : "0");
+          if (ac) { sakla(); sec("slate"); }
+          else {
+            var eski = D.getItem(ONCE); D.removeItem(ONCE);
+            var p = eski && eski !== "yok" ? JSON.parse(eski) : null;
+            sec(p && p.color ? p.color.scheme : matchMedia("(prefers-color-scheme: dark)").matches ? "slate" : "default");
+            if (p) D.setItem(PALET, eski); else if (eski) D.removeItem(PALET);
+          }
+        } catch (e) {}
+        kok.toggleAttribute("data-yilbasi", ac);
+      };
+      addEventListener("pageshow", uygula);
+      addEventListener("storage", function (e) { if (!e.key || e.key === "izu-yilbasi") uygula(); });
+    })();
+  </script>
+  <script>
+    /* Tema: Material'in seçimini <html data-mode> olarak yansıt (renk değişkenleri buna bağlı) */
+    (function () {
+      var kok = document.documentElement;
+      function uygula(sema) { kok.dataset.mode = sema === "slate" ? "dark" : "light"; }
+      try {
+        var p = __md_get("__palette");
+        if (p && p.color && p.color.scheme) uygula(p.color.scheme);
+        else uygula(matchMedia("(prefers-color-scheme: dark)").matches ? "slate" : "default");
+      } catch (e) {}
+      new MutationObserver(function (_, gozcu) {
+        if (!document.body) return;
+        gozcu.disconnect();
+        var izle = function () { var s = document.body.getAttribute("data-md-color-scheme"); if (s) uygula(s); };
+        izle();
+        new MutationObserver(izle).observe(document.body, { attributes: true, attributeFilter: ["data-md-color-scheme"] });
+      }).observe(kok, { childList: true });
+    })();
+    /* Tarayıcının geri tuşu sayfayı önbellekten (bfcache) getirince eski tema görünmesin;
+       başka sekmede tema değişirse bu sekme de uysun. Seçim Material'in "__palette" kaydında. */
+    (function () {
+      function esitle() {
+        try {
+          var p = __md_get("__palette");
+          if (!p || !p.color || !document.body) return;
+          if (document.body.getAttribute("data-md-color-scheme") === p.color.scheme) return;
+          var girdi = document.querySelector('input[name="__palette"][data-md-color-scheme="' + p.color.scheme + '"]');
+          if (girdi) { girdi.checked = true; girdi.dispatchEvent(new Event("change", { bubbles: true })); }
+          else document.body.setAttribute("data-md-color-scheme", p.color.scheme);
+        } catch (e) {}
+      }
+      addEventListener("pageshow", esitle);
+      addEventListener("storage", function (e) { if (!e.key || /__palette$/.test(e.key)) esitle(); });
+      document.addEventListener("visibilitychange", function () { if (!document.hidden) esitle(); });
+    })();
+    /* Okuma ayarları: sayfa çizilmeden önce */
+    (function () {
+      var kok = document.documentElement;
+      try {
+        if (localStorage.getItem("izu-toc") === "kapali") kok.classList.add("izu-toc-kapali");
+      } catch (e) {}
+      /* Okuma modu (göz düğmesi): okuma paleti ve yazı düzeni */
+      function goz() {
+        try {
+          if (localStorage.getItem("izu-goz") === "1") kok.setAttribute("data-okuma", "");
+          else kok.removeAttribute("data-okuma");
+        } catch (e) {}
+      }
+      goz();
+      addEventListener("pageshow", goz);
+      addEventListener("storage", function (e) { if (!e.key || e.key === "izu-goz") goz(); });
+      try {
+        var a = JSON.parse(localStorage.getItem("izu-okuma") || "null");
+        if (a) {
+          if (a.boy) kok.style.setProperty("--izu-olcek", a.boy / 100);
+          if (a.satir) kok.style.setProperty("--izu-satir", a.satir);
+        }
+      } catch (e) {}
+    })();
+    /* Açılış animasyonu: oturumda bir kez (sekme kapanana dek). Sitede geri gelince tekrar oynamaz;
+       sayfa yenilenirse yeniden oynar. */
+    if (false) (function () {
+      var yenile = false, gorulmus = false;
+      try {
+        var n = performance.getEntriesByType("navigation")[0];
+        yenile = !!n && n.type === "reload";
+        gorulmus = sessionStorage.getItem("izu-intro") === "1";
+        sessionStorage.setItem("izu-intro", "1");
+      } catch (e) {}
+      if (yenile || !gorulmus) {
+        var kok = document.documentElement;
+        kok.classList.add("izu-intro-on");
+        /* Güvenlik: intro.js yüklenemez ya da hata verirse sayfa boş ekranda kalmasın */
+        setTimeout(function () {
+          if (kok.classList.contains("izu-hazir")) return;
+          kok.classList.remove("izu-intro-on");
+          var ov = document.getElementById("izu-intro");
+          if (ov) ov.hidden = true;
+        }, 4000);
+      }
+    })();
+  </script>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#tablolar" class="md-skip">
+          Ana içeriğe geç
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Başlık">
+    <a href="../../.." title="İZÜ Hukuk Sınav Notları" class="md-header__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            İZÜ Hukuk Sınav Notları
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Tablolar
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Karanlık mod"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Karanlık mod" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Aydınlık mod"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Aydınlık mod" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Ara" placeholder="Ara" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Ara">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Temizle" aria-label="Temizle" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Arama başlatılıyor
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigasyon" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="İZÜ Hukuk Sınav Notları" class="md-nav__button md-logo" aria-label="İZÜ Hukuk Sınav Notları" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1"/><path d="M12 5v15M8.5 20h7M4.5 7.5h15M4.5 7.5 2.5 13M4.5 7.5l2 5.5M19.5 7.5l-2 5.5M19.5 7.5l2 5.5M2.5 13h4a2 2 0 0 1-4 0M17.5 13h4a2 2 0 0 1-4 0"/></g></svg>
+
+    </a>
+    İZÜ Hukuk Sınav Notları
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ana sayfa
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Miras Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Miras Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../miras-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İş Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İş Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../is-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kıymetli Evrak Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kıymetli Evrak Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_2" id="__nav_4_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_3" id="__nav_4_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../kiymetli-evrak-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İdare Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İdare Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_2" id="__nav_5_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../idare-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Milletlerarası Özel Hukuk
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Milletlerarası Özel Hukuk
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_6_2" id="__nav_6_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_6_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_6_3" id="__nav_6_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_6_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Ceza Yargılaması Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ceza Yargılaması Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_2" id="__nav_7_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_7_3" id="__nav_7_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_7_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../ceza-yargilamasi-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    İcra ve İflas Hukuku
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    İcra ve İflas Hukuku
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_2" id="__nav_8_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Final
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Final
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/soru-bankasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soru Bankası
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/final/tablolar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tablolar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_8_3" id="__nav_8_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vize
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_8_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Vize
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/cikmislar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Çıkmışlar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/pratikler/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pratikler
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../icra-iflas-hukuku/vize/soru-bankasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Soru Bankası
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="İçindekiler">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+  
+
+
+
+
+<div class="izu-tepe"><a class="izu-geri lg-press" href="/milletlerarasi-ozel-hukuk/"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M12 5 7 10l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Dönem seçimi</span></a><details class="izu-pdf-menu"><summary class="izu-pdf lg-press" aria-label="PDF indir"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M10 3.5v9M6 9l4 4 4-4M4.5 16.5h11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>PDF</span></summary><div class="izu-pdf-liste"><a href="/pdf/milletlerarasi-ozel-hukuk-final-notlar.pdf" target="_blank" rel="noopener">Ders notu</a><a href="/pdf/milletlerarasi-ozel-hukuk-final-tablolar.pdf" target="_blank" rel="noopener">Tablolar</a></div></details></div>
+
+<h1 id="tablolar">Tablolar</h1>
+<div class="izu-ust">
+<nav class="izu-sekmeler" aria-label="Bölümler">
+<a class="lg-press" href="/milletlerarasi-ozel-hukuk/final/">Notlar</a>
+<a class="lg-press" href="/milletlerarasi-ozel-hukuk/final/cikmislar/">Çıkmışlar <span class="izu-sayi">86</span></a>
+<a class="lg-press" href="/milletlerarasi-ozel-hukuk/final/pratikler/">Pratikler <span class="izu-sayi">1</span></a>
+<a class="lg-press" href="/milletlerarasi-ozel-hukuk/final/tablolar/" aria-current="page">Tablolar <span class="izu-sayi">7</span></a>
+</nav>
+<nav class="izu-donem" aria-label="Dönem">
+<a class="lg-press" href="/milletlerarasi-ozel-hukuk/final/" aria-current="page">Final</a>
+<a class="lg-press" href="/milletlerarasi-ozel-hukuk/vize/">Vize</a>
+</nav></div>
+
+<div class="izu-tablo-ekran"><p class="izu-bos">Tablolar yükleniyor</p></div>
+
+<script type="application/json" class="izu-veri">{"maddeler":{"mohuk:12":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"12","baslik":"Nişanlılık","fikralar":["(1) Nişanlanma ehliyeti ve şartları taraflardan her birinin nişanlanma anındaki millî hukukuna tâbidir.","(2) Nişanlılığın hükümlerine ve sonuçlarına müşterek millî hukuk, taraflar ayrı vatandaşlıkta iseler Türk hukuku uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:7":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"7","baslik":"Hukukî işlemlerde şekil","fikralar":["(1) Hukukî işlemler, yapıldıkları ülke hukukunun veya o hukukî işlemin esası hakkında yetkili olan hukukun maddî hukuk hükümlerinin öngördüğü şekle uygun olarak yapılabilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:13":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"13","baslik":"Evlilik ve genel hükümleri","fikralar":["(1) Evlenme ehliyeti ve şartları, taraflardan her birinin evlenme anındaki millî hukukuna tâbidir.","(2) Evliliğin şekline yapıldığı ülke hukuku uygulanır.","(3) Evliliğin genel hükümleri, eşlerin müşterek millî hukukuna tâbidir. Tarafların ayrı vatandaşlıkta olmaları hâlinde müşterek mutad mesken hukuku, bulunmadığı takdirde Türk hukuku uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:15":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"15","baslik":"Evlilik malları","fikralar":["(1) Evlilik malları hakkında eşler evlenme anındaki mutad mesken veya millî hukuklarından birini açık olarak seçebilirler; böyle bir seçimin yapılmamış olması hâlinde evlilik malları hakkında eşlerin evlenme anındaki müşterek millî hukuku, bulunmaması hâlinde evlenme anındaki müşterek mutad mesken hukuku, bunun da bulunmaması hâlinde Türk hukuku uygulanır.","(2) Malların tasfiyesinde, taşınmazlar için bulundukları ülke hukuku uygulanır.","(3) Evlenmeden sonra yeni bir müşterek hukuka sahip olan eşler, üçüncü kişilerin hakları saklı kalmak üzere, bu yeni hukuka tâbi olabilirler."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:14":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"14","baslik":"Boşanma ve ayrılık","fikralar":["(1) Boşanma ve ayrılık sebepleri ve hükümleri, eşlerin müşterek millî hukukuna tâbidir. Tarafların ayrı vatandaşlıkta olmaları hâlinde müşterek mutad mesken hukuku, bulunmadığı takdirde Türk hukuku uygulanır.","(2) Boşanmış eşler arasındaki nafaka talepleri hakkında birinci fıkra hükmü uygulanır. Bu hüküm ayrılık ve evlenmenin butlanı hâlinde de geçerlidir.","(3) Boşanmada velâyet ve velâyete ilişkin sorunlar da birinci fıkra hükmüne tâbidir.","(4) Geçici tedbir taleplerine Türk hukuku uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:16":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"16","baslik":"Soybağının kurulması","fikralar":["(1) Soybağının kuruluşu, çocuğun doğum anındaki millî hukukuna, kurulamaması hâlinde çocuğun mutad meskeni hukukuna tâbidir. Soybağı bu hukuklara göre kurulamıyorsa, ananın veya babanın, çocuğun doğumu anındaki millî hukuklarına, bunlara göre kurulamaması hâlinde ana ve babanın, çocuğun doğumu anındaki müşterek mutad mesken hukukuna, buna göre de kurulamıyorsa çocuğun doğum yeri hukukuna tâbi olarak kurulur.","(2) Soybağı hangi hukuka göre kurulmuşsa iptali de o hukuka tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:17":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"17","baslik":"Soybağının hükümleri","fikralar":["(1) Soybağının hükümleri, soybağını kuran hukuka tâbidir. Ancak ana, baba ve çocuğun müşterek millî hukuku bulunuyorsa, soybağının hükümlerine o hukuk, bulunmadığı takdirde müşterek mutad mesken hukuku uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:18":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"18","baslik":"Evlât edinme","fikralar":["(1) Evlât edinme ehliyeti ve şartları, taraflardan her birinin evlât edinme anındaki millî hukukuna tâbidir.","(2) Evlât edinmeye ve edinilmeye diğer eşin rızası konusunda eşlerin millî hukukları birlikte uygulanır.","(3) Evlât edinmenin hükümleri evlât edinenin millî hukukuna, eşlerin birlikte evlât edinmesi hâlinde ise evlenmenin genel hükümlerini düzenleyen hukuka tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:19":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"19","baslik":"Nafaka","fikralar":["(1) Nafaka talepleri, nafaka alacaklısının mutad meskeni hukukuna tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:20":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"20","baslik":"Miras","fikralar":["(1) Miras ölenin millî hukukuna tâbidir. Türkiye'de bulunan taşınmazlar hakkında Türk hukuku uygulanır.","(2) Mirasın açılması sebeplerine, iktisabına ve taksimine ilişkin hükümler terekenin bulunduğu ülke hukukuna tâbidir.","(3) Türkiye'de bulunan mirasçısız tereke Devlete kalır.","(4) Ölüme bağlı tasarrufun şekline 7 nci madde hükmü uygulanır. Ölenin millî hukukuna uygun şekilde yapılan ölüme bağlı tasarruflar da geçerlidir.","(5) Ölüme bağlı tasarruf ehliyeti, tasarrufta bulunanın, tasarrufun yapıldığı andaki millî hukukuna tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:11":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"11","baslik":"Gaiplik veya ölmüş sayılma","fikralar":["(1) Gaiplik veya ölmüş sayılma kararı, hakkında karar verilecek kişinin millî hukukuna tâbidir. Millî hukukuna göre hakkında gaiplik veya ölmüş sayılma kararı verilemeyen kişinin mallarının Türkiye'de bulunması veya eşinin veya mirasçılardan birinin Türk vatandaşı olması hâlinde, Türk hukukuna göre gaiplik veya ölmüş sayılma kararı verilir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:21":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"21","baslik":"Aynî haklar","fikralar":["(1) Taşınırlar ve taşınmazlar üzerindeki mülkiyet hakkı ve diğer aynî haklar, işlem anında malların bulunduğu ülke hukukuna tâbidir.","(2) Taşınmakta olan mallar üzerindeki aynî haklara varma yeri hukuku uygulanır.","(3) Yer değişikliği hâlinde henüz kazanılmamış aynî haklar malın son bulunduğu ülke hukukuna tâbidir.","(4) Taşınmazlar üzerindeki aynî haklara ilişkin hukukî işlemlere şekil yönünden bu malların bulundukları ülke hukuku uygulanır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:22":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"22","baslik":"Taşıma araçları","fikralar":["(1) Hava, deniz ve raylı taşıma araçları üzerindeki aynî haklar, menşe ülke hukukuna tâbidir.","(2) Menşe ülke, hava ve deniz taşıma araçlarında aynî hakların tescil edildiği sicil yeri, deniz taşıma araçlarında bu sicil yeri yoksa bağlama limanı, raylı taşıma araçlarında ruhsat yeridir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"ttk:1320":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"1320","baslik":"A) Gemi alacaklısı hakkı veren alacaklar","fikralar":["(1) Geminin malikine, kiracısına, yöneticisine veya işletenine karşı doğmuş olan aşağıdaki alacaklar sahiplerine “gemi alacaklısı hakkı” verir:","a) Ülkelerine getirilme giderleri ve onlar adına ödenmesi gereken sosyal sigorta katılma payları da içinde olmak üzere, gemi adamlarına, gemide çalıştırılmakta olmaları dolayısıyla ödenecek ücretlere ve diğer tutarlara ilişkin istem hakları.","b) Geminin işletilmesi ile doğrudan doğruya ilgili olarak karada veya suda meydana gelen can kaybı veya diğer bedensel zararlardan doğan alacaklar.","c) Kurtarma ücreti.","d) Liman, kanal, diğer su yolları, karantina ve kılavuzluk için ödenecek resimler.","e) Gemide taşınan eşya, konteynerler ve yolcuların eşyalarına gelecek olan zıya veya hasar dışında, geminin işletilmesinin sebep olduğu maddi zıya veya hasardan doğan ve haksız fiile dayanan alacaklar.","f) Müşterek avarya garame payı alacakları.","(2) Birinci fıkranın (b) ve (e) bentlerinde yazılı alacaklar;","a) Deniz yolu ile petrol veya diğer tehlikeli ya da zararlı maddelerin taşınması ile bağlantılı olarak ortaya çıkıp da milletlerarası sözleşmelere yahut millî mevzuata göre kusursuz sorumluluk ve zorunlu sigorta ile ya da diğer yollardan teminat altına alınması öngörülen zararların,","b) Radyoaktif maddelerden veya radyoaktif maddelerin zehirli ya da patlayıcı maddeler veya nükleer yakıt yahut radyoaktif ürünler ya da atıklardan oluşan diğer tehlikeli maddeler ile bileşiminden kaynaklanan zararların,","sonucunu oluşturdukları veya bu zararlardan doğdukları takdirde, sahiplerine gemi alacaklısı hakkı vermezler.","(3) Türkiye’de yargı yoluyla ileri sürülen bir alacağın gemi alacaklısı hakkı verip vermediği, Türk hukuku uyarınca belirlenir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"ttk:1350":{"kanun":"Türk Ticaret Kanunu","kisa":"TTK","madde":"1350","baslik":"A) Uygulanacak hukuk","fikralar":["(1) Bir geminin ihtiyaten veya icraen haczi, cebrî icra yoluyla satışı ve mülkiyetin intikali de dâhil olmak üzere bu satışın sonuçları ve cebrî icraya ilişkin diğer bütün işlem ve tasarruflar, geminin bu işlem ve tasarrufların yapıldığı sırada bulunduğu ülkenin hukukuna tabidir. Şu kadar ki, Türk bayraklı bir geminin yurt dışında cebrî icra yoluyla satışı hâlinde, artırmayı yapan kurum veya ilgililer tarafından, bu satıştan en az otuz gün önce artırmanın;","a) Geminin kayıtlı olduğu Türk Gemi Siciline,","b) Geminin sicile kayıtlı malikine,","c) Gemi siciline tescil edilmiş diğer hakların ve alacakların sahiplerine,","bildirilmesi veya gideri ilgililer tarafından karşılanmak şartıyla bir internet haber sitesi ve tirajı ellibin üzerinde olan ve Türkiye düzeyinde dağıtımı yapılan gazetelerden biriyle ilan edilmesi zorunludur. Bu bildirim veya ilan yapılmaksızın geminin yurt dışında cebrî icra yoluyla satışı hâlinde kaydı silinemez ve gemi üzerinde Türk Gemi Siciline kayıtlı haklar ve alacaklar saklı kalır."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-24"},"mohuk:23":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"23","baslik":"Fikrî mülkiyete ilişkin haklara uygulanacak hukuk","fikralar":["(1) Fikrî mülkiyete ilişkin haklar, hangi ülkenin hukukuna göre koruma talep ediliyorsa o hukuka tâbidir.","(2) Taraflar, fikrî mülkiyet hakkının ihlâlinden doğan talepler hakkında, ihlâlden sonra mahkemenin hukukunun uygulanmasını kararlaştırabilirler."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"},"mohuk:30":{"kanun":"Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun","kisa":"MÖHUK","madde":"30","baslik":"Temsil yetkisi","fikralar":["(1) Temsilci ile temsil olunan arasındaki hukukî ilişkiden doğan temsil yetkisi, aralarındaki sözleşmeden doğan ilişkiye uygulanan hukuka tâbidir.","(2) Temsilcinin bir fiilinin, temsil olunanı üçüncü kişiye karşı taahhüt altına sokabilmesi için aranan şartlara temsilcinin işyeri hukuku uygulanır. Temsilcinin işyeri bulunmadığı veya üçüncü kişi tarafından bilinemediği veya yetkinin işyeri dışında kullanıldığı durumlarda temsil yetkisi, yetkinin fiilen kullanıldığı ülke hukukuna tâbidir. Yetkisiz temsilde, temsilci ile üçüncü kişi arasındaki ilişkiye de bu fıkra hükmü uygulanır.","(3) Temsilci ile temsil olunan arasında hizmet ilişkisi varsa ve temsilcinin bağımsız bir işyeri yoksa temsil yetkisi, temsil olunanın işyerinin bulunduğu ülke hukukuna tâbidir."],"kaynak":"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5","indirilme":"2026-12-17"}},"rozetler":{},"sorular":null,"tablo_liste":[{"id":"t-aile","ad":"Aile hukuku","grup":"Hangi konuya hangi hukuk","html":"<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Uygulanacak hukuk (sırasıyla)<\/th>\n<th>Hangi an<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Nişanlanma: ehliyet ve şartlar (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:12\">m.12<\/a>(1))<\/td>\n<td>Her tarafın kendi milli hukuku<\/td>\n<td>Nişanlanma anı<\/td>\n<\/tr>\n<tr>\n<td>Nişanlanma: şekil (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:7\">m.7<\/a>)<\/td>\n<td>Yapıldığı ülke hukuku ya da esasa uygulanan hukuk<\/td>\n<td>–<\/td>\n<\/tr>\n<tr>\n<td>Nişanlanma: hüküm ve sonuçlar (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:12\">m.12<\/a>(2))<\/td>\n<td>Müşterek milli hukuk; yoksa Türk hukuku<\/td>\n<td>Dava tarihi<\/td>\n<\/tr>\n<tr>\n<td>Evlenme: ehliyet ve şartlar (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:13\">m.13<\/a>(1))<\/td>\n<td>Her tarafın kendi milli hukuku<\/td>\n<td>Evlenme anı<\/td>\n<\/tr>\n<tr>\n<td>Evlenme: şekil (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:13\">m.13<\/a>(2))<\/td>\n<td>Yapıldığı ülke hukuku (konsoloslukta bağlı olduğu ülke hukuku)<\/td>\n<td>–<\/td>\n<\/tr>\n<tr>\n<td>Evliliğin genel hükümleri (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:13\">m.13<\/a>(3))<\/td>\n<td>Müşterek milli hukuk; müşterek mutad mesken; Türk hukuku<\/td>\n<td>Dava tarihi<\/td>\n<\/tr>\n<tr>\n<td>Mal rejimi (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:15\">m.15<\/a>)<\/td>\n<td>Seçilen hukuk (mutad mesken ya da milli hukuklardan biri); müşterek milli hukuk; müşterek mutad mesken; Türk hukuku<\/td>\n<td>Evlenme anı<\/td>\n<\/tr>\n<tr>\n<td>Mal rejiminin tasfiyesi, taşınmazlar (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:15\">m.15<\/a>(2))<\/td>\n<td>Taşınmazın bulunduğu ülke hukuku<\/td>\n<td>–<\/td>\n<\/tr>\n<tr>\n<td>Boşanma ve ayrılık, boşanmada velâyet, boşanmış eşlerin nafakası (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:14\">m.14<\/a>)<\/td>\n<td>Müşterek milli hukuk; müşterek mutad mesken; Türk hukuku<\/td>\n<td>Dava tarihi<\/td>\n<\/tr>\n<tr>\n<td>Boşanmada geçici tedbir (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:14\">m.14<\/a>(4))<\/td>\n<td>Türk hukuku<\/td>\n<td>–<\/td>\n<\/tr>\n<tr>\n<td>Soybağının kurulması (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:16\">m.16<\/a>(1))<\/td>\n<td>Çocuğun milli hukuku; çocuğun mutad meskeni; ananın veya babanın milli hukuku; ana babanın müşterek mutad meskeni; doğum yeri<\/td>\n<td>Doğum anı (2. basamakta dava anı)<\/td>\n<\/tr>\n<tr>\n<td>Soybağının iptali (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:16\">m.16<\/a>(2))<\/td>\n<td>Soybağını kuran hukuk<\/td>\n<td>Sabit<\/td>\n<\/tr>\n<tr>\n<td>Soybağının hükümleri (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:17\">m.17<\/a>)<\/td>\n<td>Ana, baba ve çocuğun müşterek milli hukuku; müşterek mutad mesken; soybağını kuran hukuk<\/td>\n<td>Dava tarihi; son basamak sabit<\/td>\n<\/tr>\n<tr>\n<td>Evlât edinme: ehliyet ve şartlar (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:18\">m.18<\/a>(1))<\/td>\n<td>İki tarafın milli hukuku birlikte<\/td>\n<td>Evlât edinme anı<\/td>\n<\/tr>\n<tr>\n<td>Evlât edinme: eşin rızası (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:18\">m.18<\/a>(2))<\/td>\n<td>O çiftin milli hukukları birlikte<\/td>\n<td>–<\/td>\n<\/tr>\n<tr>\n<td>Evlât edinmenin hükümleri (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:18\">m.18<\/a>(3))<\/td>\n<td>Evlât edinenin milli hukuku; eşler birlikte edinmişse evliliğin genel hükümlerine uygulanan hukuk<\/td>\n<td>Dava tarihi<\/td>\n<\/tr>\n<tr>\n<td>Nafaka, genel (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:19\">m.19<\/a>)<\/td>\n<td>Alacaklının mutad meskeni<\/td>\n<td>Dava tarihi<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Aile hukukunda atıf dikkate alınır; kitaba göre nafaka (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:19\">m.19<\/a>) bunun dışındadır.<\/p>"},{"id":"t-miras","ad":"Miras","grup":"Hangi konuya hangi hukuk","html":"<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Uygulanacak hukuk<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Mirasçılar, paylar, saklı pay, tenkis, mirasçılıktan çıkarma (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:20\">m.20<\/a>(1))<\/td>\n<td>Ölenin milli hukuku; Türkiye'deki taşınmazlarda Türk hukuku<\/td>\n<\/tr>\n<tr>\n<td>Yabancı ülkedeki taşınmaz (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:20\">m.20<\/a>(1))<\/td>\n<td>Ölenin milli hukuku<\/td>\n<\/tr>\n<tr>\n<td>Açılma sebepleri, iktisap, ret, taksim, borçlardan sorumluluk (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:20\">m.20<\/a>(2))<\/td>\n<td>Terekenin bulunduğu ülke hukuku<\/td>\n<\/tr>\n<tr>\n<td>Türkiye'de mirasçısız tereke (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:20\">m.20<\/a>(3))<\/td>\n<td>Devlete kalır<\/td>\n<\/tr>\n<tr>\n<td>Ölüme bağlı tasarrufun esası (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:20\">m.20<\/a>(1))<\/td>\n<td>Ölenin milli hukuku; Türkiye'deki taşınmazlarda Türk hukuku<\/td>\n<\/tr>\n<tr>\n<td>Ölüme bağlı tasarruf ehliyeti (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:20\">m.20<\/a>(5))<\/td>\n<td>Tasarrufta bulunanın, tasarruf anındaki milli hukuku<\/td>\n<\/tr>\n<tr>\n<td>Miras sözleşmesinin şekli (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:20\">m.20<\/a>(4))<\/td>\n<td>Yapıldığı ülke, esasa uygulanan hukuk, ölenin milli hukuku (alternatif)<\/td>\n<\/tr>\n<tr>\n<td>Vasiyetnamenin şekli (1961 La Haye)<\/td>\n<td>Yapıldığı ülke; vasiyet ya da ölüm anındaki vatandaşlık, ikametgâh, mutad mesken; taşınmazda bulunduğu ülke (alternatif)<\/td>\n<\/tr>\n<tr>\n<td>Önmesele: evlilik, soybağı, gaiplik<\/td>\n<td><a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:13\">m.13<\/a>, <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:16\">m.16<\/a>, <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:11\">m.11<\/a>'in gösterdiği hukuk<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Mirasta atıf dikkate alınmaz. Mirasçıların vatandaşlığı önem taşımaz.<\/p>"},{"id":"t-esya","ad":"Eşya hukuku ve fikri haklar","grup":"Hangi konuya hangi hukuk","html":"<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Uygulanacak hukuk<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Taşınır ve taşınmazda ayni haklar (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:21\">m.21<\/a>(1))<\/td>\n<td>İşlem anında malın bulunduğu ülke<\/td>\n<\/tr>\n<tr>\n<td>Taşınmakta olan mal (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:21\">m.21<\/a>(2))<\/td>\n<td>Varma yeri<\/td>\n<\/tr>\n<tr>\n<td>Yer değiştiren malda henüz kazanılmamış hak (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:21\">m.21<\/a>(3))<\/td>\n<td>Malın son bulunduğu ülke<\/td>\n<\/tr>\n<tr>\n<td>Taşınmaza ilişkin işlemin şekli, borçlandırıcı işlem dâhil (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:21\">m.21<\/a>(4))<\/td>\n<td>Taşınmazın bulunduğu ülke<\/td>\n<\/tr>\n<tr>\n<td>Taşınıra ilişkin işlemin şekli (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:7\">m.7<\/a>)<\/td>\n<td>Yapıldığı ülke ya da esasa uygulanan hukuk<\/td>\n<\/tr>\n<tr>\n<td>Mülkiyeti saklı tutma (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:21\">m.21<\/a>(1))<\/td>\n<td>Sözleşme anında malın bulunduğu ülke<\/td>\n<\/tr>\n<tr>\n<td>Kıymetli evrak: senedin kendisi<\/td>\n<td>Senedin bulunduğu yer (lex cartae sitae)<\/td>\n<\/tr>\n<tr>\n<td>Kıymetli evrak: senede bağlanan hak<\/td>\n<td>Hakkı doğuran işlemin hukuku (lex causae)<\/td>\n<\/tr>\n<tr>\n<td>Hava aracı (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:22\">m.22<\/a>)<\/td>\n<td>Sicil yeri<\/td>\n<\/tr>\n<tr>\n<td>Deniz aracı (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:22\">m.22<\/a>)<\/td>\n<td>Sicil yeri, yoksa bağlama limanı<\/td>\n<\/tr>\n<tr>\n<td>Raylı araç (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:22\">m.22<\/a>)<\/td>\n<td>Ruhsat yeri<\/td>\n<\/tr>\n<tr>\n<td>Karayolu aracı (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:21\">m.21<\/a>(1))<\/td>\n<td>İşlem anında bulunduğu ülke<\/td>\n<\/tr>\n<tr>\n<td>Gemi alacaklısı hakkı (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:1320\">TTK m.1320<\/a>(3))<\/td>\n<td>Türk hukuku (lex fori)<\/td>\n<\/tr>\n<tr>\n<td>Geminin yurt dışında cebri icrayla satışı (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=6102&MevzuatTur=1&MevzuatTertip=5\" data-a=\"ttk:1350\">TTK m.1350<\/a>)<\/td>\n<td>Geminin bulunduğu ülke; Türk sicili için 30 gün önce bildirim ya da ilan<\/td>\n<\/tr>\n<tr>\n<td>Fikri haklar (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:23\">m.23<\/a>(1))<\/td>\n<td>Koruma talep edilen ülke<\/td>\n<\/tr>\n<tr>\n<td>Fikri hakkın ihlâli, seçim varsa (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:23\">m.23<\/a>(2))<\/td>\n<td>Mahkemenin hukuku; seçim ihlâlden sonra yapılır<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-temsil","ad":"Temsil","grup":"Hangi konuya hangi hukuk","html":"<table>\n<thead>\n<tr>\n<th>Konu<\/th>\n<th>Uygulanacak hukuk<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>Kanuni temsil<\/td>\n<td>Yetkiyi doğuran ilişkinin hukuku (soybağı, vesayet, tüzel kişinin ehliyeti, geminin bayrağı)<\/td>\n<\/tr>\n<tr>\n<td>İradi temsil, iç ilişki (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:30\">m.30<\/a>(1))<\/td>\n<td>Temsilci ile temsil olunan arasındaki sözleşmenin hukuku<\/td>\n<\/tr>\n<tr>\n<td>İradi temsil, dış ilişki: kural (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:30\">m.30<\/a>(2))<\/td>\n<td>Temsilcinin işyeri<\/td>\n<\/tr>\n<tr>\n<td>İşyeri yok, bilinemiyor ya da yetki işyeri dışında kullanılmış (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:30\">m.30<\/a>(2))<\/td>\n<td>Yetkinin fiilen kullanıldığı ülke<\/td>\n<\/tr>\n<tr>\n<td>Hizmet ilişkisi var, temsilcinin bağımsız işyeri yok (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:30\">m.30<\/a>(3))<\/td>\n<td>Temsil olunanın işyeri<\/td>\n<\/tr>\n<tr>\n<td>Yetkisiz temsil: temsilci ile üçüncü kişi (<a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:30\">m.30<\/a>(2))<\/td>\n<td>Dış ilişkideki kurallar<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-cocuk-sozlesme","ad":"Çocuklara ilişkin sözleşmeler","grup":"Milletlerarası sözleşmeler","html":"<table>\n<thead>\n<tr>\n<th>Sözleşme<\/th>\n<th>Konusu<\/th>\n<th>Çocuğun yaşı<\/th>\n<th>Kural<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>1980 La Haye (çocuk kaçırma)<\/td>\n<td>Hukuka aykırı götürülen ya da alıkonan çocuğun iadesi<\/td>\n<td>16'dan küçük<\/td>\n<td>Âkit devletler arasında; vatandaşlık önemsiz; velâyet hakkında karar verilmez<\/td>\n<\/tr>\n<tr>\n<td>1993 La Haye (evlât edinme)<\/td>\n<td>Ülkelerarası evlât edinmenin usulü<\/td>\n<td>18'den küçük<\/td>\n<td>Uygulanacak hukuku göstermez; <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:18\">m.18<\/a> ile birlikte uygulanır<\/td>\n<\/tr>\n<tr>\n<td>1996 La Haye (velâyet sorumluluğu ve koruma)<\/td>\n<td>Koruma tedbirlerinde yetki, uygulanacak hukuk, tanıma ve tenfiz<\/td>\n<td>18'den küçük<\/td>\n<td>Mutad mesken makamı yetkili; makam kendi maddi hukukunu uygular<\/td>\n<\/tr>\n<tr>\n<td>Kişisel ilişki (Avrupa Konseyi)<\/td>\n<td>Kişisel ilişkinin kurulması ve çocuğun geri verilmesi<\/td>\n<td>18'den küçük<\/td>\n<td>Adli yardımlaşma; yalnız âkit devletler arasında<\/td>\n<\/tr>\n<tr>\n<td>1961, 1962, 1970 CIEC<\/td>\n<td>Evlilik dışı çocukta tanıma, ana bakımından soybağı, evlenmeyle düzeltme<\/td>\n<td>–<\/td>\n<td>Uygulama alanı bulursa <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:16\">m.16<\/a>'nın yerine geçer<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-nafaka-sozlesme","ad":"Nafaka sözleşmeleri","grup":"Milletlerarası sözleşmeler","html":"<table>\n<thead>\n<tr>\n<th>Sözleşme<\/th>\n<th>Neyi düzenler<\/th>\n<th>Kimin nafakası<\/th>\n<th>Not<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>1956 La Haye<\/td>\n<td>Uygulanacak hukuk<\/td>\n<td>21 yaşını doldurmamış ve evlenmemiş küçüğün, üstsoya karşı<\/td>\n<td>Yalnız Belçika, Lihtenştayn, Avusturya ile ilişkilerde<\/td>\n<\/tr>\n<tr>\n<td>1973 La Haye<\/td>\n<td>Uygulanacak hukuk<\/td>\n<td>Her yaşta; Türkiye için üstsoy–altsoy ve eşler<\/td>\n<td>Loi uniforme; asıl uygulanan sözleşme<\/td>\n<\/tr>\n<tr>\n<td>1958 La Haye<\/td>\n<td>Tanıma ve tenfiz<\/td>\n<td>Çocuklar<\/td>\n<td>Yerine 1973 tarihli yapıldı<\/td>\n<\/tr>\n<tr>\n<td>1973 La Haye (ikinci)<\/td>\n<td>Tanıma ve tenfiz<\/td>\n<td>Aile hukukundan doğan nafaka<\/td>\n<td>1958'in yerine<\/td>\n<\/tr>\n<tr>\n<td>1956 New York (BM)<\/td>\n<td>Tahsil, adli işbirliği<\/td>\n<td>Alacaklı ve borçlu farklı âkit devletlerde<\/td>\n<td>Başvuru: Cumhuriyet savcılığı<\/td>\n<\/tr>\n<tr>\n<td>2007 La Haye<\/td>\n<td>Tahsil, işbirliği, tanıma ve tenfiz<\/td>\n<td>21'den küçük (Türkiye için eğitimde 25); eş, engelli çocuk, bakıma muhtaç ana baba<\/td>\n<td>Taraflar arasında 1956 New York'un yerini alır<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"},{"id":"t-nafaka-1973","ad":"1973 tarihli La Haye Sözleşmesi'nde sıra","grup":"Milletlerarası sözleşmeler","html":"<table>\n<thead>\n<tr>\n<th>Sıra<\/th>\n<th>Durum<\/th>\n<th>Uygulanacak hukuk<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>1<\/td>\n<td>Alacaklı ve borçlu Türk, borçlunun mutad meskeni Türkiye'de, talep Türk makamına<\/td>\n<td>Türk maddi hukuku<\/td>\n<\/tr>\n<tr>\n<td>2<\/td>\n<td>Evliliği sona eren eşin yoksulluk nafakası<\/td>\n<td>Boşanmada uygulanmış olan hukuk<\/td>\n<\/tr>\n<tr>\n<td>3<\/td>\n<td>Öteki üstsoy–altsoy ve eş nafakaları (boşanma davası sürerken tedbir nafakası dâhil)<\/td>\n<td>Alacaklının mutad meskeni; müşterek milli hukuk; başvurulan makamın hukuku<\/td>\n<\/tr>\n<tr>\n<td>–<\/td>\n<td>Kardeşler ve kayın hısımları (çekince)<\/td>\n<td>Sözleşme değil, <a class=\"izu-madde\" href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=5718&MevzuatTur=1&MevzuatTertip=5\" data-a=\"mohuk:19\">MÖHUK m.19<\/a><\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<p>Üçüncü satırda bir sonraki hukuka ancak öncekine göre hiç nafaka alınamıyorsa geçilir.<\/p>"}]}</script>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Başa dön
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Öğrenci notlarıdır; İZÜ ile resmi bir bağı yoktur.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "search.highlight", "toc.follow"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Kopyaland\u0131", "clipboard.copy": "Kopyala", "search.result.more.one": "Bu sayfada 1 tane daha", "search.result.more.other": "Bu sayfada # tane daha", "search.result.none": "E\u015fle\u015fen dok\u00fcman bulunamad\u0131", "search.result.one": "1 dok\u00fcman bulundu", "search.result.other": "# dok\u00fcman bulundu", "search.result.placeholder": "Aramaya ba\u015flamak i\u00e7in yaz\u0131n", "search.result.term.missing": "Eksik", "select.version": "Versiyon se\u00e7"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../../assets/intro.js?v=1b2e2dc564"></script>
+      
+        <script src="../../../assets/cam.js?v=2aadcef2a2"></script>
+      
+        <script src="../../../assets/izu.js?v=7849011374"></script>
+      
+        <script src="../../../assets/yilbasi.js?v=f78da08fb7"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,133 @@
+/* Yılbaşı görünümü (2026-12-30). Yalnız <html data-yilbasi> varken geçerlidir: üst çubuktaki kar düğmesi
+   kapatınca bu dosyadan sayfada düğmenin kendisinden başka hiçbir şey kalmaz, site eski hâline döner.
+   Renkler tokens.css'in sonunda (kural: renk yalnız orada). Kar ve ağaçlar hazır resimdir (site/yilbasi/ciz.js üretir): sayfada çizim, ölçüm, gözcü yok.
+   Mevsim bitince: bu dosya + yilbasi.js + main.html'deki "Yılbaşı" bloğu + mkdocs.yml satırları kalkar. */
+
+/* ---------- Kar düğmesi (görünüm kapalıyken de durur) ---------- */
+.izu-kar-b {
+  flex-shrink: 0; align-self: center; display: grid; place-items: center;
+  width: 2.1rem; height: 2.1rem; margin: 0 calc(var(--space-2xs) * 1.5); padding: 0;
+  border: 0; border-radius: 50%; background: transparent; color: var(--color-ink); cursor: pointer;
+}
+.izu-kar-b .cizik { display: none; }
+.izu-kar-b[aria-pressed="false"] { color: var(--color-muted); }
+.izu-kar-b[aria-pressed="false"] .cizik { display: inline; }
+.izu-kar-b:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+@media (hover: hover) { .izu-kar-b:hover { background: var(--color-rule); } }
+.izu-kar-yagis, .izu-kar-arac, .izu-ders-kar { display: none; }
+
+@media print { .izu-kar-b { display: none; } }
+
+@media screen {
+/* ---------- Üst çubuk: üstünde kara ve araca yer; düz yüzey (kaydırırken bulanıklık hesaplanmaz) ---------- */
+[data-yilbasi] .md-header {
+  top: 24px; margin-top: var(--space-lg);
+  background: var(--color-paper-2); -webkit-backdrop-filter: none; backdrop-filter: none;
+}
+[data-yilbasi] { scroll-padding-top: 16px; }
+/* İçindekiler paneli de düz: uzun notta kaydırma yükünün dörtte biri bu bulanıklıktı */
+@media (min-width: 60em) {
+  html[data-yilbasi] .md-sidebar--secondary {
+    background: var(--color-paper-2); -webkit-backdrop-filter: none; backdrop-filter: none;
+  }
+}
+
+/* ---------- Kar örtüsü: hazır şerit, uçları üçgen maskeyle incelir ---------- */
+[data-yilbasi] :is(.md-header, .izu-dugme, .izu-sik)::before,
+[data-yilbasi] .izu-ana a.izu-satir + a.izu-satir::after,
+[data-yilbasi] .izu-ders-kar {
+  content: ""; position: absolute; z-index: 2; pointer-events: none;
+  bottom: 100%; left: 10px; right: 10px; height: 16px;
+  background: var(--yb-ince) 0 100% / 1040px 16px repeat-x;
+  --uc: 30px;
+  -webkit-mask: linear-gradient(to bottom right, transparent 50%, var(--color-ink) 51%) 0 0 / var(--uc) 100% no-repeat,
+    linear-gradient(to bottom left, transparent 50%, var(--color-ink) 51%) 100% 0 / var(--uc) 100% no-repeat,
+    linear-gradient(var(--color-ink), var(--color-ink)) 50% 0 / calc(100% - 2 * var(--uc) + 1px) 100% no-repeat;
+  mask: linear-gradient(to bottom right, transparent 50%, var(--color-ink) 51%) 0 0 / var(--uc) 100% no-repeat,
+    linear-gradient(to bottom left, transparent 50%, var(--color-ink) 51%) 100% 0 / var(--uc) 100% no-repeat,
+    linear-gradient(var(--color-ink), var(--color-ink)) 50% 0 / calc(100% - 2 * var(--uc) + 1px) 100% no-repeat;
+}
+[data-yilbasi] .md-header::before { left: calc(var(--yb-yol) + 34px); right: 14px; background-image: var(--yb-kalin); }
+[data-yilbasi] .izu-dugme { position: relative; }
+[data-yilbasi] .izu-sik { position: relative; }
+[data-yilbasi] .izu-sik::before { left: 4px; right: 4px; }
+[data-yilbasi] .izu-dugme::before { left: 14px; right: 14px; background-position-x: -560px; --uc: 14px; }
+[data-yilbasi] .izu-ana a.izu-satir + a.izu-satir::after { left: 72px; right: var(--space-md); --uc: 44px; }
+/* Aynı desen alt alta tekrar etmesin */
+[data-yilbasi] .izu-siklar > li:nth-child(3n) > .izu-sik::before,
+[data-yilbasi] .izu-ana a.izu-satir + a.izu-satir:nth-of-type(3n)::after { background-position-x: -310px; }
+[data-yilbasi] .izu-siklar > li:nth-child(3n + 1) > .izu-sik::before,
+[data-yilbasi] .izu-ana a.izu-satir + a.izu-satir:nth-of-type(3n + 1)::after { background-position-x: -620px; }
+[data-yilbasi] .izu-soru:nth-of-type(even) .izu-sik::before { background-position-y: 100%; transform: scaleX(-1); }
+[data-yilbasi] .izu-ana a.izu-satir::before { background-image: none; }
+[data-yilbasi] .izu-okuma { gap: 20px; }
+[data-yilbasi] .izu-yuvarlak::before {
+  content: ""; position: absolute; left: 0; bottom: calc(100% - 22px); width: 44px; height: 38px; pointer-events: none;
+  background: var(--yb-yuvarlak) 0 0 / 44px 38px no-repeat;
+}
+
+/* ---------- Ana sayfa: çam ağaçları ---------- */
+[data-yilbasi] .md-typeset .izu-giris::after {
+  content: ""; display: block; width: min(100%, 420px); aspect-ratio: 416 / 236; margin-top: var(--space-xl);
+  background: var(--yb-cam) 0 0 / 100% 100% no-repeat;
+}
+
+/* ---------- Küreme aracı: gövde tek resim; yalnız transform/opacity oynar (ekran kartında, ana iş parçacığı boş) ---------- */
+[data-yilbasi] .izu-kar-arac {
+  display: block; position: absolute; left: 14px; top: -20px; z-index: 3; width: 40px; height: 20px;
+  pointer-events: none; animation: yb-git 13s linear infinite;
+}
+.izu-kar-arac svg { display: block; overflow: visible; }
+.izu-kar-arac :is(.kasa, .sasi) { fill: var(--yb-koyu); }
+.izu-kar-arac .kabin { fill: var(--yb-arac); }
+.izu-kar-arac .cam { fill: var(--color-paper-3); }
+.izu-kar-arac .kasa-ust { fill: var(--yb-kar); stroke: var(--yb-hat); stroke-width: 0.5; }
+.izu-kar-arac .bicak { fill: none; stroke: var(--yb-arac); stroke-width: 2; stroke-linecap: round; }
+.izu-kar-arac .kol { fill: none; stroke: var(--yb-koyu); stroke-width: 1.4; }
+.izu-kar-arac i { position: absolute; display: block; }
+.izu-kar-arac .teker {
+  top: 14px; width: 6px; height: 6px; border-radius: 50%;
+  background: linear-gradient(var(--color-paper), var(--color-paper)) center / 4px 1px no-repeat,
+    linear-gradient(var(--color-paper), var(--color-paper)) center / 1px 4px no-repeat, var(--yb-koyu);
+  animation: yb-teker 13s linear infinite;
+}
+.izu-kar-arac .teker:nth-of-type(1) { left: 4px; }
+.izu-kar-arac .teker:nth-of-type(2) { left: 19.5px; }
+.izu-kar-arac .yigin {
+  left: 32px; bottom: 0; width: 9px; height: 6px; border-radius: 60% 40% 0 0 / 100% 80% 0 0;
+  background: var(--yb-kar); box-shadow: 0 0 0 0.5px var(--yb-hat); transform-origin: 0 100%;
+  animation: yb-yigin 13s linear infinite;
+}
+.izu-kar-arac .lamba { left: 16px; top: 2px; width: 3px; height: 3px; border-radius: 50%; background: var(--yb-lamba); animation: yb-lamba 1.1s steps(1) infinite; }
+@keyframes yb-git { 0%, 100% { transform: none; } 58%, 64% { transform: translateX(var(--yb-yol)); } }
+@keyframes yb-teker { 0%, 100% { transform: none; } 58%, 64% { transform: rotate(1980deg); } }
+@keyframes yb-yigin { 0% { transform: scale(0.3); opacity: 1; } 58% { transform: none; opacity: 1; } 64% { transform: none; opacity: 0; } 100% { transform: scale(0.3); opacity: 0; } }
+@keyframes yb-lamba { 50% { opacity: 0.25; } }
+
+/* ---------- Yağış ve açılıştaki ders çubuğu ---------- */
+[data-yilbasi] .izu-kar-yagis { display: block; position: fixed; inset: 0; z-index: 10000; width: 100%; height: 100%; pointer-events: none; }
+[data-yilbasi] .izu-ders-kar { display: block; bottom: auto; right: auto; background-image: var(--yb-kalin); }
+
+@media (max-width: 44.9844em) {
+  html[data-yilbasi] { --yb-yol: 64px; }
+  [data-yilbasi] .izu-ana a.izu-satir + a.izu-satir::after { left: 56px; right: var(--space-sm); }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-yilbasi] .izu-kar-arac, .izu-kar-arac i { animation: none; }
+  [data-yilbasi] .izu-kar-yagis { display: none; }
+}
+}
+/* Telefonda bir düğme fazla: aralar daralır, arama simgesi çubuktan taşmaz (320 px'e kadar) */
+@media screen and (max-width: 44.9844em) {
+  .md-header :is(.izu-kar-b, .izu-hepsi, .izu-goz, .izu-yuzde) { margin-inline: 1px; }
+  .md-header:has(.izu-yuzde) .md-header__title { visibility: hidden; }  /* yalnız "İ.." sığıyordu */
+}
+@media screen and (max-width: 359px) {
+  .md-header :is(.izu-kar-b, .izu-hepsi, .izu-goz) { width: 1.6rem; margin-inline: 0; }
+  .md-header .md-header__title { margin-left: 0; }
+}
+/* Telefon/tablette arama tam ekran açılınca araç ve kar arama kutusunun üstünde kalmasın */
+@media screen and (max-width: 59.9844em) {
+  [data-md-toggle="search"]:checked ~ .md-header .izu-kar-arac,
+  [data-md-toggle="search"]:checked ~ .md-header::before { visibility: hidden; }
+}
